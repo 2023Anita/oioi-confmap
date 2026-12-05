@@ -1,0 +1,23 @@
+name: "推荐新会议 / Suggest a conference"
+description: 添加一个学科旗舰会议或重要专科年会 · Add a flagship or major specialty meeting
+title: "[new] "
+labels: [new-conference]
+body:
+  - type: input
+    id: name
+    attributes: { label: 名称 / Name, placeholder: "e.g. ESRA Congress" }
+    validations: { required: true }
+  - type: dropdown
+    id: discipline
+    attributes:
+      label: 学科 / Discipline
+      options: [anesthesiology, critical-care, pain, medical-ai, general-medicine, medicine-cn, life, physics, math, earth, engineering, social, other]
+    validations: { required: true }
+  - type: input
+    id: url
+    attributes: { label: 官网 / Official website }
+    validations: { required: true }
+  - type: textarea
+    id: details
+    attributes:
+      label: 下一届信息 / Next edition (dates, city, deadlines + time zone)

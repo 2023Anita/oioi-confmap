@@ -1,0 +1,56 @@
+name: LLM verification (optional)
+# Asks an LLM to re-check stale editions against their official pages and opens a PR.
+# Requires repo secret OPENAI_API_KEY or OPENROUTER_API_KEY (optional vars LLM_MODEL, LLM_BASE_URL).
+# Never merges: a maintainer must review every change against its `source` URL.
+on:
+  workflow_dispatch:
+    inputs:
+      limit:
+        description: "Max editions to check"
+        default: "12"
+  schedule:
+    - cron: "17 3 * * 1"   # Mondays 03:17 UTC
+permissions:
+  contents: write
+  pull-requests: write
+jobs:
+  verify:
+    runs-on: ubuntu-latest
+    env:
+      OPENAI_API_KEY: ${{ secrets.OPENAI_API_KEY }}
+      OPENROUTER_API_KEY: ${{ secrets.OPENROUTER_API_KEY }}
+      LLM_MODEL: ${{ vars.LLM_MODEL }}
+      LLM_BASE_URL: ${{ vars.LLM_BASE_URL }}
+      VERIFY_LIMIT: ${{ github.event.inputs.limit || '12' }}
+    steps:
+      - name: Skip without an API key
+        if: env.OPENAI_API_KEY == '' && env.OPENROUTER_API_KEY == ''
+        run: echo "No OPENAI_API_KEY / OPENROUTER_API_KEY secret - nothing to do." 
+      - uses: actions/checkout@v4
+        if: env.OPENAI_API_KEY != '' || env.OPENROUTER_API_KEY != ''
+      - uses: actions/setup-python@v5
+        if: env.OPENAI_API_KEY != '' || env.OPENROUTER_API_KEY != ''
+        with: { python-version: "3.12", cache: pip }
+      - name: Verify
+        if: env.OPENAI_API_KEY != '' || env.OPENROUTER_API_KEY != ''
+        run: |
+          pip install -r requirements.txt
+          python scripts/verify_llm.py --report verify-report.md
+      - name: Guardrails (tests + strict build; every edition keeps a source)
+        if: env.OPENAI_API_KEY != '' || env.OPENROUTER_API_KEY != ''
+        run: |
+          python -m pytest -q
+          python scripts/build_data.py --strict
+      - name: Open / update pull request
+        if: env.OPENAI_API_KEY != '' || env.OPENROUTER_API_KEY != ''
+        uses: peter-evans/create-pull-request@v7
+        with:
+          branch: data/llm-verify
+          delete-branch: true
+          title: "data: LLM-checked conference details (review before merging)"
+          commit-message: "data: LLM checked stale editions"
+          body-path: verify-report.md
+          labels: data-update, needs-review
+          add-paths: |
+            data/disciplines/*.yml
+            public/api/v1/**

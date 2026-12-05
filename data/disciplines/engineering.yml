@@ -1,0 +1,401 @@
+# Converted from xzx34/conference-map disciplines/engineering.yml (CC BY 4.0)
+# https://github.com/xzx34/conference-map — data © Conference Map contributors, CC BY 4.0
+# https://creativecommons.org/licenses/by/4.0/ . Changes: converted to the OiOi ConfMap schema
+# (data/SCHEMA.md); places split into venue/city/country; deadlines split into date/time/timezone.
+# Edit here from now on; re-running the importer needs --force.
+discipline:
+  slug: engineering
+  name_zh: 工程技术
+  name_en: Engineering
+  name_ja: 工学
+  tags:
+    IC:
+      zh: 集成电路与器件
+      en: Circuits & Devices
+      ja: 集積回路・デバイス
+    PHOT:
+      zh: 光电、微波与通信
+      en: Photonics, Microwaves & Communications
+      ja: 光・マイクロ波・通信
+    EE:
+      zh: 电力与能源
+      en: Power & Energy
+      ja: 電力・エネルギー
+    CTRL:
+      zh: 控制
+      en: Control
+      ja: 制御
+series:
+- id: isscc
+  name: ISSCC
+  full_name_en: IEEE International Solid-State Circuits Conference
+  full_name_zh: 国际固态电路会议
+  url: https://www.isscc.org/
+  organizer: IEEE Solid-State Circuits Society
+  tags:
+  - IC
+  tier: 1
+  editions:
+  - year: 2026
+    start: '2026-02-15'
+    end: '2026-02-19'
+    city: San Francisco
+    country: US
+    lat: 37.7749
+    lon: -122.4194
+    format: in_person
+    url: https://www.isscc.org/
+    source: https://www.isscc.org/s/isscc2026call_for_papers_final.pdf
+    confidence: high
+  - year: 2027
+    start: '2027-02-14'
+    end: '2027-02-18'
+    city: San Francisco
+    country: US
+    lat: 37.7749
+    lon: -122.4194
+    format: in_person
+    url: https://www.isscc.org/
+    deadlines:
+    - type: paper
+      date: '2026-09-09'
+      time: "15:00"
+      timezone: America/New_York
+      note: Paper submission (3:00 PM EDT)
+    source: https://www.isscc.org/call-for-papers-overview-26
+    confidence: high
+- id: iedm
+  name: IEDM
+  full_name_en: IEEE International Electron Devices Meeting
+  full_name_zh: 国际电子器件会议
+  url: https://ieee-iedm.org/
+  organizer: IEEE Electron Devices Society
+  tags:
+  - IC
+  tier: 1
+  editions:
+  - year: 2026
+    start: '2026-12-12'
+    end: '2026-12-16'
+    city: San Francisco
+    country: US
+    lat: 37.7749
+    lon: -122.4194
+    format: in_person
+    url: https://ieee-iedm.org/
+    deadlines:
+    - type: paper
+      date: '2026-07-19'
+      time: "23:59"
+      timezone: America/Los_Angeles
+      note: Paper submission (extended from July 16, per ieee-iedm.org/submission-details)
+    source: https://ieee-iedm.org/wp-content/uploads/2026/07/IEDM-2026-Call-for-Papers-FINAL.pdf
+    confidence: high
+  - year: 2027
+    start: '2027-12-04'
+    end: '2027-12-08'
+    city: San Francisco
+    country: US
+    lat: 37.7749
+    lon: -122.4194
+    format: in_person
+    url: https://ieee-iedm.org/about/future-conferences/
+    source: https://ieee-iedm.org/about/future-conferences/
+    confidence: high
+  - year: 2028
+    start: '2028-12-02'
+    end: '2028-12-06'
+    city: San Francisco
+    country: US
+    lat: 37.7749
+    lon: -122.4194
+    format: in_person
+    url: https://ieee-iedm.org/about/future-conferences/
+    source: https://ieee-iedm.org/about/future-conferences/
+    confidence: high
+- id: vlsi-symposium
+  name: VLSI Symposium
+  full_name_en: Symposium on VLSI Technology and Circuits
+  full_name_zh: VLSI 技术与电路研讨会
+  url: https://www.vlsisymposium.org/
+  organizer: IEEE and Japan Society of Applied Physics (JSAP)
+  tags:
+  - IC
+  tier: 2
+  editions:
+  - year: 2026
+    start: '2026-06-14'
+    end: '2026-06-18'
+    city: Honolulu
+    country: US
+    venue: Hilton Hawaiian Village
+    lat: 21.3069
+    lon: -157.8583
+    format: in_person
+    url: https://archive.vlsisymposium.org/26web/overview-about/
+    source: https://archive.vlsisymposium.org/26web/overview-about/
+    confidence: high
+  - year: 2027
+    start: '2027-06-20'
+    end: '2027-06-24'
+    city: Kyoto
+    country: JP
+    lat: 35.0211
+    lon: 135.7538
+    format: in_person
+    url: https://www.vlsisymposium.org/
+    deadlines:
+    - type: paper
+      date: '2027-01-25'
+      time: "23:59"
+      timezone: Asia/Tokyo
+      note: Paper submission
+    source: https://www.vlsisymposium.org/assets/pdf/VLSI2027_1stCFP.pdf
+    confidence: high
+  - year: 2028
+    start: '2028-06-11'
+    end: '2028-06-15'
+    city: Honolulu
+    country: US
+    venue: Hilton Hawaiian Village
+    lat: 21.3069
+    lon: -157.8583
+    format: in_person
+    url: https://archive.vlsisymposium.org/26web/future-symposia/
+    source: https://archive.vlsisymposium.org/26web/future-symposia/
+    confidence: high
+- id: ofc
+  name: OFC
+  full_name_en: Optical Fiber Communication Conference and Exhibition
+  full_name_zh: 光纤通信会议
+  url: https://www.ofcconference.org/
+  organizer: Optica, IEEE Communications Society and IEEE Photonics Society
+  tags:
+  - PHOT
+  tier: 1
+  editions:
+  - year: 2026
+    start: '2026-03-15'
+    end: '2026-03-19'
+    city: Los Angeles
+    country: US
+    lat: 34.0522
+    lon: -118.2437
+    format: in_person
+    url: https://www.ofcconference.org/
+    source: https://www.ofcconference.org/news-media/news-releases/2026/ofc-2026-opens-next-week-in-los-angeles-with-sold-out-exhibition-as-ai-driven-network-demand-fuels/
+    confidence: high
+  - year: 2027
+    start: '2027-03-07'
+    end: '2027-03-11'
+    city: Los Angeles
+    country: US
+    lat: 34.0522
+    lon: -118.2437
+    format: in_person
+    url: https://www.ofcconference.org/
+    deadlines:
+    - type: paper
+      date: '2026-10-20'
+      time: "12:00"
+      timezone: America/New_York
+      note: Abstract and summary submission, 12:00 noon ET (ofcconference.org/submit-a-paper/author-timeline)
+    source: https://www.ofcconference.org/about/
+    confidence: high
+  - year: 2028
+    start: '2028-03-26'
+    end: '2028-03-30'
+    city: Los Angeles
+    country: US
+    lat: 34.0522
+    lon: -118.2437
+    format: in_person
+    url: https://www.ofcconference.org/about/
+    source: https://www.ofcconference.org/about/
+    confidence: high
+- id: ecoc
+  name: ECOC
+  full_name_en: European Conference on Optical Communication
+  full_name_zh: 欧洲光通信会议
+  url: https://www.ecocexhibition.com/future-dates/
+  organizer: ECOC Steering Committee
+  tags:
+  - PHOT
+  tier: 2
+  editions:
+  - year: 2026
+    start: '2026-09-20'
+    end: '2026-09-24'
+    city: Málaga
+    country: ES
+    venue: FYCMA
+    lat: 36.7202
+    lon: -4.4203
+    format: in_person
+    url: https://www.ecoc2026.org/ECOC2026
+    source: https://www.ecoc2026.org/ECOC2026
+    confidence: high
+  - year: 2027
+    start: '2027-10-10'
+    end: '2027-10-14'
+    city: Milan
+    country: IT
+    lat: 45.4643
+    lon: 9.1895
+    format: in_person
+    url: https://www.ecocexhibition.com/future-dates/
+    source: https://www.ecocexhibition.com/future-dates/
+    confidence: high
+  - year: 2028
+    start: '2028-09-24'
+    end: '2028-09-28'
+    city: Rotterdam
+    country: NL
+    lat: 51.9225
+    lon: 4.4792
+    format: in_person
+    url: https://www.ecocexhibition.com/future-dates/
+    source: https://www.ecocexhibition.com/future-dates/
+    confidence: high
+- id: ims
+  name: IMS
+  full_name_en: IEEE MTT-S International Microwave Symposium
+  full_name_zh: 国际微波研讨会
+  url: https://ims-ieee.org/
+  organizer: IEEE Microwave Theory and Technology Society (MTT-S)
+  tags:
+  - PHOT
+  tier: 1
+  editions:
+  - year: 2026
+    start: '2026-06-07'
+    end: '2026-06-12'
+    city: Boston
+    country: US
+    venue: Thomas M. Menino Convention and Exhibition Center
+    lat: 42.3584
+    lon: -71.0598
+    format: in_person
+    url: https://ims-ieee.org/about-ims/past-and-future-ims
+    source: https://ims-ieee.org/about-ims/past-and-future-ims
+    confidence: high
+  - year: 2027
+    start: '2027-05-23'
+    end: '2027-05-28'
+    city: San Antonio
+    country: US
+    venue: Henry B. Gonzalez Convention Center
+    lat: 29.4241
+    lon: -98.4936
+    format: in_person
+    url: https://ims-ieee.org/ims2027-sanantonio
+    source: https://ims-ieee.org/ims2027-sanantonio
+    confidence: high
+  - year: 2028
+    start: '2028-05-21'
+    end: '2028-05-26'
+    city: Phoenix
+    country: US
+    lat: 33.4484
+    lon: -112.074
+    format: in_person
+    url: https://ims-ieee.org/about-ims/past-and-future-ims
+    source: https://ims-ieee.org/about-ims/past-and-future-ims
+    confidence: high
+- id: ieee-pes-gm
+  name: IEEE PES GM
+  full_name_en: IEEE Power & Energy Society General Meeting
+  full_name_zh: IEEE 电力与能源学会年会
+  url: https://pes-gm.org/
+  organizer: IEEE Power & Energy Society
+  tags:
+  - EE
+  tier: 1
+  editions:
+  - year: 2026
+    start: '2026-07-19'
+    end: '2026-07-23'
+    city: Montréal
+    country: CA
+    lat: 45.5088
+    lon: -73.5878
+    format: in_person
+    url: https://pes-gm.org/2026-montreal/
+    source: https://pes-gm.org/2026-montreal/
+    confidence: high
+  - year: 2027
+    start: '2027-07-25'
+    end: '2027-07-29'
+    city: San Francisco
+    country: US
+    lat: 37.7749
+    lon: -122.4194
+    format: in_person
+    url: https://pes-gm.org/2027-san-francisco/
+    source: https://pes-gm.org/2027-san-francisco/2027-call-for-papers/
+    confidence: high
+- id: cdc
+  name: CDC
+  full_name_en: IEEE Conference on Decision and Control
+  full_name_zh: IEEE 决策与控制会议
+  url: https://ieeecss.org/conferences/full-conference-listing
+  organizer: IEEE Control Systems Society
+  tags:
+  - CTRL
+  tier: 1
+  editions:
+  - year: 2026
+    start: '2026-12-15'
+    end: '2026-12-18'
+    city: Honolulu
+    country: US
+    venue: Hilton Hawaiian Village
+    lat: 21.3069
+    lon: -157.8583
+    format: in_person
+    url: https://cdc2026.ieeecss.org/
+    source: https://cdc2026.ieeecss.org/
+    confidence: high
+  - year: 2027
+    start: '2027-12-14'
+    end: '2027-12-17'
+    city: Lisbon
+    country: PT
+    lat: 38.7251
+    lon: -9.1498
+    format: in_person
+    url: https://cdc2027.ieeecss.org/
+    source: https://cdc2027.ieeecss.org/
+    confidence: high
+- id: acc
+  name: ACC
+  full_name_en: American Control Conference
+  full_name_zh: 美国控制会议
+  url: https://a2c2.org/events/acc
+  organizer: American Automatic Control Council (AACC)
+  tags:
+  - CTRL
+  tier: 2
+  editions:
+  - year: 2026
+    start: '2026-05-26'
+    end: '2026-05-29'
+    city: New Orleans
+    country: US
+    lat: 29.9547
+    lon: -90.0751
+    format: in_person
+    url: https://acc2026.a2c2.org/
+    source: https://acc2026.a2c2.org/
+    confidence: high
+  - year: 2027
+    start: '2027-07-07'
+    end: '2027-07-09'
+    city: Philadelphia
+    country: US
+    lat: 39.9524
+    lon: -75.1636
+    format: in_person
+    url: https://acc2027.a2c2.org/
+    source: https://acc2027.a2c2.org/
+    confidence: high

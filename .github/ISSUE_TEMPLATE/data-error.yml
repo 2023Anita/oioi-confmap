@@ -1,0 +1,31 @@
+name: "报告数据错误 / Report a data error"
+description: 日期、地点、截止时间错了或过期了 · Wrong or outdated date, place or deadline
+title: "[data] "
+labels: [report, data-update]
+body:
+  - type: input
+    id: conference
+    attributes:
+      label: 会议 / Conference
+      description: 名称和年份，或网页上的分享链接 · Name + year, or the share link from the site
+      placeholder: "ASA ANESTHESIOLOGY 2027  /  https://conf.oioi-academy.com/anesthesiology/?c=asa-anesthesiology-2027"
+    validations: { required: true }
+  - type: dropdown
+    id: field
+    attributes:
+      label: 哪里不对 / What is wrong
+      multiple: true
+      options: [Dates 会期, City / venue 地点, Deadline 截止时间, Time zone 时区, Website link 链接, CME 学分, Missing conference 缺少会议, Other 其他]
+    validations: { required: true }
+  - type: textarea
+    id: correct
+    attributes:
+      label: 正确信息 / Correct information
+    validations: { required: true }
+  - type: input
+    id: source
+    attributes:
+      label: 官方来源 / Official source URL
+      description: 必须是学会或会议官网 · Must be the society / congress website
+      placeholder: https://
+    validations: { required: true }

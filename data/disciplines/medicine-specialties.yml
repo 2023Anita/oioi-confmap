@@ -1,0 +1,574 @@
+# Converted from xzx34/conference-map disciplines/medicine.yml (CC BY 4.0)
+# https://github.com/xzx34/conference-map — data © Conference Map contributors, CC BY 4.0
+# https://creativecommons.org/licenses/by/4.0/ . Changes: converted to the OiOi ConfMap schema
+# (data/SCHEMA.md); places split into venue/city/country; deadlines split into date/time/timezone.
+# Edit here from now on; re-running the importer needs --force.
+discipline:
+  slug: medicine-specialties
+  name_zh: 临床专科
+  name_en: Clinical Specialties
+  name_ja: 臨床専門領域
+  parent: medicine
+  tags:
+    ONC:
+      zh: 肿瘤
+      en: Oncology
+      ja: 腫瘍学
+    HEM:
+      zh: 血液
+      en: Hematology
+      ja: 血液学
+    CARD:
+      zh: 心血管
+      en: Cardiology
+      ja: 循環器
+    ENDO:
+      zh: 内分泌与代谢
+      en: Endocrinology & Metabolism
+      ja: 内分泌・代謝
+    RESP:
+      zh: 呼吸
+      en: Respiratory Medicine
+      ja: 呼吸器
+    GI:
+      zh: 消化
+      en: Gastroenterology
+      ja: 消化器
+series:
+- id: asco
+  name: ASCO Annual Meeting
+  full_name_en: American Society of Clinical Oncology Annual Meeting
+  full_name_zh: 美国临床肿瘤学会年会
+  url: https://www.asco.org/annual-meeting
+  organizer: American Society of Clinical Oncology
+  tags:
+  - ONC
+  tier: 1
+  editions:
+  - year: 2026
+    start: '2026-05-29'
+    end: '2026-06-02'
+    city: Chicago
+    country: US
+    venue: McCormick Place
+    lat: 41.85
+    lon: -87.65
+    format: in_person
+    url: https://www.asco.org/annual-meeting
+    deadlines:
+    - type: abstract
+      date: '2026-01-27'
+      time: "23:59"
+      timezone: America/New_York
+      note: Abstract submission
+    source: https://www.asco.org/about-asco/press-center/news-releases/new-research-highlights-lifestyle-treatment-strategies-2026-annual-meeting
+    confidence: high
+  - year: 2027
+    start: '2027-06-04'
+    end: '2027-06-08'
+    city: Chicago
+    country: US
+    venue: McCormick Place
+    lat: 41.85
+    lon: -87.65
+    format: in_person
+    url: https://www.asco.org/annual-meeting
+    deadlines:
+    - type: abstract
+      date: '2027-01-26'
+      time: "23:59"
+      timezone: UTC
+      note: Abstract submission. The submission system says 11:59 PM UTC, the asco.org overview 11:59 PM ET; the
+        earlier time is listed.
+    source: https://asco.confex.com/asco/2027/cfp.cgi
+    confidence: high
+- id: esmo
+  name: ESMO Congress
+  full_name_en: European Society for Medical Oncology Congress
+  full_name_zh: 欧洲肿瘤内科学会年会
+  url: https://www.esmo.org/meeting-calendar
+  organizer: European Society for Medical Oncology
+  tags:
+  - ONC
+  tier: 1
+  editions:
+  - year: 2026
+    start: '2026-10-23'
+    end: '2026-10-27'
+    city: Madrid
+    country: ES
+    lat: 40.4165
+    lon: -3.7026
+    format: in_person
+    url: https://www.esmo.org/meeting-calendar/esmo-congress-2026
+    source: https://www.esmo.org/meeting-calendar/esmo-congress-2026
+    confidence: high
+  - year: 2027
+    start: '2027-09-17'
+    end: '2027-09-21'
+    city: Barcelona
+    country: ES
+    lat: 41.3888
+    lon: 2.159
+    format: in_person
+    url: https://www.esmo.org/meeting-calendar/esmo-congress-2027
+    source: https://www.firabarcelona.com/sector-sal%C3%B3/salut-i-benestar/
+    confidence: high
+- id: aacr
+  name: AACR Annual Meeting
+  full_name_en: American Association for Cancer Research Annual Meeting
+  full_name_zh: 美国癌症研究协会年会
+  url: https://www.aacr.org/
+  organizer: American Association for Cancer Research
+  tags:
+  - ONC
+  tier: 1
+  editions:
+  - year: 2026
+    start: '2026-04-17'
+    end: '2026-04-22'
+    city: San Diego
+    country: US
+    lat: 32.7157
+    lon: -117.1647
+    format: in_person
+    url: https://www.aacr.org/meeting/aacr-annual-meeting-2026/
+    deadlines:
+    - type: abstract
+      date: '2025-11-18'
+      time: "23:59"
+      timezone: America/New_York
+      note: Regular abstracts
+    source: https://www.aacr.org/meeting/aacr-annual-meeting-2026/
+    confidence: high
+  - year: 2027
+    start: '2027-04-02'
+    end: '2027-04-07'
+    city: Orlando
+    country: US
+    venue: Orange County Convention Center
+    lat: 28.5383
+    lon: -81.3792
+    format: in_person
+    url: https://www.aacr.org/meeting/aacr-annual-meeting-2027/
+    deadlines:
+    - type: abstract
+      date: '2026-11-10'
+      time: "23:59"
+      timezone: America/New_York
+      note: Regular abstracts
+    source: https://www.aacr.org/meeting/aacr-annual-meeting-2027/key-dates/
+    confidence: high
+- id: ash
+  name: ASH Annual Meeting
+  full_name_en: American Society of Hematology Annual Meeting and Exposition
+  full_name_zh: 美国血液学会年会
+  url: https://www.hematology.org/meetings/annual-meeting
+  organizer: American Society of Hematology
+  tags:
+  - HEM
+  tier: 1
+  editions:
+  - year: 2026
+    start: '2026-12-12'
+    end: '2026-12-15'
+    city: New Orleans
+    country: US
+    venue: Ernest N. Morial Convention Center
+    lat: 29.9547
+    lon: -90.0751
+    format: in_person
+    url: https://www.hematology.org/meetings/annual-meeting
+    deadlines:
+    - type: abstract
+      date: '2026-08-04'
+      time: "23:59"
+      timezone: America/Los_Angeles
+      note: Abstract submission
+    source: https://www.hematology.org/meetings/annual-meeting/abstracts/call-for-abstracts
+    confidence: high
+  - year: 2027
+    start: '2027-12-04'
+    end: '2027-12-07'
+    city: San Diego
+    country: US
+    lat: 32.7157
+    lon: -117.1647
+    format: in_person
+    url: https://www.hematology.org/meetings/annual-meeting
+    source: https://edge.sitecorecloud.io/americansocea2e-hematology76c5-prod2c48-3de5/media/Project/ash/hematology/Annual-Meeting-Docs/ASH-2026-Annual-Meeting-Program-at-a-Glance.pdf
+    confidence: high
+- id: aha
+  name: AHA Scientific Sessions
+  full_name_en: American Heart Association Scientific Sessions
+  full_name_zh: 美国心脏协会科学年会
+  url: https://professional.heart.org/en/meetings/scientific-sessions
+  organizer: American Heart Association
+  tags:
+  - CARD
+  tier: 1
+  editions:
+  - year: 2026
+    start: '2026-11-06'
+    end: '2026-11-09'
+    city: Chicago
+    country: US
+    venue: McCormick Place
+    lat: 41.85
+    lon: -87.65
+    format: in_person
+    url: https://professional.heart.org/en/meetings/scientific-sessions
+    deadlines:
+    - type: abstract
+      date: '2026-06-08'
+      time: "18:00"
+      timezone: America/Chicago
+      note: Abstract submission (extended deadline)
+    source: https://professional.heart.org/en/-/media/PHD-Files/Meetings/Scientific-Sessions/2026/Abstract-docs/AHA26-General-Abstract-Submission-Guidelines-2026.pdf
+    confidence: high
+  - year: 2027
+    start: '2027-11-05'
+    end: '2027-11-08'
+    city: Boston
+    country: US
+    venue: Thomas M. Menino Convention & Exhibition Center
+    lat: 42.3584
+    lon: -71.0598
+    format: in_person
+    url: https://professional.heart.org/en/meetings/scientific-sessions
+    source: https://exhibitatsessions.org/scientific-sessions/future-meetings/
+    confidence: high
+  - year: 2028
+    start: '2028-11-10'
+    end: '2028-11-13'
+    city: New Orleans
+    country: US
+    venue: Ernest N. Morial Convention Center
+    lat: 29.9547
+    lon: -90.0751
+    format: in_person
+    url: https://professional.heart.org/en/meetings/scientific-sessions
+    source: https://exhibitatsessions.org/scientific-sessions/future-meetings/
+    confidence: high
+- id: esc
+  name: ESC Congress
+  full_name_en: European Society of Cardiology Congress
+  full_name_zh: 欧洲心脏病学会年会
+  url: https://www.escardio.org/events/congresses/esc-congress/
+  organizer: European Society of Cardiology
+  tags:
+  - CARD
+  tier: 1
+  editions:
+  - year: 2026
+    start: '2026-08-28'
+    end: '2026-08-31'
+    city: Munich
+    country: DE
+    venue: Messe München
+    lat: 48.1374
+    lon: 11.5755
+    format: in_person
+    url: https://www.escardio.org/events/congresses/past-congresses/esc-congress-2026/
+    deadlines:
+    - type: abstract
+      date: '2026-03-01'
+      time: "12:00"
+      timezone: Europe/Paris
+      note: Abstract submission
+    source: https://www.escardio.org/events/congresses/esc-congress/call-for-science/abstracts/rules/
+    confidence: high
+  - year: 2027
+    start: '2027-08-27'
+    end: '2027-08-30'
+    city: Milan
+    country: IT
+    lat: 45.4643
+    lon: 9.1895
+    format: in_person
+    url: https://www.escardio.org/events/congresses/esc-congress/
+    deadlines:
+    - type: abstract
+      date: '2027-03-01'
+      time: "12:00"
+      timezone: Europe/Paris
+      note: Abstract submission. ESC gives only the date for 2027; in 2026 submission closed at 12:00 noon CET,
+        so that time is listed until ESC publishes the 2027 one.
+    source: https://www.escardio.org/events/congresses/esc-congress/
+    confidence: high
+  - year: 2028
+    start: '2028-08-25'
+    end: '2028-08-28'
+    city: Paris
+    country: FR
+    lat: 48.8534
+    lon: 2.3488
+    format: in_person
+    url: https://www.escardio.org/events/congresses/esc-congress/future-destinations/
+    source: https://www.escardio.org/events/congresses/esc-congress/future-destinations/
+    confidence: high
+- id: ada
+  name: ADA Scientific Sessions
+  full_name_en: American Diabetes Association Scientific Sessions
+  full_name_zh: 美国糖尿病协会科学年会
+  url: https://professional.diabetes.org/scientific-sessions
+  organizer: American Diabetes Association
+  tags:
+  - ENDO
+  tier: 1
+  editions:
+  - year: 2026
+    start: '2026-06-05'
+    end: '2026-06-08'
+    city: New Orleans
+    country: US
+    venue: Ernest N. Morial Convention Center
+    lat: 29.9547
+    lon: -90.0751
+    format: in_person
+    url: https://professional.diabetes.org/scientific-sessions
+    deadlines:
+    - type: abstract
+      date: '2026-01-05'
+      time: "17:00"
+      timezone: America/New_York
+      note: Abstract submission
+    source: https://professional.diabetes.org/sites/dpro/files/2025-09/2026-Abstract-Submission-Guidelines-09-25.pdf
+    confidence: high
+  - year: 2027
+    start: '2027-06-18'
+    end: '2027-06-21'
+    city: Washington DC
+    country: US
+    lat: 38.8951
+    lon: -77.0364
+    format: in_person
+    url: https://professional.diabetes.org/scientific-sessions
+    deadlines:
+    - type: abstract
+      date: '2027-01-05'
+      time: "17:00"
+      timezone: America/New_York
+      note: Abstract submission
+    source: https://professional.diabetes.org/sites/dpro/files/2026-09/2027-Abstract-Submission-Guidelines.pdf
+    confidence: high
+  - year: 2028
+    start: '2028-06-09'
+    end: '2028-06-12'
+    city: Houston
+    country: US
+    venue: George R. Brown Convention Center
+    lat: 29.7633
+    lon: -95.3633
+    format: in_person
+    url: https://professional.diabetes.org/scientific-sessions
+    source: https://professional.diabetes.org/scientific-sessions
+    confidence: high
+- id: easd
+  name: EASD Annual Meeting
+  full_name_en: Annual Meeting of the European Association for the Study of Diabetes
+  full_name_zh: 欧洲糖尿病研究协会年会
+  url: https://www.easd.org/annual-meeting/
+  organizer: European Association for the Study of Diabetes
+  tags:
+  - ENDO
+  tier: 1
+  editions:
+  - year: 2026
+    start: '2026-09-28'
+    end: '2026-10-02'
+    city: Milan
+    country: IT
+    venue: Allianz MiCo
+    lat: 45.4643
+    lon: 9.1895
+    format: in_person
+    url: https://www.easd.org/annual-meeting/easd-2026/
+    deadlines:
+    - type: abstract
+      date: '2026-04-01'
+      time: "18:00"
+      timezone: Europe/Berlin
+      note: General abstract submission
+    source: https://www.easd.org/annual-meeting/easd-2026/scientific-submissions/
+    confidence: high
+  - year: 2027
+    start: '2027-09-20'
+    end: '2027-09-24'
+    city: Budapest
+    country: HU
+    lat: 47.4984
+    lon: 19.0404
+    format: in_person
+    url: https://www.easd.org/annual-meeting/easd-2027/
+    source: https://www.easd.org/annual-meeting/easd-2027/
+    confidence: high
+- id: ers
+  name: ERS Congress
+  full_name_en: European Respiratory Society International Congress
+  full_name_zh: 欧洲呼吸学会年会
+  url: https://www.ersnet.org/congress-and-events/congress/
+  organizer: European Respiratory Society
+  tags:
+  - RESP
+  tier: 1
+  editions:
+  - year: 2026
+    start: '2026-09-05'
+    end: '2026-09-09'
+    city: Barcelona
+    country: ES
+    venue: Fira Gran Via
+    lat: 41.3888
+    lon: 2.159
+    format: in_person
+    url: https://www.ersnet.org/congress-and-events/congress/
+    deadlines:
+    - type: abstract
+      date: '2026-02-12'
+      time: "23:59"
+      timezone: Europe/Zurich
+      note: Abstract and clinical case submission
+    source: https://www.ersnet.org/news-and-features/news/registration-opens-for-ers-congress-2026-barcelona/
+    confidence: high
+  - year: 2027
+    start: '2027-09-11'
+    end: '2027-09-14'
+    city: Milan
+    country: IT
+    venue: Allianz MiCo
+    lat: 45.4643
+    lon: 9.1895
+    format: in_person
+    url: https://www.ersnet.org/congress-and-events/congress/
+    deadlines:
+    - type: abstract
+      date: '2027-02-04'
+      time: "23:59"
+      timezone: Europe/Zurich
+      note: Abstract and clinical case submission
+    source: https://www.ersnet.org/congress-and-events/congress/abstract-and-clinical-case-submission/
+    confidence: high
+- id: ats
+  name: ATS International Conference
+  full_name_en: American Thoracic Society International Conference
+  full_name_zh: 美国胸科学会国际会议
+  url: https://site.thoracic.org/events/ats-international-conference
+  organizer: American Thoracic Society
+  tags:
+  - RESP
+  tier: 1
+  editions:
+  - year: 2026
+    start: '2026-05-15'
+    end: '2026-05-20'
+    city: Orlando
+    country: US
+    venue: Orange County Convention Center
+    lat: 28.5383
+    lon: -81.3792
+    format: in_person
+    url: https://site.thoracic.org/events/ats-2026-international-conference
+    source: https://site.thoracic.org/events/ats-2026-international-conference
+    confidence: high
+  - year: 2027
+    start: '2027-05-14'
+    end: '2027-05-19'
+    city: New Orleans
+    country: US
+    lat: 29.9547
+    lon: -90.0751
+    format: in_person
+    url: https://site.thoracic.org/events/ats-international-conference
+    deadlines:
+    - type: abstract
+      date: '2026-11-04'
+      time: "17:00"
+      timezone: America/New_York
+      note: Scientific abstracts and case reports
+    source: https://site.thoracic.org/conference/program/call-for-scientific-abstracts-and-case-reports
+    confidence: high
+  - year: 2028
+    start: '2028-05-19'
+    end: '2028-05-24'
+    city: San Francisco
+    country: US
+    lat: 37.7749
+    lon: -122.4194
+    format: in_person
+    url: https://site.thoracic.org/conference/attendees/future-conferences
+    source: https://site.thoracic.org/conference/attendees/future-conferences
+    confidence: high
+- id: ddw
+  name: DDW
+  full_name_en: Digestive Disease Week
+  full_name_zh: 美国消化疾病周
+  url: https://ddw.org/
+  organizer: AASLD, AGA, ASGE and SSAT
+  tags:
+  - GI
+  tier: 1
+  editions:
+  - year: 2026
+    start: '2026-05-02'
+    end: '2026-05-05'
+    city: Chicago
+    country: US
+    venue: McCormick Place
+    lat: 41.85
+    lon: -87.65
+    format: in_person
+    url: https://ddw.org/
+    source: https://news.ddw.org/news/mark-your-calendar-dates-for-ddw-2026-you-need-to-know/
+    confidence: high
+  - year: 2027
+    start: '2027-05-15'
+    end: '2027-05-18'
+    city: Washington DC
+    country: US
+    lat: 38.8951
+    lon: -77.0364
+    format: in_person
+    url: https://ddw.org/
+    deadlines:
+    - type: abstract
+      date: '2026-12-02'
+      time: "21:00"
+      timezone: America/New_York
+      note: General abstract submission
+    source: https://news.ddw.org/news/save-the-date-for-ddw-2027/
+    checked: '2026-12-02'
+    confidence: high
+- id: ueg
+  name: UEG Week
+  full_name_en: United European Gastroenterology Week
+  full_name_zh: 欧洲消化疾病周
+  url: https://ueg.eu/week
+  organizer: United European Gastroenterology
+  tags:
+  - GI
+  tier: 1
+  editions:
+  - year: 2026
+    start: '2026-10-17'
+    end: '2026-10-20'
+    city: Barcelona
+    country: ES
+    lat: 41.3888
+    lon: 2.159
+    format: in_person
+    url: https://ueg.eu/week
+    source: https://web.archive.org/web/20260922175849/https://ueg.eu/week
+    confidence: high
+  - year: 2027
+    start: '2027-10-16'
+    end: '2027-10-19'
+    city: Copenhagen
+    country: DK
+    venue: Bella Center
+    lat: 55.6759
+    lon: 12.5655
+    format: in_person
+    url: https://ueg.eu/week
+    source: https://ueg.eu/week
+    confidence: high

@@ -1,0 +1,250 @@
+# OiOi ConfMap — curated discipline file. Schema: see data/SOURCES-medical.md (extends
+# xzx34/conference-map disciplines/SCHEMA.md). Every edition was checked against the page in `source`
+# on `checked`; confidence: medium = only a secondary source or an official page with missing details.
+# Unknown values are "TBD" — never guessed. Deadline timezone "TBD" = organiser did not state one.
+# See also anesthesiology.yml: WCRAPM, ESRA, ASRA RAAPM (regional anaesthesia & acute pain).
+discipline:
+  slug: pain
+  name_zh: 疼痛医学
+  name_en: Pain Medicine
+  name_ja: 疼痛医学
+  parent: medicine
+  tags:
+    GEN:
+      zh: 疼痛医学
+      en: Pain Medicine
+series:
+- id: iasp-wcp
+  name: IASP World Congress on Pain
+  full_name_en: World Congress on Pain of the International Association for the Study of Pain
+  full_name_zh: 国际疼痛研究协会世界疼痛大会
+  url: https://www.iasp-pain.org/world-congress-on-pain
+  organizer: International Association for the Study of Pain (IASP)
+  tags:
+  - GEN
+  sub: GEN
+  keywords:
+  - pain-science
+  - global
+  tier: 1
+  checked: '2026-12-03'
+  notes: Biennial
+  editions:
+  - year: 2026
+    id: iasp-wcp-2026
+    start: '2026-10-26'
+    end: '2026-10-30'
+    city: Bangkok
+    country: TH
+    venue: Bangkok International Trade & Exhibition Centre (BITEC)
+    format: in_person
+    deadlines: []
+    source: https://www.iasp-pain.org/event/iasp-2026-world-congress-on-pain
+    checked: '2026-12-03'
+    confidence: high
+    notes: '21st Announced deadline(s), time zone not stated by organiser (needs check): abstract 2026-02-15 23:59
+      (Poster abstracts (closed)).'
+  - year: 2028
+    id: iasp-wcp-2028
+    start: '2028-10-04'
+    end: '2028-10-07'
+    city: Geneva
+    country: CH
+    venue: Palexpo
+    format: in_person
+    deadlines: []
+    source: https://www.geneve.com/fileadmin/user_upload/B2C/Pages/What_s_on/CVB_link-in-bio/Flyer_IASP28_web.pdf
+    checked: '2026-12-03'
+    confidence: high
+    notes: 22nd; dates also announced by IASP (save-the-date, Oct 2026)
+- id: efic-congress
+  name: EFIC Congress (Pain in Europe)
+  full_name_en: Congress of the European Pain Federation EFIC — Pain in Europe
+  full_name_zh: 欧洲疼痛联合会大会
+  url: https://europeanpainfederation.eu/efic2027
+  organizer: European Pain Federation (EFIC)
+  tags:
+  - GEN
+  sub: GEN
+  keywords:
+  - pain-science
+  - clinical-pain
+  tier: 1
+  checked: '2026-12-03'
+  notes: Biennial
+  editions:
+  - year: 2027
+    id: efic-congress-2027
+    start: '2027-04-21'
+    end: '2027-04-23'
+    city: Glasgow
+    country: GB
+    venue: Scottish Event Campus (SEC)
+    format: in_person
+    deadlines:
+    - type: abstract
+      date: '2026-09-30'
+      time: '23:59'
+      timezone: Europe/Brussels
+      label: Abstracts round 1 (23:59 CET; closed)
+      note: Abstracts round 1 (23:59 CET; closed)
+    - type: early_bird_registration
+      date: '2026-12-14'
+      time: '23:59'
+      timezone: Europe/Brussels
+      label: Early registration (23:59 CET)
+      note: Early registration (23:59 CET)
+    source: https://europeanpainfederation.eu/efic2027/efic2027-abstract-submission
+    checked: '2026-12-03'
+    confidence: high
+    notes: 15th (Pain in Europe XV); late-breaking abstracts open mid-December 2026 (deadline TBD)
+- id: aapm-painconnect
+  name: AAPM PainConnect
+  full_name_en: PainConnect — Annual Meeting of the American Academy of Pain Medicine
+  full_name_zh: 美国疼痛医学会年会
+  url: https://painconnect.org/
+  organizer: American Academy of Pain Medicine (AAPM)
+  tags:
+  - GEN
+  sub: GEN
+  keywords:
+  - clinical-pain
+  - interventional
+  tier: 1
+  checked: '2026-12-03'
+  editions:
+  - year: 2027
+    id: aapm-painconnect-2027
+    start: '2027-03-18'
+    end: '2027-03-21'
+    city: Orlando
+    country: US
+    venue: Hyatt Regency Grand Cypress Resort
+    format: in_person
+    deadlines:
+    - type: abstract
+      date: '2026-11-11'
+      time: '23:59'
+      timezone: America/New_York
+      label: Poster abstracts (11:59 PM Eastern; closed)
+      note: Poster abstracts (11:59 PM Eastern; closed)
+    cme: true
+    source: https://painconnect.org/call-for-poster-abstracts
+    checked: '2026-12-03'
+    confidence: high
+  - year: 2028
+    id: aapm-painconnect-2028
+    start: '2028-03-08'
+    end: '2028-03-12'
+    city: New Orleans
+    country: US
+    venue: Hyatt Regency New Orleans
+    format: in_person
+    deadlines: []
+    source: https://painconnect.org/about-painconnect
+    checked: '2026-12-03'
+    confidence: high
+- id: asra-pain-meeting
+  name: ASRA Pain Medicine Meeting (Fall)
+  full_name_en: Annual Pain Medicine Meeting of ASRA Pain Medicine
+  full_name_zh: 美国区域麻醉与疼痛医学会疼痛医学年会（秋季）
+  url: https://asra.com/events-education/pain-medicine-meeting
+  organizer: American Society of Regional Anesthesia and Pain Medicine (ASRA)
+  tags:
+  - GEN
+  sub: GEN
+  keywords:
+  - chronic-pain
+  - interventional
+  tier: 2
+  checked: '2026-12-03'
+  editions:
+  - year: 2026
+    id: asra-pain-meeting-2026
+    start: '2026-11-05'
+    end: '2026-11-07'
+    city: Tampa
+    country: US
+    venue: JW Marriott Tampa Water Street
+    format: in_person
+    deadlines:
+    - type: abstract
+      date: '2026-08-10'
+      time: '23:59'
+      timezone: America/New_York
+      label: Abstracts (11:59 pm ET)
+      note: Abstracts (11:59 pm ET)
+    - type: early_bird_registration
+      date: '2026-09-17'
+      time: '23:59'
+      timezone: America/New_York
+    cme: true
+    source: https://asra.com/events-education/pain-medicine-meeting
+    checked: '2026-12-03'
+    confidence: high
+    notes: 25th
+  - year: 2027
+    id: asra-pain-meeting-2027
+    start: '2027-11-18'
+    end: '2027-11-20'
+    city: Atlanta
+    country: US
+    venue: Atlanta Marriott Marquis
+    format: in_person
+    deadlines: []
+    source: https://asra.com/events-education/event-item/2027/11/18/events/26th-annual-pain-medicine-meeting
+    checked: '2026-12-03'
+    confidence: high
+    notes: 26th
+  - year: 2028
+    id: asra-pain-meeting-2028
+    start: '2028-11-16'
+    end: TBD
+    city: New Orleans
+    country: US
+    format: in_person
+    deadlines: []
+    source: https://asra.com/events-education/annual-meetings
+    checked: '2026-12-03'
+    confidence: high
+    notes: 27th
+- id: casp-cma-pain
+  name: CASP 中华医学会疼痛学分会学术年会
+  full_name_en: Annual Meeting of the Chinese Association for the Study of Pain (CMA Pain Branch)
+  full_name_zh: 中华医学会疼痛学分会学术年会
+  url: http://casp.ijournals.cn/
+  organizer: 中华医学会疼痛学分会
+  tags:
+  - GEN
+  sub: GEN
+  keywords:
+  - clinical-pain
+  tier: 1
+  checked: '2026-12-03'
+  editions:
+  - year: 2026
+    id: casp-cma-pain-2026
+    start: '2026-09-04'
+    end: '2026-09-06'
+    city: Hangzhou
+    country: CN
+    venue: 杭州开元名都大酒店 (Hangzhou New Century Grand Hotel)
+    format: in_person
+    deadlines: []
+    source: http://casp.ijournals.cn/zgttyx/news/view/20260824155238001
+    checked: '2026-12-03'
+    confidence: high
+    notes: '第二十二届; deadline from 中南大学期刊中心 reprint of the society notice Announced deadline(s), time zone not stated
+      by organiser (needs check): abstract 2026-07-15 23:59 (截稿 (eventomeeting.com/casp2026)).'
+  - year: 2027
+    id: casp-cma-pain-2027
+    start: TBD
+    end: TBD
+    city: TBD
+    country: CN
+    format: in_person
+    deadlines: []
+    source: http://casp.ijournals.cn/
+    checked: '2026-12-03'
+    confidence: medium
+    notes: Not yet announced

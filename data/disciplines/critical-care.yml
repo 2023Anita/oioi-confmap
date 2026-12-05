@@ -1,0 +1,438 @@
+# OiOi ConfMap — curated discipline file. Schema: see data/SOURCES-medical.md (extends
+# xzx34/conference-map disciplines/SCHEMA.md). Every edition was checked against the page in `source`
+# on `checked`; confidence: medium = only a secondary source or an official page with missing details.
+# Unknown values are "TBD" — never guessed. Deadline timezone "TBD" = organiser did not state one.
+discipline:
+  slug: critical-care
+  name_zh: 重症医学
+  name_en: Critical Care Medicine
+  name_ja: 集中治療医学
+  parent: medicine
+  tags:
+    GEN:
+      zh: 综合重症
+      en: General Critical Care
+    PULM:
+      zh: 呼吸与危重症
+      en: Pulmonary & Critical Care
+series:
+- id: sccm-congress
+  name: SCCM Critical Care Congress
+  full_name_en: Critical Care Congress of the Society of Critical Care Medicine
+  full_name_zh: 美国重症医学会年会
+  url: https://sccm.org/annual-congress
+  organizer: Society of Critical Care Medicine (SCCM)
+  tags:
+  - GEN
+  sub: GEN
+  keywords:
+  - general-critical-care
+  tier: 1
+  checked: '2026-12-03'
+  editions:
+  - year: 2026
+    id: sccm-congress-2026
+    start: '2026-03-22'
+    end: '2026-03-24'
+    city: Chicago
+    country: US
+    format: in_person
+    deadlines: []
+    cme: true
+    source: https://sccm.org/annual-congress/program
+    checked: '2026-12-03'
+    confidence: high
+  - year: 2027
+    id: sccm-congress-2027
+    start: '2027-03-14'
+    end: '2027-03-16'
+    city: San Diego
+    country: US
+    venue: San Diego Convention Center
+    format: in_person
+    deadlines:
+    - type: abstract
+      date: '2026-09-03'
+      time: '23:59'
+      timezone: America/Chicago
+      label: Abstracts & case reports (11:59 pm CT; closed)
+      note: Abstracts & case reports (11:59 pm CT; closed); official page only says 'now closed'; date/time from
+        secondary (abstractsdue.ie quoting SCCM)
+    cme: true
+    source: https://sccm.org/annual-congress/future-congress-dates
+    checked: '2026-12-03'
+    confidence: high
+    notes: Pre-Congress 12–13 Mar 2027
+  - year: 2028
+    id: sccm-congress-2028
+    start: '2028-04-09'
+    end: '2028-04-11'
+    city: Baltimore
+    country: US
+    format: in_person
+    deadlines: []
+    source: https://sccm.org/annual-congress/future-congress-dates
+    checked: '2026-12-03'
+    confidence: high
+- id: esicm-lives
+  name: ESICM LIVES
+  full_name_en: Annual Congress of the European Society of Intensive Care Medicine
+  full_name_zh: 欧洲重症医学会年会
+  url: https://www.esicm.org/congresses-events/
+  organizer: European Society of Intensive Care Medicine (ESICM)
+  tags:
+  - GEN
+  sub: GEN
+  keywords:
+  - general-critical-care
+  tier: 1
+  checked: '2026-12-03'
+  editions:
+  - year: 2026
+    id: esicm-lives-2026
+    start: '2026-10-10'
+    end: '2026-10-14'
+    city: Lisbon
+    country: PT
+    venue: CCL Lisboa Congress Centre
+    format: in_person
+    deadlines: []
+    cme: true
+    source: https://www.esicm.org/events/39th-annual-congress-lisbon
+    checked: '2026-12-03'
+    confidence: high
+    notes: '39th; pre-congress courses 10–11 Oct Announced deadline(s), time zone not stated by organiser (needs
+      check): abstract 2026-04-22 23:59 (Abstracts (closed)).'
+  - year: 2027
+    id: esicm-lives-2027
+    start: '2027-09-25'
+    end: '2027-09-29'
+    city: Copenhagen
+    country: DK
+    venue: BCC Bella Center Copenhagen
+    format: in_person
+    deadlines: []
+    source: https://www.esicm.org/events/40th-annual-congress-copenhagen
+    checked: '2026-12-03'
+    confidence: high
+    notes: 40th; registration opens May 2027; abstract dates TBD
+- id: isicem
+  name: ISICEM Brussels
+  full_name_en: International Symposium on Intensive Care and Emergency Medicine
+  full_name_zh: 布鲁塞尔国际重症与急诊医学研讨会
+  url: https://www.isicem.org/
+  organizer: ISICEM (Erasme University Hospital, Brussels)
+  tags:
+  - GEN
+  sub: GEN
+  keywords:
+  - general-critical-care
+  - emergency
+  tier: 1
+  checked: '2026-12-03'
+  editions:
+  - year: 2027
+    id: isicem-2027
+    start: '2027-03-09'
+    end: '2027-03-12'
+    city: Brussels
+    country: BE
+    venue: SQUARE – Brussels Meeting Centre
+    format: in_person
+    deadlines:
+    - type: abstract
+      date: '2026-12-15'
+      time: '13:00'
+      timezone: Europe/Brussels
+      label: Abstracts (exceptionally extended from 1 Dec 23:59 CET)
+      note: Abstracts (exceptionally extended from 1 Dec 23:59 CET)
+    - type: early_bird_registration
+      date: '2027-01-06'
+      time: '23:59'
+      timezone: Europe/Brussels
+      label: Early-bird registration
+      note: Early-bird registration
+    cme: true
+    source: https://www.isicem.org/practical-info
+    checked: '2026-12-03'
+    confidence: high
+    notes: 46th
+- id: chest-annual
+  name: CHEST Annual Meeting
+  full_name_en: CHEST Annual Meeting of the American College of Chest Physicians
+  full_name_zh: 美国胸科医师学会年会
+  url: https://www.chestnet.org/learning-and-events/events/chest-annual-meeting
+  organizer: American College of Chest Physicians (CHEST)
+  tags:
+  - PULM
+  sub: PULM
+  keywords:
+  - pulmonary
+  - critical-care
+  - sleep
+  tier: 1
+  checked: '2026-12-03'
+  editions:
+  - year: 2026
+    id: chest-annual-2026
+    start: '2026-10-18'
+    end: '2026-10-21'
+    city: Phoenix
+    country: US
+    format: in_person
+    deadlines:
+    - type: abstract
+      date: '2026-02-26'
+      time: '14:00'
+      timezone: America/Chicago
+      label: Abstracts & case reports (2 pm CT)
+      note: Abstracts & case reports (2 pm CT)
+    - type: late_breaking
+      date: '2026-08-12'
+      time: '14:00'
+      timezone: America/Chicago
+    cme: true
+    source: https://info.chestnet.org/chest-call-for-abstracts
+    checked: '2026-12-03'
+    confidence: high
+  - year: 2027
+    id: chest-annual-2027
+    start: '2027-10-24'
+    end: '2027-10-27'
+    city: Vancouver
+    country: CA
+    format: in_person
+    deadlines: []
+    cme: true
+    source: https://www.chestnet.org/learning-and-events/events/chest-annual-meeting
+    checked: '2026-12-03'
+    confidence: high
+    notes: Call for abstracts reopens 2027 (date TBD); call for topics closed 2026-12-01
+  - year: 2028
+    id: chest-annual-2028
+    start: '2028-10-08'
+    end: '2028-10-11'
+    city: Denver
+    country: US
+    format: in_person
+    deadlines: []
+    source: https://www.chestnet.org/learning-and-events
+    checked: '2026-12-03'
+    confidence: high
+- id: ats-ic
+  name: ATS International Conference
+  full_name_en: American Thoracic Society International Conference
+  full_name_zh: 美国胸科学会国际会议
+  url: https://site.thoracic.org/events/ats-international-conference
+  organizer: American Thoracic Society (ATS)
+  tags:
+  - PULM
+  sub: PULM
+  keywords:
+  - pulmonary
+  - critical-care
+  - sleep
+  tier: 1
+  checked: '2026-12-03'
+  editions:
+  - year: 2026
+    id: ats-ic-2026
+    start: '2026-05-15'
+    end: '2026-05-20'
+    city: Orlando
+    country: US
+    venue: Orange County Convention Center
+    format: in_person
+    deadlines: []
+    source: https://site.thoracic.org/events/ats-2026-international-conference
+    checked: null
+    confidence: high
+    imported_from: xzx34/conference-map medicine.yml (CC BY 4.0), upstream-checked; not re-verified 2026-12-03
+  - year: 2027
+    id: ats-ic-2027
+    start: '2027-05-14'
+    end: '2027-05-19'
+    city: New Orleans
+    country: US
+    format: in_person
+    deadlines:
+    - type: abstract
+      date: '2026-11-04'
+      time: '17:00'
+      timezone: America/New_York
+      label: Scientific abstracts & case reports
+      note: Scientific abstracts & case reports
+    source: https://site.thoracic.org/conference/program/call-for-scientific-abstracts-and-case-reports
+    checked: null
+    confidence: high
+    imported_from: xzx34/conference-map medicine.yml (CC BY 4.0), upstream-checked; not re-verified 2026-12-03
+  - year: 2028
+    id: ats-ic-2028
+    start: '2028-05-19'
+    end: '2028-05-24'
+    city: San Francisco
+    country: US
+    format: in_person
+    deadlines: []
+    source: https://site.thoracic.org/conference/attendees/future-conferences
+    checked: null
+    confidence: high
+    imported_from: xzx34/conference-map medicine.yml (CC BY 4.0), upstream-checked; not re-verified 2026-12-03
+- id: wcicc
+  name: WCICC (World Congress of Intensive & Critical Care)
+  full_name_en: World Congress of Intensive and Critical Care
+  full_name_zh: 世界重症医学大会
+  url: https://www.wficc.com/
+  organizer: World Federation of Intensive and Critical Care (WFICC)
+  tags:
+  - GEN
+  sub: GEN
+  keywords:
+  - general-critical-care
+  - global
+  tier: 1
+  checked: '2026-12-03'
+  notes: Annual from 2027 (previously biennial)
+  editions:
+  - year: 2027
+    id: wcicc-2027
+    start: TBD
+    end: TBD
+    city: Delhi
+    country: IN
+    format: in_person
+    deadlines: []
+    source: https://www.wficc.com/news/future-world-congress-hosts-and-locations-announced
+    checked: '2026-12-03'
+    confidence: medium
+    notes: 18th; hosted by Indian Society of Critical Care Medicine; dates not announced
+  - year: 2028
+    id: wcicc-2028
+    start: TBD
+    end: TBD
+    city: Dubai
+    country: AE
+    format: in_person
+    deadlines: []
+    source: https://www.wficc.com/news/future-world-congress-hosts-and-locations-announced
+    checked: '2026-12-03'
+    confidence: high
+    notes: 19th; Emirates Intensive Care Society
+  - year: 2029
+    id: wcicc-2029
+    start: '2029-08-31'
+    end: '2029-09-03'
+    city: Kyoto
+    country: JP
+    venue: Kyoto International Conference Center
+    format: in_person
+    deadlines: []
+    source: https://www.jsicm.org/news/news251104.html
+    checked: '2026-12-03'
+    confidence: high
+    notes: 20th; joint with 56th JSICM
+- id: csccm-cma
+  name: CSCCM 全国重症医学大会
+  full_name_en: National Congress of the Chinese Society of Critical Care Medicine (CMA)
+  full_name_zh: 中华医学会重症医学大会
+  url: https://csccm.cma.org.cn/
+  organizer: Chinese Society of Critical Care Medicine, Chinese Medical Association
+  tags:
+  - GEN
+  sub: GEN
+  keywords:
+  - general-critical-care
+  tier: 1
+  checked: '2026-12-03'
+  editions:
+  - year: 2026
+    id: csccm-cma-2026
+    start: '2026-05-28'
+    end: '2026-05-31'
+    city: Xi'an
+    country: CN
+    venue: Xi'an International Expo Center (西安国际会展中心)
+    format: in_person
+    deadlines:
+    - type: abstract
+      date: '2026-04-15'
+      time: '12:00'
+      timezone: Asia/Shanghai
+      label: 征文截止 (noon; site banner shows 04-24, later)
+      note: 征文截止 (noon; site banner shows 04-24, later); two official dates; earlier one listed
+    source: https://csccm2026.sciconf.cn/
+    checked: '2026-12-03'
+    confidence: high
+    notes: 第20次
+  - year: 2027
+    id: csccm-cma-2027
+    start: TBD
+    end: TBD
+    city: Suzhou
+    country: CN
+    format: in_person
+    deadlines: []
+    source: https://csccm.org.cn/?p=22461
+    checked: '2026-12-03'
+    confidence: medium
+    notes: '''5月 江苏苏州 中华医学会重症医学分会2027年学术会议'' per CSCCM-affiliated calendar (csccm.org.cn, 危重病专委会) — needs check'
+- id: jsicm
+  name: JSICM Annual Meeting
+  full_name_en: Annual Meeting of the Japanese Society of Intensive Care Medicine
+  full_name_zh: 日本重症医学会年会
+  full_name_ja: 日本集中治療医学会学術集会
+  url: https://www.jsicm.org/meeting/annual.html
+  organizer: Japanese Society of Intensive Care Medicine (JSICM)
+  tags:
+  - GEN
+  sub: GEN
+  keywords:
+  - general-critical-care
+  tier: 2
+  checked: '2026-12-03'
+  editions:
+  - year: 2026
+    id: jsicm-2026
+    start: '2026-03-05'
+    end: '2026-03-07'
+    city: Yokohama
+    country: JP
+    venue: Pacifico Yokohama
+    format: in_person
+    deadlines: []
+    source: https://www.jsicm.org/meeting/index.html
+    checked: '2026-12-03'
+    confidence: high
+    notes: 53rd
+  - year: 2027
+    id: jsicm-2027
+    start: '2027-05-12'
+    end: '2027-05-14'
+    city: Kyoto
+    country: JP
+    venue: Kyoto International Conference Center / The Prince Kyoto Takaragaike
+    format: in_person
+    deadlines:
+    - type: abstract
+      date: '2026-10-20'
+      time: '12:00'
+      timezone: Asia/Tokyo
+      label: 公募・一般演題 (noon JST; closed)
+      note: 公募・一般演題 (noon JST; closed)
+    source: https://www.jsicm.org/meeting/jsicm54
+    checked: '2026-12-03'
+    confidence: high
+    notes: 54th
+  - year: 2028
+    id: jsicm-2028
+    start: '2028-05-18'
+    end: '2028-05-20'
+    city: Yokohama
+    country: JP
+    venue: Pacifico Yokohama
+    format: in_person
+    deadlines: []
+    source: https://www.jsicm.org/meeting/annual.html
+    checked: '2026-12-03'
+    confidence: high
+    notes: 55th

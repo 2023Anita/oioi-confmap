@@ -1,0 +1,841 @@
+# OiOi ConfMap — curated discipline file. Schema: see data/SOURCES-medical.md (extends
+# xzx34/conference-map disciplines/SCHEMA.md). Every edition was checked against the page in `source`
+# on `checked`; confidence: medium = only a secondary source or an official page with missing details.
+# Unknown values are "TBD" — never guessed. Deadline timezone "TBD" = organiser did not state one.
+# CSA (麻醉), CAA, CSCCM (重症), CASP (疼痛) live in anesthesiology/critical-care/pain.yml — not duplicated.
+# Chinese deadlines: organisers rarely state time/timezone (Asia/Shanghai implied) -> timezone TBD.
+discipline:
+  slug: medicine-cn
+  name_zh: 中国及东亚全国性医学会议
+  name_en: China & East Asia National Medical Congresses
+  name_ja: 中国・東アジアの全国医学会
+  parent: medicine
+  tags:
+    CARD:
+      zh: 心血管
+      en: Cardiology
+    SURG:
+      zh: 外科
+      en: Surgery
+    IM:
+      zh: 内科
+      en: Internal Medicine
+    RESP:
+      zh: 呼吸
+      en: Respiratory
+    GI:
+      zh: 消化
+      en: Gastroenterology
+    ENDO:
+      zh: 内分泌
+      en: Endocrinology
+    NEURO:
+      zh: 神经
+      en: Neurology & Neurosurgery
+    EM:
+      zh: 急诊
+      en: Emergency Medicine
+    PED:
+      zh: 儿科
+      en: Pediatrics
+    OBGYN:
+      zh: 妇产科
+      en: Obstetrics & Gynecology
+    ORTHO:
+      zh: 骨科
+      en: Orthopaedics
+    RAD:
+      zh: 放射
+      en: Radiology
+    NEPH:
+      zh: 肾脏
+      en: Nephrology
+    HEM:
+      zh: 血液
+      en: Hematology
+    RHEUM:
+      zh: 风湿
+      en: Rheumatology
+    OPH:
+      zh: 眼科
+      en: Ophthalmology
+series:
+- id: csc-cma
+  name: 中华医学会心血管年会 (CSC)
+  full_name_en: Annual Congress of the Chinese Society of Cardiology, CMA
+  full_name_zh: 中华医学会心血管年会 (CSC)
+  url: http://csc2026.cnconf.com/msite/channel/cn/19494.html
+  organizer: 中华医学会 Chinese Medical Association (CMA)
+  tags:
+  - CARD
+  sub: CARD
+  keywords:
+  - card
+  tier: 1
+  checked: '2026-12-03'
+  editions:
+  - year: 2026
+    id: csc-cma-2026
+    start: '2026-11-12'
+    end: '2026-11-15'
+    city: Guangzhou
+    country: CN
+    venue: 广州白云国际会议中心国际会堂
+    format: in_person
+    deadlines: []
+    source: http://csc2026.cnconf.com/msite/channel/cn/19494.html
+    checked: '2026-12-03'
+    confidence: high
+    notes: '第二十八次 (CSC2026) Announced deadline(s), time zone not stated by organiser (needs check): abstract 2026-07-31
+      23:59 (投稿截止 (info page; homepage says 2026-08-07 — earlier listed)).'
+  - year: 2027
+    id: csc-cma-2027
+    start: TBD
+    end: TBD
+    city: TBD
+    country: CN
+    format: in_person
+    deadlines: []
+    source: http://csc2026.cnconf.com/msite/channel/cn/19494.html
+    checked: '2026-12-03'
+    confidence: medium
+    notes: 2027 edition not yet announced (CMA 2027 plan usually published in January)
+- id: css-cma-surgery
+  name: 中华医学会外科学分会学术年会 (CMA Surgery)
+  full_name_en: Annual Meeting of the Chinese Society of Surgery, CMA
+  full_name_zh: 中华医学会外科学分会学术年会 (CMA Surgery)
+  url: https://cmacss2026.tiemeeting.com/CN/Contents/47845.html
+  organizer: 中华医学会 Chinese Medical Association (CMA)
+  tags:
+  - SURG
+  sub: SURG
+  keywords:
+  - surg
+  tier: 1
+  checked: '2026-12-03'
+  editions:
+  - year: 2026
+    id: css-cma-surgery-2026
+    start: '2026-09-10'
+    end: '2026-09-13'
+    city: Beijing
+    country: CN
+    venue: 北京首都国际会议中心
+    format: in_person
+    deadlines: []
+    source: https://cmacss2026.tiemeeting.com/CN/Contents/47845.html
+    checked: '2026-12-03'
+    confidence: high
+    notes: 2026年学术年会
+  - year: 2027
+    id: css-cma-surgery-2027
+    start: TBD
+    end: TBD
+    city: TBD
+    country: CN
+    format: in_person
+    deadlines: []
+    source: https://cmacss2026.tiemeeting.com/CN/Contents/47845.html
+    checked: '2026-12-03'
+    confidence: medium
+    notes: 2027 edition not yet announced (CMA 2027 plan usually published in January)
+- id: csim-cma
+  name: 中华医学会内科学学术会议 (CMA Internal Medicine)
+  full_name_en: National Congress of Internal Medicine, Chinese Society of Internal Medicine (CMA)
+  full_name_zh: 中华医学会内科学学术会议 (CMA Internal Medicine)
+  url: https://csim2026.sciconf.cn/
+  organizer: 中华医学会 Chinese Medical Association (CMA)
+  tags:
+  - IM
+  sub: IM
+  keywords:
+  - im
+  tier: 1
+  checked: '2026-12-03'
+  editions:
+  - year: 2026
+    id: csim-cma-2026
+    start: '2026-12-04'
+    end: '2026-12-06'
+    city: Shenzhen
+    country: CN
+    format: in_person
+    deadlines: []
+    source: https://csim2026.sciconf.cn/
+    checked: '2026-12-03'
+    confidence: high
+    notes: '第二十七次; sciconf list still shows 09-17~19 Guangdong — meeting site (Dec 4–6, Shenzhen) used Announced
+      deadline(s), time zone not stated by organiser (needs check): abstract 2026-08-05 23:59 (征文截稿).'
+  - year: 2027
+    id: csim-cma-2027
+    start: TBD
+    end: TBD
+    city: TBD
+    country: CN
+    format: in_person
+    deadlines: []
+    source: https://csim2026.sciconf.cn/
+    checked: '2026-12-03'
+    confidence: medium
+    notes: 2027 edition not yet announced (CMA 2027 plan usually published in January)
+- id: cts-cma
+  name: 中华医学会呼吸病学年会 (CTS)
+  full_name_en: Annual Congress of the Chinese Thoracic Society, CMA
+  full_name_zh: 中华医学会呼吸病学年会 (CTS)
+  url: https://cts2026.sciconf.cn/
+  organizer: 中华医学会 Chinese Medical Association (CMA)
+  tags:
+  - RESP
+  sub: RESP
+  keywords:
+  - resp
+  tier: 1
+  checked: '2026-12-03'
+  editions:
+  - year: 2026
+    id: cts-cma-2026
+    start: '2026-09-16'
+    end: '2026-09-20'
+    city: Guangzhou
+    country: CN
+    format: in_person
+    deadlines: []
+    source: https://cts2026.sciconf.cn/
+    checked: '2026-12-03'
+    confidence: high
+    notes: '第二十七次呼吸病学学术会议 Announced deadline(s), time zone not stated by organiser (needs check): abstract 2026-06-21
+      23:59 (征文投稿截止).'
+  - year: 2027
+    id: cts-cma-2027
+    start: TBD
+    end: TBD
+    city: TBD
+    country: CN
+    format: in_person
+    deadlines: []
+    source: https://cts2026.sciconf.cn/
+    checked: '2026-12-03'
+    confidence: medium
+    notes: 2027 edition not yet announced (CMA 2027 plan usually published in January)
+- id: csgd-cma
+  name: 中华医学会消化系病学术会议 (CMA Gastroenterology)
+  full_name_en: National Congress of the Chinese Society of Gastroenterology, CMA
+  full_name_zh: 中华医学会消化系病学术会议 (CMA Gastroenterology)
+  url: https://csgd2026.sciconf.cn/
+  organizer: 中华医学会 Chinese Medical Association (CMA)
+  tags:
+  - GI
+  sub: GI
+  keywords:
+  - gi
+  tier: 1
+  checked: '2026-12-03'
+  editions:
+  - year: 2026
+    id: csgd-cma-2026
+    start: '2026-09-17'
+    end: '2026-09-19'
+    city: Beijing
+    country: CN
+    format: in_person
+    deadlines: []
+    source: https://csgd2026.sciconf.cn/
+    checked: '2026-12-03'
+    confidence: high
+    notes: 第二十六次 (dates/city from CMA sciconf list)
+  - year: 2027
+    id: csgd-cma-2027
+    start: TBD
+    end: TBD
+    city: TBD
+    country: CN
+    format: in_person
+    deadlines: []
+    source: https://csgd2026.sciconf.cn/
+    checked: '2026-12-03'
+    confidence: medium
+    notes: 2027 edition not yet announced (CMA 2027 plan usually published in January)
+- id: cse-cma
+  name: 中华医学会内分泌学学术会议 (CMA Endocrinology)
+  full_name_en: National Congress of the Chinese Society of Endocrinology, CMA
+  full_name_zh: 中华医学会内分泌学学术会议 (CMA Endocrinology)
+  url: https://cse2026.sciconf.cn/
+  organizer: 中华医学会 Chinese Medical Association (CMA)
+  tags:
+  - ENDO
+  sub: ENDO
+  keywords:
+  - endo
+  tier: 1
+  checked: '2026-12-03'
+  editions:
+  - year: 2026
+    id: cse-cma-2026
+    start: '2026-08-19'
+    end: '2026-08-22'
+    city: Changsha
+    country: CN
+    venue: 长沙国际会议中心
+    format: in_person
+    deadlines: []
+    source: https://cse2026.sciconf.cn/
+    checked: '2026-12-03'
+    confidence: high
+    notes: '第二十三次 Announced deadline(s), time zone not stated by organiser (needs check): abstract 2026-06-07 23:59
+      (征文投稿截止).'
+  - year: 2027
+    id: cse-cma-2027
+    start: TBD
+    end: TBD
+    city: TBD
+    country: CN
+    format: in_person
+    deadlines: []
+    source: https://cse2026.sciconf.cn/
+    checked: '2026-12-03'
+    confidence: medium
+    notes: 2027 edition not yet announced (CMA 2027 plan usually published in January)
+- id: cmancn-cma
+  name: 中华医学会神经病学学术会议 (CMA Neurology)
+  full_name_en: National Congress of the Chinese Society of Neurology, CMA
+  full_name_zh: 中华医学会神经病学学术会议 (CMA Neurology)
+  url: https://cmancn2026.sciconf.cn/
+  organizer: 中华医学会 Chinese Medical Association (CMA)
+  tags:
+  - NEURO
+  sub: NEURO
+  keywords:
+  - neuro
+  tier: 1
+  checked: '2026-12-03'
+  editions:
+  - year: 2026
+    id: cmancn-cma-2026
+    start: '2026-09-10'
+    end: '2026-09-13'
+    city: Xi'an
+    country: CN
+    format: in_person
+    deadlines: []
+    source: https://cmancn2026.sciconf.cn/
+    checked: '2026-12-03'
+    confidence: high
+    notes: 第二十九次
+  - year: 2027
+    id: cmancn-cma-2027
+    start: TBD
+    end: TBD
+    city: TBD
+    country: CN
+    format: in_person
+    deadlines: []
+    source: https://cmancn2026.sciconf.cn/
+    checked: '2026-12-03'
+    confidence: medium
+    notes: 2027 edition not yet announced (CMA 2027 plan usually published in January)
+- id: cns-cma-neurosurgery
+  name: 中华医学会神经外科学分会学术会议 (CMA Neurosurgery)
+  full_name_en: Annual Meeting of the Chinese Neurosurgical Society, CMA
+  full_name_zh: 中华医学会神经外科学分会学术会议 (CMA Neurosurgery)
+  url: https://cns2026.sciconf.cn/
+  organizer: 中华医学会 Chinese Medical Association (CMA)
+  tags:
+  - NEURO
+  sub: NEURO
+  keywords:
+  - neuro
+  tier: 2
+  checked: '2026-12-03'
+  editions:
+  - year: 2026
+    id: cns-cma-neurosurgery-2026
+    start: '2026-09-11'
+    end: '2026-09-13'
+    city: Dalian
+    country: CN
+    format: in_person
+    deadlines: []
+    source: https://cns2026.sciconf.cn/
+    checked: '2026-12-03'
+    confidence: high
+    notes: '第二十三次; CMA plan PDF says 沈阳 — meeting site (大连) used Announced deadline(s), time zone not stated by
+      organiser (needs check): abstract 2026-07-21 23:59 (征文投稿截止).'
+  - year: 2027
+    id: cns-cma-neurosurgery-2027
+    start: TBD
+    end: TBD
+    city: TBD
+    country: CN
+    format: in_person
+    deadlines: []
+    source: https://cns2026.sciconf.cn/
+    checked: '2026-12-03'
+    confidence: medium
+    notes: 2027 edition not yet announced (CMA 2027 plan usually published in January)
+- id: csem-cma
+  name: 中华医学会急诊医学学术年会 (CMA Emergency Medicine)
+  full_name_en: Annual Congress of the Chinese Society of Emergency Medicine, CMA
+  full_name_zh: 中华医学会急诊医学学术年会 (CMA Emergency Medicine)
+  url: https://csem2026.sciconf.cn/
+  organizer: 中华医学会 Chinese Medical Association (CMA)
+  tags:
+  - EM
+  sub: EM
+  keywords:
+  - em
+  tier: 1
+  checked: '2026-12-03'
+  editions:
+  - year: 2026
+    id: csem-cma-2026
+    start: '2026-06-26'
+    end: '2026-06-28'
+    city: Chongqing
+    country: CN
+    format: in_person
+    deadlines: []
+    source: https://csem2026.sciconf.cn/
+    checked: '2026-12-03'
+    confidence: high
+    notes: 第29次 (dates/city from CMA sciconf list)
+  - year: 2027
+    id: csem-cma-2027
+    start: TBD
+    end: TBD
+    city: TBD
+    country: CN
+    format: in_person
+    deadlines: []
+    source: https://csem2026.sciconf.cn/
+    checked: '2026-12-03'
+    confidence: medium
+    notes: 2027 edition not yet announced (CMA 2027 plan usually published in January)
+- id: csp-cma-pediatrics
+  name: 中华医学会儿科学术大会 (CMA Pediatrics)
+  full_name_en: National Pediatric Congress of the Chinese Pediatric Society, CMA
+  full_name_zh: 中华医学会儿科学术大会 (CMA Pediatrics)
+  url: https://www.cma.org.cn/art/2026/1/8/art_31_60405.html
+  organizer: 中华医学会 Chinese Medical Association (CMA)
+  tags:
+  - PED
+  sub: PED
+  keywords:
+  - ped
+  tier: 1
+  checked: '2026-12-03'
+  editions:
+  - year: 2026
+    id: csp-cma-pediatrics-2026
+    start: '2026-10-16'
+    end: '2026-10-18'
+    city: Changsha
+    country: CN
+    format: in_person
+    deadlines: []
+    source: https://www.cma.org.cn/art/2026/1/8/art_31_60405.html
+    checked: '2026-12-03'
+    confidence: high
+    notes: 第三十一次; from CMA 2026 academic meeting plan PDF (planned dates)
+  - year: 2027
+    id: csp-cma-pediatrics-2027
+    start: TBD
+    end: TBD
+    city: TBD
+    country: CN
+    format: in_person
+    deadlines: []
+    source: https://www.cma.org.cn/art/2026/1/8/art_31_60405.html
+    checked: '2026-12-03'
+    confidence: medium
+    notes: 2027 edition not yet announced (CMA 2027 plan usually published in January)
+- id: csog-cma
+  name: 中华医学会妇产科学学术会议 (CMA Obstetrics & Gynecology)
+  full_name_en: National Congress of the Chinese Society of Obstetrics and Gynecology, CMA
+  full_name_zh: 中华医学会妇产科学学术会议 (CMA Obstetrics & Gynecology)
+  url: https://csog2026.sciconf.cn/
+  organizer: 中华医学会 Chinese Medical Association (CMA)
+  tags:
+  - OBGYN
+  sub: OBGYN
+  keywords:
+  - obgyn
+  tier: 1
+  checked: '2026-12-03'
+  editions:
+  - year: 2026
+    id: csog-cma-2026
+    start: '2026-11-05'
+    end: '2026-11-08'
+    city: Wuhan
+    country: CN
+    format: in_person
+    deadlines: []
+    source: https://csog2026.sciconf.cn/
+    checked: '2026-12-03'
+    confidence: high
+    notes: '第十七次 Announced deadline(s), time zone not stated by organiser (needs check): abstract 2026-10-09 23:59
+      (征文投稿截止).'
+  - year: 2027
+    id: csog-cma-2027
+    start: TBD
+    end: TBD
+    city: TBD
+    country: CN
+    format: in_person
+    deadlines: []
+    source: https://csog2026.sciconf.cn/
+    checked: '2026-12-03'
+    confidence: medium
+    notes: 2027 edition not yet announced (CMA 2027 plan usually published in January)
+- id: coa-cma
+  name: 中华医学会骨科学术会议暨COA学术大会
+  full_name_en: Annual Congress of the Chinese Orthopaedic Association (COA), CMA
+  full_name_zh: 中华医学会骨科学术会议暨COA学术大会
+  url: https://coa2026.sciconf.cn/cn/web/index/37163_3235728
+  organizer: 中华医学会 Chinese Medical Association (CMA)
+  tags:
+  - ORTHO
+  sub: ORTHO
+  keywords:
+  - ortho
+  tier: 1
+  checked: '2026-12-03'
+  editions:
+  - year: 2026
+    id: coa-cma-2026
+    start: '2026-11-11'
+    end: '2026-11-15'
+    city: Guangzhou
+    country: CN
+    venue: 中国进出口商品交易会展馆D馆 (Canton Fair Complex Hall D)
+    format: in_person
+    deadlines: []
+    source: https://coa2026.sciconf.cn/cn/web/index/37163_3235728
+    checked: '2026-12-03'
+    confidence: high
+    notes: 第二十五届骨科学术会议暨第十八届COA
+  - year: 2027
+    id: coa-cma-2027
+    start: TBD
+    end: TBD
+    city: TBD
+    country: CN
+    format: in_person
+    deadlines: []
+    source: https://coa2026.sciconf.cn/cn/web/index/37163_3235728
+    checked: '2026-12-03'
+    confidence: medium
+    notes: 2027 edition not yet announced (CMA 2027 plan usually published in January)
+- id: ccr-cma
+  name: 中华医学会放射学学术大会 (CCR)
+  full_name_en: Chinese Congress of Radiology, CMA
+  full_name_zh: 中华医学会放射学学术大会 (CCR)
+  url: https://ccr2026.sciconf.cn/
+  organizer: 中华医学会 Chinese Medical Association (CMA)
+  tags:
+  - RAD
+  sub: RAD
+  keywords:
+  - rad
+  tier: 1
+  checked: '2026-12-03'
+  editions:
+  - year: 2026
+    id: ccr-cma-2026
+    start: '2026-11-19'
+    end: '2026-11-22'
+    city: Beijing
+    country: CN
+    format: in_person
+    deadlines: []
+    source: https://ccr2026.sciconf.cn/
+    checked: '2026-12-03'
+    confidence: high
+    notes: 第33次 (dates/city from CMA sciconf list)
+  - year: 2027
+    id: ccr-cma-2027
+    start: TBD
+    end: TBD
+    city: TBD
+    country: CN
+    format: in_person
+    deadlines: []
+    source: https://ccr2026.sciconf.cn/
+    checked: '2026-12-03'
+    confidence: medium
+    notes: 2027 edition not yet announced (CMA 2027 plan usually published in January)
+- id: ccsn-cma
+  name: 中华医学会肾脏病学分会学术年会 (CMA Nephrology)
+  full_name_en: Annual Meeting of the Chinese Society of Nephrology, CMA
+  full_name_zh: 中华医学会肾脏病学分会学术年会 (CMA Nephrology)
+  url: https://ccsn2026.sciconf.cn/
+  organizer: 中华医学会 Chinese Medical Association (CMA)
+  tags:
+  - NEPH
+  sub: NEPH
+  keywords:
+  - neph
+  tier: 2
+  checked: '2026-12-03'
+  editions:
+  - year: 2026
+    id: ccsn-cma-2026
+    start: '2026-11-17'
+    end: '2026-11-21'
+    city: Shanghai
+    country: CN
+    format: in_person
+    deadlines: []
+    source: https://ccsn2026.sciconf.cn/
+    checked: '2026-12-03'
+    confidence: high
+    notes: 第二十九届 (dates/city from CMA sciconf list)
+  - year: 2027
+    id: ccsn-cma-2027
+    start: TBD
+    end: TBD
+    city: TBD
+    country: CN
+    format: in_person
+    deadlines: []
+    source: https://ccsn2026.sciconf.cn/
+    checked: '2026-12-03'
+    confidence: medium
+    notes: 2027 edition not yet announced (CMA 2027 plan usually published in January)
+- id: cmacsh-cma
+  name: 中华医学会血液学学术会议 (CMA Hematology)
+  full_name_en: National Congress of the Chinese Society of Hematology, CMA
+  full_name_zh: 中华医学会血液学学术会议 (CMA Hematology)
+  url: https://cmacsh2026.sciconf.cn/
+  organizer: 中华医学会 Chinese Medical Association (CMA)
+  tags:
+  - HEM
+  sub: HEM
+  keywords:
+  - hem
+  tier: 2
+  checked: '2026-12-03'
+  editions:
+  - year: 2026
+    id: cmacsh-cma-2026
+    start: '2026-10-30'
+    end: '2026-11-01'
+    city: Chongqing
+    country: CN
+    format: in_person
+    deadlines: []
+    source: https://cmacsh2026.sciconf.cn/
+    checked: '2026-12-03'
+    confidence: high
+    notes: 第二十次 (dates/city from CMA sciconf list)
+  - year: 2027
+    id: cmacsh-cma-2027
+    start: TBD
+    end: TBD
+    city: TBD
+    country: CN
+    format: in_person
+    deadlines: []
+    source: https://cmacsh2026.sciconf.cn/
+    checked: '2026-12-03'
+    confidence: medium
+    notes: 2027 edition not yet announced (CMA 2027 plan usually published in January)
+- id: cmacra-cma
+  name: 中华医学会风湿病学学术会议 (CMA Rheumatology)
+  full_name_en: National Congress of the Chinese Rheumatology Association, CMA
+  full_name_zh: 中华医学会风湿病学学术会议 (CMA Rheumatology)
+  url: https://cmacra2026.sciconf.cn/
+  organizer: 中华医学会 Chinese Medical Association (CMA)
+  tags:
+  - RHEUM
+  sub: RHEUM
+  keywords:
+  - rheum
+  tier: 2
+  checked: '2026-12-03'
+  editions:
+  - year: 2026
+    id: cmacra-cma-2026
+    start: '2026-05-28'
+    end: '2026-05-30'
+    city: Hangzhou
+    country: CN
+    format: in_person
+    deadlines: []
+    source: https://cmacra2026.sciconf.cn/
+    checked: '2026-12-03'
+    confidence: high
+    notes: 第二十八次
+  - year: 2027
+    id: cmacra-cma-2027
+    start: TBD
+    end: TBD
+    city: TBD
+    country: CN
+    format: in_person
+    deadlines: []
+    source: https://cmacra2026.sciconf.cn/
+    checked: '2026-12-03'
+    confidence: medium
+    notes: 2027 edition not yet announced (CMA 2027 plan usually published in January)
+- id: ccos-cma
+  name: 中华医学会眼科学术大会 (CMA Ophthalmology)
+  full_name_en: Chinese Congress of Ophthalmological Society, CMA
+  full_name_zh: 中华医学会眼科学术大会 (CMA Ophthalmology)
+  url: https://ccos2026.sciconf.cn/
+  organizer: 中华医学会 Chinese Medical Association (CMA)
+  tags:
+  - OPH
+  sub: OPH
+  keywords:
+  - oph
+  tier: 2
+  checked: '2026-12-03'
+  editions:
+  - year: 2026
+    id: ccos-cma-2026
+    start: '2026-09-09'
+    end: '2026-09-12'
+    city: Tianjin
+    country: CN
+    format: in_person
+    deadlines: []
+    source: https://ccos2026.sciconf.cn/
+    checked: '2026-12-03'
+    confidence: high
+    notes: 第三十次 (dates/city from CMA sciconf list)
+  - year: 2027
+    id: ccos-cma-2027
+    start: TBD
+    end: TBD
+    city: TBD
+    country: CN
+    format: in_person
+    deadlines: []
+    source: https://ccos2026.sciconf.cn/
+    checked: '2026-12-03'
+    confidence: medium
+    notes: 2027 edition not yet announced (CMA 2027 plan usually published in January)
+- id: jsim-naika
+  name: 日本内科学会講演会 (JSIM)
+  full_name_en: Annual Meeting of the Japanese Society of Internal Medicine
+  full_name_zh: 日本内科学会年会
+  full_name_ja: 日本内科学会総会・講演会
+  url: https://www.naika.or.jp/info/next_lecture
+  organizer: Japanese Society of Internal Medicine
+  tags:
+  - IM
+  sub: IM
+  keywords:
+  - im
+  tier: 1
+  checked: '2026-12-03'
+  editions:
+  - year: 2027
+    id: jsim-naika-2027
+    start: '2027-04-09'
+    end: '2027-04-11'
+    city: Osaka
+    country: JP
+    venue: Osaka International Convention Center
+    format: in_person
+    deadlines: []
+    source: https://www.naika.or.jp/info/next_lecture
+    checked: '2026-12-03'
+    confidence: high
+    notes: 124th; abstract deadline 2026-10-30 per secondary grant-search.com (not listed)
+  - year: 2028
+    id: jsim-naika-2028
+    start: '2028-04-14'
+    end: '2028-04-16'
+    city: Tokyo
+    country: JP
+    venue: Tokyo International Forum
+    format: in_person
+    deadlines: []
+    source: https://www.naika.or.jp/info/next_lecture
+    checked: '2026-12-03'
+    confidence: high
+    notes: 125th
+- id: jss-geka
+  name: 日本外科学会定期学術集会 (JSS)
+  full_name_en: Annual Congress of the Japan Surgical Society
+  full_name_zh: 日本外科学会年会
+  full_name_ja: 日本外科学会定期学術集会
+  url: https://www.jssoc.or.jp/modules/meeting/index.php?content_id=3
+  organizer: Japan Surgical Society
+  tags:
+  - SURG
+  sub: SURG
+  keywords:
+  - surg
+  tier: 1
+  checked: '2026-12-03'
+  editions:
+  - year: 2027
+    id: jss-geka-2027
+    start: '2027-04-08'
+    end: '2027-04-10'
+    city: Tokyo
+    country: JP
+    venue: Tokyo International Forum
+    format: hybrid
+    deadlines: []
+    source: https://www.jssoc.or.jp/jss127/outline.html
+    checked: '2026-12-03'
+    confidence: high
+    notes: 127th
+  - year: 2028
+    id: jss-geka-2028
+    start: '2028-04-13'
+    end: '2028-04-15'
+    city: Kyoto
+    country: JP
+    venue: Kyoto International Conference Center
+    format: in_person
+    deadlines: []
+    source: https://www.jssoc.or.jp/modules/meeting/index.php?content_id=3
+    checked: '2026-12-03'
+    confidence: high
+    notes: 128th
+- id: jcs
+  name: JCS Annual Scientific Meeting
+  full_name_en: Annual Scientific Meeting of the Japanese Circulation Society
+  full_name_zh: 日本循环器学会学术年会
+  full_name_ja: 日本循環器学会学術集会
+  url: https://www.j-circ.or.jp/annual
+  organizer: Japanese Circulation Society
+  tags:
+  - CARD
+  sub: CARD
+  keywords:
+  - card
+  tier: 1
+  checked: '2026-12-03'
+  editions:
+  - year: 2026
+    id: jcs-2026
+    start: '2026-03-20'
+    end: '2026-03-22'
+    city: Fukuoka
+    country: JP
+    venue: Fukuoka International Congress Center / Fukuoka Sunpalace / Marine Messe Fukuoka
+    format: in_person
+    deadlines: []
+    source: https://www.j-circ.or.jp/annual
+    checked: '2026-12-03'
+    confidence: high
+    notes: JCS2026 (90th)
+  - year: 2027
+    id: jcs-2027
+    start: '2027-03-26'
+    end: '2027-03-28'
+    city: Yokohama
+    country: JP
+    venue: Pacifico Yokohama
+    format: in_person
+    deadlines: []
+    source: https://www.congre.co.jp/jcs2027/outline/index.html
+    checked: '2026-12-03'
+    confidence: high
+    notes: JCS2027 (91st), joint with APSC 2027

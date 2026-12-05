@@ -1,0 +1,29 @@
+OiOi ConfMap · 学术会议全息地图
+Copyright (c) 2026 OiOi Academy (https://oioi-academy.com) and contributors. Code: MIT (see LICENSE).
+
+Inspired by and partly derived from xzx34/conference-map (MIT / CC BY 4.0)
+  https://github.com/xzx34/conference-map
+  - Code: scripts/confmap/geoparse.py (offline GeoNames place matcher, date and time-zone parsing)
+    is adapted from conference-map's scripts/build_data.py — MIT, Copyright (c) 2026 Conference Map
+    contributors (licenses/xzx34-conference-map-MIT.txt). The first entries of data/geo_overrides.yml
+    and the ccf-deadlines licence-check rule also come from that project.
+  - Data: data/disciplines/{life,physics,math,earth,engineering,social,medicine-specialties}.yml are
+    converted from conference-map's disciplines/*.yml — CC BY 4.0, © Conference Map contributors
+    (https://creativecommons.org/licenses/by/4.0/). Changes: converted to the OiOi ConfMap schema
+    (data/SCHEMA.md), places split into venue/city/country, deadlines split into date/time/zone.
+
+Computer-science conference data: ccfddl/ccf-deadlines — MIT, Copyright (c) 2021 CCFDDL
+  https://github.com/ccfddl/ccf-deadlines (licences/ccf-deadlines-MIT.txt; copied next to the
+  generated cs.json on every build as public/api/v1/ccf-deadlines-LICENSE.txt).
+
+Medical discipline data (anesthesiology, critical-care, pain, medical-ai, general-medicine,
+medicine-cn): curated by OiOi Academy, CC BY 4.0 (data/LICENSE-DATA.md).
+
+Third-party components (self-hosted, no CDN):
+  - MapLibre GL JS — BSD-3-Clause, Copyright (c) 2023 MapLibre contributors (licenses/maplibre-gl-BSD-3-Clause.txt)
+  - flag-icons — MIT, Copyright (c) 2013 Panayiotis Lipiridis (licenses/flag-icons-MIT.txt)
+  - world-atlas — ISC, Copyright 2013-2019 Michael Bostock (licenses/world-atlas-ISC.txt)
+  - topojson-client — ISC, Copyright 2012-2019 Michael Bostock (licenses/topojson-client-ISC.txt)
+  - Natural Earth — public domain (licenses/NaturalEarth-public-domain.txt). "Made with Natural Earth."
+  - GeoNames — CC BY 4.0, via the geonamescache package (MIT) (licenses/GeoNames-CC-BY-4.0.txt).
+    "City coordinates © GeoNames."

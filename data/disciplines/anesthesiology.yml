@@ -1,0 +1,1218 @@
+# OiOi ConfMap — curated discipline file. Schema: see data/SOURCES-medical.md (extends
+# xzx34/conference-map disciplines/SCHEMA.md). Every edition was checked against the page in `source`
+# on `checked`; confidence: medium = only a secondary source or an official page with missing details.
+# Unknown values are "TBD" — never guessed. Deadline timezone "TBD" = organiser did not state one.
+discipline:
+  slug: anesthesiology
+  name_zh: 麻醉学
+  name_en: Anesthesiology
+  name_ja: 麻酔科学
+  parent: medicine
+  tags:
+    GEN:
+      zh: 综合麻醉
+      en: General Anesthesiology
+    REG:
+      zh: 区域麻醉与急性疼痛
+      en: Regional Anesthesia & Acute Pain
+    PED:
+      zh: 小儿麻醉
+      en: Pediatric Anesthesia
+    OB:
+      zh: 产科麻醉
+      en: Obstetric Anesthesia
+    CV:
+      zh: 心血管麻醉
+      en: Cardiovascular Anesthesia
+    NEURO:
+      zh: 神经麻醉
+      en: Neuroanesthesia
+    PERIOP:
+      zh: 围术期医学与门诊麻醉
+      en: Perioperative & Ambulatory
+    TECH:
+      zh: 麻醉技术与AI
+      en: Technology & AI
+series:
+- id: asa-anesthesiology
+  name: ANESTHESIOLOGY (ASA)
+  full_name_en: ANESTHESIOLOGY Annual Meeting of the American Society of Anesthesiologists
+  full_name_zh: 美国麻醉医师协会年会
+  url: https://www.asahq.org/annualmeeting
+  organizer: American Society of Anesthesiologists (ASA)
+  tags:
+  - GEN
+  sub: GEN
+  keywords:
+  - general
+  - anesthesiology
+  tier: 1
+  checked: '2026-12-03'
+  editions:
+  - year: 2026
+    id: asa-anesthesiology-2026
+    start: '2026-10-16'
+    end: '2026-10-20'
+    city: San Diego
+    country: US
+    venue: San Diego Convention Center
+    format: in_person
+    deadlines: []
+    cme: true
+    source: https://www.asahq.org/meetings/anesthesiology-annual-meeting
+    checked: '2026-12-03'
+    confidence: high
+  - year: 2027
+    id: asa-anesthesiology-2027
+    start: '2027-10-15'
+    end: '2027-10-19'
+    city: Boston
+    country: US
+    venue: Thomas M. Menino Convention & Exhibition Center
+    format: in_person
+    deadlines: []
+    cme: true
+    source: https://www.asahq.org/annualmeeting/education/submissions
+    checked: '2026-12-03'
+    confidence: high
+    notes: 'Announced deadline(s), time zone not stated by organiser (needs check): abstract 2027-03-30 23:59 (Scientific
+      abstracts & exhibits (window Jan 5 – Mar 30, 2027)); abstract 2027-02-02 23:59 (Problem-Based Learning Discussions
+      (PBLD) close).'
+  - year: 2028
+    id: asa-anesthesiology-2028
+    start: '2028-10-20'
+    end: '2028-10-24'
+    city: Chicago
+    country: US
+    format: in_person
+    deadlines: []
+    cme: true
+    source: https://www.asahq.org/annualmeeting/attend/futuredates
+    checked: '2026-12-03'
+    confidence: high
+- id: euroanaesthesia
+  name: Euroanaesthesia
+  full_name_en: Euroanaesthesia — Annual Congress of the European Society of Anaesthesiology and Intensive Care
+  full_name_zh: 欧洲麻醉与重症医学会年会
+  url: https://euroanaesthesia.org/
+  organizer: European Society of Anaesthesiology and Intensive Care (ESAIC)
+  tags:
+  - GEN
+  sub: GEN
+  keywords:
+  - general
+  - anaesthesiology
+  - intensive-care
+  tier: 1
+  checked: '2026-12-03'
+  editions:
+  - year: 2026
+    id: euroanaesthesia-2026
+    start: '2026-06-06'
+    end: '2026-06-08'
+    city: Rotterdam
+    country: NL
+    venue: Rotterdam Ahoy Convention Centre
+    format: in_person
+    deadlines:
+    - type: abstract
+      date: '2025-12-05'
+      time: '23:59'
+      timezone: Europe/Brussels
+      label: Abstract submission (23:59 CET)
+      note: Abstract submission (23:59 CET)
+    cme: true
+    source: https://euroanaesthesia.org/2026/congress-information
+    checked: '2026-12-03'
+    confidence: high
+  - year: 2027
+    id: euroanaesthesia-2027
+    start: '2027-05-29'
+    end: '2027-05-31'
+    city: Copenhagen
+    country: DK
+    venue: Bella Center Copenhagen
+    format: in_person
+    deadlines:
+    - type: abstract
+      date: '2026-12-10'
+      time: '23:59'
+      timezone: Europe/Brussels
+      label: Abstract submission (opens 1 Nov 2026; 23:59 CET)
+      note: Abstract submission (opens 1 Nov 2026; 23:59 CET)
+    source: https://euroanaesthesia.org/2027/abstracts
+    checked: '2026-12-03'
+    confidence: high
+    notes: Venue name from ESAIC abstract-book/secondary listings; city and dates official
+  - year: 2028
+    id: euroanaesthesia-2028
+    start: '2028-05-20'
+    end: '2028-05-22'
+    city: TBD
+    country: TBD
+    format: in_person
+    deadlines: []
+    source: https://esaic.org/events/
+    checked: '2026-12-03'
+    confidence: high
+- id: iars-socca
+  name: IARS & SOCCA Annual Meeting
+  full_name_en: Annual Meeting presented by the International Anesthesia Research Society and the Society of Critical
+    Care Anesthesiologists
+  full_name_zh: 国际麻醉研究学会年会
+  url: https://meetings.iars.org/
+  organizer: International Anesthesia Research Society (IARS) & SOCCA
+  tags:
+  - GEN
+  sub: GEN
+  keywords:
+  - anesthesia-research
+  - critical-care-anesthesia
+  tier: 1
+  checked: '2026-12-03'
+  editions:
+  - year: 2026
+    id: iars-socca-2026
+    start: '2026-05-01'
+    end: '2026-05-03'
+    city: Montreal
+    country: CA
+    format: in_person
+    deadlines: []
+    source: https://meetings.iars.org/past-future-meetings/past/
+    checked: '2026-12-03'
+    confidence: high
+  - year: 2027
+    id: iars-socca-2027
+    start: '2027-04-30'
+    end: '2027-05-02'
+    city: Chicago
+    country: US
+    venue: Hilton Chicago
+    format: in_person
+    deadlines:
+    - type: abstract
+      date: '2026-12-06'
+      time: '23:59'
+      timezone: America/Los_Angeles
+      label: General abstracts & case reports (11:59 pm PST)
+      note: General abstracts & case reports (11:59 pm PST)
+    source: https://meetings.iars.org/abstracts/submissions
+    checked: '2026-12-03'
+    confidence: high
+  - year: 2028
+    id: iars-socca-2028
+    start: '2028-04-21'
+    end: '2028-04-23'
+    city: Anaheim
+    country: US
+    venue: Anaheim Marriott
+    format: in_person
+    deadlines: []
+    source: https://meetings.iars.org/past-future-meetings/future
+    checked: '2026-12-03'
+    confidence: high
+- id: wca
+  name: WCA (World Congress of Anaesthesiologists)
+  full_name_en: World Congress of Anaesthesiologists
+  full_name_zh: 世界麻醉医师大会
+  url: https://wfsahq.org/our-work/world-congress
+  organizer: World Federation of Societies of Anaesthesiologists (WFSA)
+  tags:
+  - GEN
+  sub: GEN
+  keywords:
+  - general
+  - global-anaesthesia
+  tier: 1
+  checked: '2026-12-03'
+  notes: Biennial since 2024
+  editions:
+  - year: 2026
+    id: wca-2026
+    start: '2026-04-15'
+    end: '2026-04-19'
+    city: Marrakech
+    country: MA
+    venue: Palais des Congrès de Marrakech
+    format: in_person
+    deadlines: []
+    cme: true
+    source: https://wfsahq.org/wp-content/uploads/8.2_WCA2026-update-Jun-2025-GA-v1.0.pdf
+    checked: '2026-12-03'
+    confidence: high
+  - year: 2028
+    id: wca-2028
+    start: '2028-05-07'
+    end: '2028-05-10'
+    city: Vancouver
+    country: CA
+    format: in_person
+    deadlines: []
+    source: https://wfsahq.org/our-work/world-congress
+    checked: '2026-12-03'
+    confidence: high
+    notes: Co-organised with the Canadian Anesthesiologists' Society (replaces CAS annual meeting 2028)
+  - year: 2030
+    id: wca-2030
+    start: TBD
+    end: TBD
+    city: TBD
+    country: IN
+    format: in_person
+    deadlines: []
+    source: https://wfsahq.org/our-work/world-congress
+    checked: '2026-12-03'
+    confidence: high
+    notes: 21st WCA, India; city TBD
+- id: anzca-asm
+  name: ANZCA ASM
+  full_name_en: Annual Scientific Meeting of the Australian and New Zealand College of Anaesthetists and Faculty
+    of Pain Medicine
+  full_name_zh: 澳新麻醉医师学院年度学术会议
+  url: https://asm.anzca.edu.au/
+  organizer: Australian and New Zealand College of Anaesthetists (ANZCA)
+  tags:
+  - GEN
+  sub: GEN
+  keywords:
+  - general
+  - pain
+  - perioperative
+  tier: 1
+  checked: '2026-12-03'
+  editions:
+  - year: 2026
+    id: anzca-asm-2026
+    start: '2026-05-01'
+    end: '2026-05-05'
+    city: Auckland
+    country: NZ
+    venue: New Zealand International Convention Centre (NZICC)
+    format: in_person
+    deadlines:
+    - type: abstract
+      date: '2026-01-18'
+      time: '23:59'
+      timezone: Australia/Sydney
+      label: Abstract submission (11.59pm AEDT)
+      note: Abstract submission (11.59pm AEDT)
+    source: https://www.anzca.edu.au/events-and-courses/2026-anzca-annual-scientific-meeting
+    checked: '2026-12-03'
+    confidence: high
+  - year: 2027
+    id: anzca-asm-2027
+    start: '2027-04-30'
+    end: '2027-05-04'
+    city: Adelaide
+    country: AU
+    venue: Adelaide Convention Centre
+    format: in_person
+    deadlines:
+    - type: abstract
+      date: '2027-01-17'
+      time: '23:59'
+      timezone: Australia/Sydney
+      label: Abstract submission (11.59pm AEDT)
+      note: Abstract submission (11.59pm AEDT)
+    - type: early_bird_registration
+      date: '2027-03-09'
+      time: '23:59'
+      timezone: Australia/Adelaide
+      label: Early-bird registration closes (time not stated)
+      note: Early-bird registration closes (time not stated)
+    source: https://asm.anzca.edu.au/wp-content/uploads/2026/09/2027-ASM-call-for-abstracts-guidelines-v2.pdf
+    checked: '2026-12-03'
+    confidence: high
+  - year: 2028
+    id: anzca-asm-2028
+    start: '2028-04-28'
+    end: '2028-05-02'
+    city: Singapore
+    country: SG
+    format: in_person
+    deadlines: []
+    source: https://asm.anzca.edu.au/
+    checked: '2026-12-03'
+    confidence: high
+    notes: Combined ANZCA ASM and RACS ASC
+- id: jsa
+  name: JSA Annual Meeting
+  full_name_en: Annual Meeting of the Japanese Society of Anesthesiologists
+  full_name_zh: 日本麻醉科学会学术年会
+  full_name_ja: 公益社団法人日本麻酔科学会 学術集会
+  url: https://anesth.or.jp/users/english/meetings_activities/annual_meeting
+  organizer: Japanese Society of Anesthesiologists (JSA)
+  tags:
+  - GEN
+  sub: GEN
+  keywords:
+  - general
+  tier: 1
+  checked: '2026-12-03'
+  editions:
+  - year: 2026
+    id: jsa-2026
+    start: '2026-05-21'
+    end: '2026-05-23'
+    city: Yokohama
+    country: JP
+    venue: Pacifico Yokohama
+    format: hybrid
+    deadlines: []
+    source: https://anesth.or.jp/users/english/meetings_activities/annual_meeting
+    checked: '2026-12-03'
+    confidence: high
+    notes: 73rd; web streaming to 30 Jun 2026
+  - year: 2027
+    id: jsa-2027
+    start: '2027-06-03'
+    end: '2027-06-05'
+    city: Kobe
+    country: JP
+    venue: Kobe Portopia Hotel / Kobe International Exhibition Hall / Kobe International Conference Center
+    format: hybrid
+    deadlines:
+    - type: abstract
+      date: '2026-12-01'
+      time: '12:00'
+      timezone: Asia/Tokyo
+      label: 一般演題 (window 2026-11-01 to 12-01 noon JST)
+      note: 一般演題 (window 2026-11-01 to 12-01 noon JST)
+    source: https://anesth-74thmeeting.org/files/pdf/74_poster.pdf
+    checked: '2026-12-03'
+    confidence: high
+    notes: 74th; web viewing 14 Jun – 13 Jul 2027
+  - year: 2028
+    id: jsa-2028
+    start: '2028-06-08'
+    end: '2028-06-10'
+    city: Kobe
+    country: JP
+    venue: Kobe Portopia Hotel / Kobe International Exhibition Hall / Kobe International Conference Center
+    format: in_person
+    deadlines: []
+    source: https://anesth.or.jp/users/person/academic_information/annual
+    checked: '2026-12-03'
+    confidence: high
+    notes: 75th
+- id: csa-cma-anesthesiology
+  name: CSA Annual Meeting (中华医学会全国麻醉学术年会)
+  full_name_en: Annual Meeting of the Chinese Society of Anesthesiology, Chinese Medical Association
+  full_name_zh: 中华医学会麻醉学术年会
+  url: http://www.cmacsa.org/
+  organizer: Chinese Society of Anesthesiology (CSA), Chinese Medical Association
+  tags:
+  - GEN
+  sub: GEN
+  keywords:
+  - general
+  tier: 1
+  checked: '2026-12-03'
+  editions:
+  - year: 2026
+    id: csa-cma-anesthesiology-2026
+    start: '2026-09-17'
+    end: '2026-09-20'
+    city: Beijing
+    country: CN
+    venue: China National Convention Center (国家会议中心一期)
+    format: in_person
+    deadlines:
+    - type: early_bird_registration
+      date: '2026-08-31'
+      time: '23:59'
+      timezone: Asia/Shanghai
+      label: 注册优惠截止 (24:00)
+      note: 注册优惠截止 (24:00)
+    source: https://cmacsa2026.sciconf.cn/cn/web/index/35623
+    checked: '2026-12-03'
+    confidence: high
+    notes: '中华医学会第31次麻醉学术年会 (CSA2026) Announced deadline(s), time zone not stated by organiser (needs check): abstract
+      2026-07-15 23:59 (征文截稿 (time/timezone not stated; Asia/Shanghai implied)).'
+  - year: 2027
+    id: csa-cma-anesthesiology-2027
+    start: TBD
+    end: TBD
+    city: TBD
+    country: CN
+    format: in_person
+    deadlines: []
+    source: http://www.cmacsa.org/
+    checked: '2026-12-03'
+    confidence: medium
+    notes: 32nd annual meeting expected; not yet announced as of 2026-12-03
+- id: caa-cmda-anesthesiology
+  name: CAA Annual Meeting (中国医师协会麻醉学医师分会年会)
+  full_name_en: Annual Meeting of the Chinese Association of Anesthesiologists, Chinese Medical Doctor Association
+  full_name_zh: 中国医师协会麻醉学医师分会年会
+  url: https://caa2026.cnconf.com/msite/main/cn
+  organizer: Chinese Association of Anesthesiologists (CAA), CMDA
+  tags:
+  - GEN
+  sub: GEN
+  keywords:
+  - general
+  tier: 2
+  checked: '2026-12-03'
+  editions:
+  - year: 2026
+    id: caa-cmda-anesthesiology-2026
+    start: '2026-04-09'
+    end: '2026-04-12'
+    city: Hangzhou
+    country: CN
+    venue: Hangzhou International Expo Center (杭州国际博览中心)
+    format: in_person
+    deadlines:
+    - type: early_bird_registration
+      date: '2026-03-10'
+      time: '23:59'
+      timezone: Asia/Shanghai
+      label: 优惠注册截止 (from official notice PDF)
+      note: 优惠注册截止 (from official notice PDF)
+    source: https://caa2026.cnconf.com/msite/main/cn
+    checked: '2026-12-03'
+    confidence: medium
+    notes: 'Dates/venue official; abstract deadline only from secondary source Announced deadline(s), time zone
+      not stated by organiser (needs check): abstract 2026-02-28 23:59 (投稿截止 (from secondary listing lingyuint.com)).'
+  - year: 2027
+    id: caa-cmda-anesthesiology-2027
+    start: TBD
+    end: TBD
+    city: TBD
+    country: CN
+    format: in_person
+    deadlines: []
+    source: https://caa2026.cnconf.com/msite/main/cn
+    checked: '2026-12-03'
+    confidence: medium
+    notes: CAA2027 not yet announced
+- id: koreanesthesia
+  name: KoreAnesthesia
+  full_name_en: Annual Scientific Meeting of the Korean Society of Anesthesiologists
+  full_name_zh: 韩国麻醉医师学会年会
+  url: https://www.koreanesthesia.org/
+  organizer: Korean Society of Anesthesiologists (KSA)
+  tags:
+  - GEN
+  sub: GEN
+  keywords:
+  - general
+  tier: 2
+  checked: '2026-12-03'
+  editions:
+  - year: 2026
+    id: koreanesthesia-2026
+    start: '2026-11-05'
+    end: '2026-11-07'
+    city: Incheon
+    country: KR
+    venue: Paradise City & Hyatt Regency Incheon
+    format: in_person
+    deadlines:
+    - type: abstract
+      date: '2026-08-31'
+      time: '23:59'
+      timezone: Asia/Seoul
+      label: Abstract submission (time not stated)
+      note: Abstract submission (time not stated)
+    source: https://www.koreanesthesia.org/about/02.html
+    checked: '2026-12-03'
+    confidence: high
+    notes: 103rd
+  - year: 2027
+    id: koreanesthesia-2027
+    start: TBD
+    end: TBD
+    city: TBD
+    country: KR
+    format: in_person
+    deadlines: []
+    source: https://www.koreanesthesia.org/
+    checked: '2026-12-03'
+    confidence: medium
+    notes: Not yet announced
+- id: cas-annual
+  name: CAS Annual Meeting
+  full_name_en: Canadian Anesthesiologists' Society Annual Meeting
+  full_name_zh: 加拿大麻醉医师协会年会
+  url: https://www.cas.ca/en/annual-meeting
+  organizer: Canadian Anesthesiologists' Society (CAS)
+  tags:
+  - GEN
+  sub: GEN
+  keywords:
+  - general
+  tier: 2
+  checked: '2026-12-03'
+  editions:
+  - year: 2026
+    id: cas-annual-2026
+    start: '2026-06-05'
+    end: '2026-06-07'
+    city: Ottawa
+    country: CA
+    venue: The Westin Ottawa
+    format: in_person
+    deadlines: []
+    source: https://congressagenda.com/series/cas-annual-meeting
+    checked: '2026-12-03'
+    confidence: medium
+    notes: Ottawa confirmed on cas.ca; exact dates from secondary listing
+  - year: 2027
+    id: cas-annual-2027
+    start: '2027-06-11'
+    end: '2027-06-13'
+    city: Winnipeg
+    country: CA
+    venue: RBC Convention Centre Winnipeg
+    format: in_person
+    deadlines: []
+    source: https://www.cas.ca/en/Annual-Meeting/CAS-Annual-Meeting/Venues
+    checked: '2026-12-03'
+    confidence: high
+    notes: 'Abstract (poster) call dates not yet published Announced deadline(s), time zone not stated by organiser
+      (needs check): abstract 2026-11-16 23:59 (Call for Content (session proposals; ''any time of day'')).'
+- id: aoa-wsm
+  name: WSM (Association of Anaesthetists Winter Scientific Meeting)
+  full_name_en: Winter Scientific Meeting of the Association of Anaesthetists
+  full_name_zh: 英国麻醉医师协会冬季学术会议
+  url: https://anaesthetists.org/Home/Education-events/Winter-Scientific-Meeting
+  organizer: Association of Anaesthetists (UK & Ireland)
+  tags:
+  - GEN
+  sub: GEN
+  keywords:
+  - general
+  - education
+  tier: 2
+  checked: '2026-12-03'
+  editions:
+  - year: 2027
+    id: aoa-wsm-2027
+    start: '2027-01-14'
+    end: '2027-01-15'
+    city: London
+    country: GB
+    venue: The ICC, Olympia London
+    format: hybrid
+    deadlines:
+    - type: abstract
+      date: '2026-09-02'
+      time: '23:59'
+      timezone: Europe/London
+      label: Abstract submission (23:59)
+      note: Abstract submission (23:59)
+    - type: early_bird_registration
+      date: '2026-12-03'
+      time: '23:59'
+      timezone: Europe/London
+      label: Early booking closes (23:59)
+      note: Early booking closes (23:59)
+    source: https://anaesthetists.org/CPD-and-events/Conferences
+    checked: '2026-12-03'
+    confidence: high
+  - year: 2028
+    id: aoa-wsm-2028
+    start: '2028-01-13'
+    end: '2028-01-14'
+    city: London
+    country: GB
+    venue: The ICC, Olympia London
+    format: hybrid
+    deadlines: []
+    source: https://anaesthetists.org/CPD-and-events/Conferences
+    checked: '2026-12-03'
+    confidence: high
+- id: aoa-gasfest
+  name: GasFest (Association of Anaesthetists)
+  full_name_en: GasFest — Festival of Learning (Association of Anaesthetists; replaces the Annual Congress from
+    2027)
+  full_name_zh: 英国麻醉医师协会 GasFest 学术节
+  url: https://anaesthetists.org/CPD-and-events/Conferences
+  organizer: Association of Anaesthetists (UK & Ireland)
+  tags:
+  - GEN
+  sub: GEN
+  keywords:
+  - general
+  tier: 2
+  checked: '2026-12-03'
+  editions:
+  - year: 2026
+    id: aoa-gasfest-2026
+    start: '2026-09-16'
+    end: '2026-09-18'
+    city: Liverpool
+    country: GB
+    venue: LEX Convention Centre
+    format: in_person
+    deadlines: []
+    source: https://anaesthetists.org/Home/Education-events/Annual-Congress
+    checked: '2026-12-03'
+    confidence: high
+    notes: Annual Congress 2026 (predecessor format)
+  - year: 2027
+    id: aoa-gasfest-2027
+    start: '2027-09-22'
+    end: '2027-09-24'
+    city: Birmingham
+    country: GB
+    venue: ICC Birmingham
+    format: in_person
+    deadlines:
+    - type: abstract
+      date: '2027-05-12'
+      time: '23:59'
+      timezone: Europe/London
+      label: Abstract submission (23:59; opens 14 Jan 2027)
+      note: Abstract submission (23:59; opens 14 Jan 2027)
+    source: https://anaesthetists.org/CPD-and-events/Educational-events/Abstracts/Abstract-submission-timetable
+    checked: '2026-12-03'
+    confidence: high
+  - year: 2028
+    id: aoa-gasfest-2028
+    start: '2028-09-13'
+    end: '2028-09-15'
+    city: Edinburgh
+    country: GB
+    venue: EICC
+    format: in_person
+    deadlines: []
+    source: https://anaesthetists.org/CPD-and-events/Conferences
+    checked: '2026-12-03'
+    confidence: high
+- id: pga-nyssa
+  name: PGA (PostGraduate Assembly in Anesthesiology)
+  full_name_en: PostGraduate Assembly in Anesthesiology of the New York State Society of Anesthesiologists
+  full_name_zh: 纽约州麻醉医师协会研究生大会
+  url: https://www.pga.nyc/
+  organizer: New York State Society of Anesthesiologists (NYSSA)
+  tags:
+  - GEN
+  sub: GEN
+  keywords:
+  - general
+  - education
+  tier: 2
+  checked: '2026-12-03'
+  editions:
+  - year: 2026
+    id: pga-nyssa-2026
+    start: '2026-12-11'
+    end: '2026-12-14'
+    city: New York
+    country: US
+    venue: New York Marriott Marquis
+    format: in_person
+    deadlines:
+    - type: abstract
+      date: '2026-07-15'
+      time: '23:59'
+      timezone: America/New_York
+      label: PGA80 poster abstracts (11:59 PM EST)
+      note: PGA80 poster abstracts (11:59 PM EST)
+    cme: true
+    source: https://www.nyssa-pga.org/events/80th-postgraduate-assembly-in-anesthesiology-pga
+    checked: '2026-12-03'
+    confidence: high
+    notes: PGA80
+  - year: 2027
+    id: pga-nyssa-2027
+    start: '2027-12-10'
+    end: '2027-12-13'
+    city: New York
+    country: US
+    format: in_person
+    deadlines: []
+    source: https://anesfacdev.massgeneralbrigham.org/national-meetings-and-presentations/
+    checked: '2026-12-03'
+    confidence: medium
+    notes: PGA81; dates from MGB faculty list (nyssa-pga future-dates page did not render) — needs check
+- id: asra-raapm
+  name: ASRA Spring Meeting (RAAPM)
+  full_name_en: Annual Regional Anesthesiology and Acute Pain Medicine Meeting (ASRA Pain Medicine)
+  full_name_zh: 美国区域麻醉与急性疼痛医学年会（春季）
+  url: https://asra.com/events-education/ra-acute-meeting
+  organizer: American Society of Regional Anesthesia and Pain Medicine (ASRA)
+  tags:
+  - REG
+  sub: REG
+  keywords:
+  - regional-anesthesia
+  - acute-pain
+  tier: 1
+  checked: '2026-12-03'
+  editions:
+  - year: 2027
+    id: asra-raapm-2027
+    start: '2027-05-13'
+    end: '2027-05-15'
+    city: Houston
+    country: US
+    venue: Marriott Marquis Houston
+    format: in_person
+    deadlines:
+    - type: abstract
+      date: '2027-02-03'
+      time: '23:59'
+      timezone: America/New_York
+      label: Abstracts & medically challenging cases (11:59 pm ET)
+      note: Abstracts & medically challenging cases (11:59 pm ET)
+    - type: early_bird_registration
+      date: '2027-03-18'
+      time: '23:59'
+      timezone: America/New_York
+      label: Early-bird registration
+      note: Early-bird registration
+    cme: true
+    source: https://asra.com/events-education/ra-acute-meeting
+    checked: '2026-12-03'
+    confidence: high
+    notes: 52nd
+  - year: 2028
+    id: asra-raapm-2028
+    start: '2028-05-18'
+    end: TBD
+    city: Tampa
+    country: US
+    format: in_person
+    deadlines: []
+    source: https://asra.com/events-education/annual-meetings
+    checked: '2026-12-03'
+    confidence: high
+    notes: 53rd; end date TBD
+- id: wcrapm
+  name: WCRAPM (World Congress of Regional Anesthesia & Pain Medicine)
+  full_name_en: World Congress of Regional Anesthesia and Pain Medicine (AFSRA, AOSRA, ASRA, ESRA, LASRA)
+  full_name_zh: 世界区域麻醉与疼痛医学大会
+  url: https://lasraworld2027.com/
+  organizer: LASRA with AFSRA, AOSRA, ASRA, ESRA
+  tags:
+  - REG
+  sub: REG
+  keywords:
+  - regional-anesthesia
+  - pain
+  tier: 1
+  checked: '2026-12-03'
+  notes: Every four years
+  editions:
+  - year: 2027
+    id: wcrapm-2027
+    start: '2027-03-10'
+    end: '2027-03-13'
+    city: Santiago
+    country: CL
+    format: in_person
+    deadlines: []
+    source: https://lasraworld2027.com/poster-sessions
+    checked: '2026-12-03'
+    confidence: high
+    notes: '7th WCRAPM; venue (Centro Parque) only from secondary listing Announced deadline(s), time zone not stated
+      by organiser (needs check): abstract 2026-11-30 23:59 (Regular abstracts & videos (extended from Oct 31));
+      late_breaking 2027-01-15 23:59 (Late abstracts & videos (not eligible for awards)).'
+- id: esra-congress
+  name: ESRA Congress
+  full_name_en: Annual Congress of the European Society of Regional Anaesthesia & Pain Therapy
+  full_name_zh: 欧洲区域麻醉与疼痛治疗学会年会
+  url: https://esraeurope.org/
+  organizer: European Society of Regional Anaesthesia & Pain Therapy (ESRA)
+  tags:
+  - REG
+  sub: REG
+  keywords:
+  - regional-anesthesia
+  - pain
+  tier: 2
+  checked: '2026-12-03'
+  editions:
+  - year: 2026
+    id: esra-congress-2026
+    start: '2026-09-09'
+    end: '2026-09-12'
+    city: Lisbon
+    country: PT
+    venue: Lisbon Congress Centre
+    format: in_person
+    deadlines:
+    - type: abstract
+      date: '2026-05-19'
+      time: '23:59'
+      timezone: Europe/Brussels
+      label: General abstracts (postponed; midnight CET)
+      note: General abstracts (postponed; midnight CET)
+    - type: late_breaking
+      date: '2026-07-27'
+      time: '23:59'
+      timezone: Europe/Brussels
+      label: Late-breakers phase 2
+      note: Late-breakers phase 2
+    - type: early_bird_registration
+      date: '2026-07-01'
+      time: '23:59'
+      timezone: Europe/Brussels
+    source: https://esracongress.com/call-for-abstracts
+    checked: '2026-12-03'
+    confidence: high
+    notes: 43rd
+  - year: 2027
+    id: esra-congress-2027
+    start: '2027-09-01'
+    end: '2027-09-04'
+    city: Bologna
+    country: IT
+    venue: Bologna Congress Center
+    format: in_person
+    deadlines: []
+    source: https://esraeurope.org/newsletter/article-posts/lisbon-2026-a-congress-in-full-flight/
+    checked: '2026-12-03'
+    confidence: medium
+    notes: Bologna confirmed by ESRA newsletter; dates/venue from secondary listings — needs check
+- id: spa-aap
+  name: SPA-AAP Pediatric Anesthesiology
+  full_name_en: SPA-AAP Pediatric Anesthesiology Meeting (Society for Pediatric Anesthesia & American Academy of
+    Pediatrics)
+  full_name_zh: 美国小儿麻醉学会冬季会议
+  url: https://pedsanesthesia.org/education-and-meetings/upcoming-meetings/
+  organizer: Society for Pediatric Anesthesia (SPA) & AAP Section on Anesthesiology
+  tags:
+  - PED
+  sub: PED
+  keywords:
+  - pediatric
+  tier: 1
+  checked: '2026-12-03'
+  editions:
+  - year: 2026
+    id: spa-aap-2026
+    start: '2026-03-13'
+    end: '2026-03-15'
+    city: Denver
+    country: US
+    venue: Sheraton Denver Downtown
+    format: in_person
+    deadlines: []
+    cme: true
+    source: https://pedsanesthesia.org/education-and-meetings/upcoming-meetings2
+    checked: '2026-12-03'
+    confidence: high
+  - year: 2027
+    id: spa-aap-2027
+    start: '2027-03-05'
+    end: '2027-03-07'
+    city: Nassau
+    country: BS
+    venue: Atlantis Paradise Island
+    format: in_person
+    deadlines:
+    - type: abstract
+      date: '2026-10-26'
+      time: '11:59'
+      timezone: America/New_York
+      label: Abstracts (11:59:59 AM EDT; also CCAS & SPPM)
+      note: Abstracts (11:59:59 AM EDT; also CCAS & SPPM)
+    cme: true
+    source: https://www2.pedsanesthesia.org/meetings/2027winter/abstracts
+    checked: '2026-12-03'
+    confidence: high
+  - year: 2028
+    id: spa-aap-2028
+    start: '2028-03-16'
+    end: '2028-03-20'
+    city: Oxon Hill
+    country: US
+    venue: Gaylord National Resort & Convention Center
+    format: in_person
+    deadlines: []
+    source: https://pedsanesthesia.org/education-and-meetings/upcoming-meetings/
+    checked: '2026-12-03'
+    confidence: high
+- id: spa-annual
+  name: SPA Annual Meeting
+  full_name_en: Society for Pediatric Anesthesia Annual Meeting (held before ASA)
+  full_name_zh: 美国小儿麻醉学会年会（秋季）
+  url: https://pedsanesthesia.org/education-and-meetings/upcoming-meetings/
+  organizer: Society for Pediatric Anesthesia (SPA)
+  tags:
+  - PED
+  sub: PED
+  keywords:
+  - pediatric
+  tier: 2
+  checked: '2026-12-03'
+  editions:
+  - year: 2026
+    id: spa-annual-2026
+    start: '2026-10-16'
+    end: '2026-10-16'
+    city: San Diego
+    country: US
+    venue: Hilton San Diego Bayfront
+    format: in_person
+    deadlines: []
+    source: https://pedsanesthesia.org/education-and-meetings/past-meetings
+    checked: '2026-12-03'
+    confidence: high
+    notes: 40th
+  - year: 2027
+    id: spa-annual-2027
+    start: '2027-10-15'
+    end: '2027-10-15'
+    city: Boston
+    country: US
+    format: in_person
+    deadlines: []
+    source: https://pedsanesthesia.org/education-and-meetings/upcoming-meetings/
+    checked: '2026-12-03'
+    confidence: high
+    notes: 41st; venue TBD
+  - year: 2028
+    id: spa-annual-2028
+    start: '2028-10-20'
+    end: '2028-10-20'
+    city: Chicago
+    country: US
+    format: in_person
+    deadlines: []
+    source: https://pedsanesthesia.org/education-and-meetings/upcoming-meetings/
+    checked: '2026-12-03'
+    confidence: high
+    notes: 42nd
+- id: soap
+  name: SOAP Annual Meeting
+  full_name_en: Annual Meeting of the Society for Obstetric Anesthesia and Perinatology
+  full_name_zh: 美国产科麻醉与围产医学会年会
+  url: https://www.soap.org/
+  organizer: Society for Obstetric Anesthesia and Perinatology (SOAP)
+  tags:
+  - OB
+  sub: OB
+  keywords:
+  - obstetric
+  tier: 1
+  checked: '2026-12-03'
+  editions:
+  - year: 2026
+    id: soap-2026
+    start: '2026-04-29'
+    end: '2026-05-03'
+    city: Quebec City
+    country: CA
+    format: in_person
+    deadlines:
+    - type: abstract
+      date: '2026-01-28'
+      time: '23:59'
+      timezone: America/New_York
+      label: Abstracts (11:59pm Eastern)
+      note: Abstracts (11:59pm Eastern)
+    source: https://anesfacdev.massgeneralbrigham.org/national-meetings-and-presentations/
+    checked: '2026-12-03'
+    confidence: medium
+    notes: Abstract deadline from soap.org/2026-soap-annual-meeting; dates/city from secondary list
+  - year: 2027
+    id: soap-2027
+    start: '2027-05-20'
+    end: '2027-05-23'
+    city: Rancho Mirage
+    country: US
+    venue: The Westin Rancho Mirage Golf Resort & Spa (Palm Springs area)
+    format: hybrid
+    deadlines: []
+    source: https://www.soap.org/2027-annual-meeting
+    checked: '2026-12-03'
+    confidence: high
+    notes: 59th; virtual highlights event 21–22 Jun 2027; abstract dates TBD (2026 cycle ran Jan 5–28)
+- id: sca
+  name: SCA Annual Meeting & Workshops
+  full_name_en: Annual Meeting and Workshops of the Society of Cardiovascular Anesthesiologists
+  full_name_zh: 美国心血管麻醉医师协会年会
+  url: https://scahq.org/meetings-and-events
+  organizer: Society of Cardiovascular Anesthesiologists (SCA)
+  tags:
+  - CV
+  sub: CV
+  keywords:
+  - cardiac
+  - thoracic
+  tier: 1
+  checked: '2026-12-03'
+  editions:
+  - year: 2027
+    id: sca-2027
+    start: '2027-04-08'
+    end: '2027-04-11'
+    city: Las Vegas
+    country: US
+    venue: Bellagio Las Vegas
+    format: in_person
+    deadlines:
+    - type: abstract
+      date: '2026-12-01'
+      time: '23:59'
+      timezone: America/New_York
+      label: Abstracts (11:59 PM EST)
+      note: Abstracts (11:59 PM EST)
+    cme: true
+    source: https://scahq.org/upcoming-event/sca-annual-meeting-and-workshops-2027
+    checked: '2026-12-03'
+    confidence: high
+    notes: '49th; Thoracic Anesthesia Symposium 8 Apr 2027 Announced deadline(s), time zone not stated by organiser
+      (needs check): early_bird_registration 2027-02-04 23:59 (Early-bird registration).'
+  - year: 2028
+    id: sca-2028
+    start: '2028-05-18'
+    end: '2028-05-21'
+    city: Miami Beach
+    country: US
+    venue: Fontainebleau Miami Beach
+    format: in_person
+    deadlines: []
+    source: https://scahq.org/upcoming-events/category/annual/list
+    checked: '2026-12-03'
+    confidence: high
+    notes: 50th
+- id: snacc
+  name: SNACC Annual Meeting
+  full_name_en: Annual Meeting of the Society for Neuroscience in Anesthesiology and Critical Care
+  full_name_zh: 美国神经麻醉与重症学会年会
+  url: https://snacc.org/meetings/annual-meeting
+  organizer: Society for Neuroscience in Anesthesiology and Critical Care (SNACC)
+  tags:
+  - NEURO
+  sub: NEURO
+  keywords:
+  - neuroanesthesia
+  - neurocritical-care
+  tier: 2
+  checked: '2026-12-03'
+  editions:
+  - year: 2026
+    id: snacc-2026
+    start: '2026-09-10'
+    end: '2026-09-12'
+    city: Raleigh
+    country: US
+    venue: Raleigh Marriott Crabtree Valley
+    format: in_person
+    deadlines: []
+    source: https://snacc.org/meetings/future-meetings
+    checked: '2026-12-03'
+    confidence: high
+  - year: 2027
+    id: snacc-2027
+    start: '2027-09-09'
+    end: '2027-09-11'
+    city: San Diego
+    country: US
+    venue: Paradise Point Resort & Spa
+    format: in_person
+    deadlines: []
+    source: https://snacc.org/meetings/future-meetings
+    checked: '2026-12-03'
+    confidence: high
+    notes: 55th; abstract dates TBD (2026 cycle closed ~May)
+- id: samba
+  name: SAMBA Annual Meeting
+  full_name_en: Annual Meeting of the Society for Ambulatory Anesthesia
+  full_name_zh: 美国门诊麻醉学会年会
+  url: https://www.sambahq.org/
+  organizer: Society for Ambulatory Anesthesia (SAMBA)
+  tags:
+  - PERIOP
+  sub: PERIOP
+  keywords:
+  - ambulatory
+  - office-based
+  - NORA
+  tier: 2
+  checked: '2026-12-03'
+  editions:
+  - year: 2026
+    id: samba-2026
+    start: '2026-05-13'
+    end: '2026-05-16'
+    city: National Harbor
+    country: US
+    venue: Gaylord National
+    format: in_person
+    deadlines: []
+    source: https://www.sambahq.org/upcoming-meetings
+    checked: '2026-12-03'
+    confidence: high
+    notes: Held with ASCA Annual Meeting (Washington, DC area)
+  - year: 2027
+    id: samba-2027
+    start: '2027-05-06'
+    end: '2027-05-08'
+    city: Savannah
+    country: US
+    venue: Hyatt Regency Savannah
+    format: in_person
+    deadlines: []
+    source: https://www.sambahq.org/events/samba-2027-annual-meeting
+    checked: '2026-12-03'
+    confidence: high
+    notes: Abstract deadline not yet stated on sambahq.org/2027-abstract-submission
+- id: periop-summit
+  name: Perioperative Medicine Summit (SPAQI)
+  full_name_en: Annual Perioperative Medicine Summit of the Society for Perioperative Assessment and Quality Improvement
+  full_name_zh: 围术期医学峰会
+  url: https://www.spaqi.org/
+  organizer: Society for Perioperative Assessment and Quality Improvement (SPAQI)
+  tags:
+  - PERIOP
+  sub: PERIOP
+  keywords:
+  - perioperative-medicine
+  tier: 2
+  checked: '2026-12-03'
+  editions:
+  - year: 2027
+    id: periop-summit-2027
+    start: '2027-02-25'
+    end: '2027-02-27'
+    city: Atlanta
+    country: US
+    venue: Grand Hyatt Atlanta (Buckhead)
+    format: in_person
+    deadlines: []
+    source: https://www.spaqi.org/2027/abstracts.php
+    checked: '2026-12-03'
+    confidence: high
+    notes: '22nd; pre-courses 24 Feb 2027 Announced deadline(s), time zone not stated by organiser (needs check):
+      abstract 2026-11-25 23:59 (Abstracts (extended)); early_bird_registration 2027-01-24 23:59 (Early-bird registration
+      (through Jan 24)).'
+- id: sta
+  name: STA Annual Meeting
+  full_name_en: Annual Meeting of the Society for Technology in Anesthesia
+  full_name_zh: 美国麻醉技术学会年会
+  url: https://www.stahq.org/events/annual-meeting
+  organizer: Society for Technology in Anesthesia (STA)
+  tags:
+  - TECH
+  sub: TECH
+  keywords:
+  - technology
+  - AI
+  - monitoring
+  tier: 2
+  checked: '2026-12-03'
+  editions:
+  - year: 2027
+    id: sta-2027
+    start: '2027-01-14'
+    end: '2027-01-17'
+    city: Scottsdale
+    country: US
+    venue: The W Scottsdale
+    format: in_person
+    deadlines: []
+    cme: true
+    source: https://www.stahq.org/events/annual-meeting/call-for-abstracts
+    checked: '2026-12-03'
+    confidence: high
+    notes: '21.5 AMA PRA Category 1 Credits Announced deadline(s), time zone not stated by organiser (needs check):
+      abstract 2026-11-22 23:59 (Abstracts (extended deadline)).'

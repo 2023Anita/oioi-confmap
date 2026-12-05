@@ -1,0 +1,53 @@
+<!doctype html>
+<html lang="zh-CN" data-theme="dark">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+  <title>OiOi ConfMap · 学术会议全息地图</title>
+  <meta name="description" content="OiOi ConfMap — 学术会议全息地图：医学（麻醉、重症、疼痛、医学 AI）、计算机、生命科学等学科会议的地点、日期与投稿截止倒计时。Holographic world map of academic conference deadlines." />
+  <meta name="theme-color" content="#050A18" />
+  <link rel="icon" href="/favicon.svg" type="image/svg+xml" />
+  <link rel="apple-touch-icon" href="/icons/icon-192.png" />
+  <link rel="manifest" href="/manifest.webmanifest" />
+  <!--SEO_HEAD-->
+  <script>
+    // Theme / language before first paint (no flash).
+    (function () {
+      try {
+        var p = JSON.parse(localStorage.getItem('confmap:prefs') || '{}');
+        var t = p.theme || 'dark';
+        document.documentElement.dataset.theme = t;
+        var l = new URLSearchParams(location.search).get('lang') || p.lang;
+        if (l) document.documentElement.lang = l === 'zh' ? 'zh-CN' : l;
+      } catch (e) {}
+    })();
+  </script>
+</head>
+<body>
+  <a class="skip" href="#list">跳到会议列表 / Skip to list</a>
+  <div id="sky" aria-hidden="true"></div>
+  <div id="app">
+    <header class="topbar glass" role="banner">
+      <a class="brand" id="brand" href="./" aria-label="OiOi ConfMap">
+        <svg class="logo" viewBox="0 0 32 32" aria-hidden="true"><circle cx="16" cy="16" r="11" fill="none" stroke="currentColor" stroke-width="3.2" stroke-dasharray="52 18" stroke-linecap="round"/><circle cx="16" cy="16" r="3.6" fill="currentColor"/></svg>
+        <span><b>OiOi</b> ConfMap</span>
+      </a>
+      <nav class="views" id="views" role="tablist" aria-label="Views"></nav>
+      <div class="tools" id="tools"></div>
+    </header>
+    <aside class="panel left glass" id="left" aria-label="Filters and conferences"></aside>
+    <main id="main">
+      <div id="map" role="application" aria-label="World map of conferences"></div>
+      <div id="view-other" class="view-other" hidden></div>
+      <div id="fx" aria-hidden="true"></div>
+      <div id="tooltip" class="tooltip glass" role="tooltip" hidden></div>
+    </main>
+    <aside class="panel right glass" id="right" aria-label="Countries"></aside>
+    <nav class="bottomnav glass" id="bottomnav" aria-label="Views"></nav>
+    <footer class="footer" id="footer"></footer>
+  </div>
+  <div id="holo-root"></div>
+  <div id="seo-content" class="seo"><!--SEO_BODY--></div>
+  <script type="module" src="/src/main.ts"></script>
+</body>
+</html>

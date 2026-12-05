@@ -1,0 +1,577 @@
+# Converted from xzx34/conference-map disciplines/social.yml (CC BY 4.0)
+# https://github.com/xzx34/conference-map — data © Conference Map contributors, CC BY 4.0
+# https://creativecommons.org/licenses/by/4.0/ . Changes: converted to the OiOi ConfMap schema
+# (data/SCHEMA.md); places split into venue/city/country; deadlines split into date/time/timezone.
+# Edit here from now on; re-running the importer needs --force.
+discipline:
+  slug: social
+  name_zh: 人文社科
+  name_en: Social Sciences & Humanities
+  name_ja: 人文・社会科学
+  tags:
+    PSY:
+      zh: 心理学
+      en: Psychology
+      ja: 心理学
+    SOC:
+      zh: 社会学
+      en: Sociology
+      ja: 社会学
+    POL:
+      zh: 政治与国际关系
+      en: Political Science & International Relations
+      ja: 政治学・国際関係
+    COMM:
+      zh: 传播学
+      en: Communication
+      ja: コミュニケーション
+    EDU:
+      zh: 教育学
+      en: Education
+      ja: 教育学
+    LING:
+      zh: 语言学
+      en: Linguistics
+      ja: 言語学
+    HUM:
+      zh: 文史哲
+      en: Humanities
+      ja: 人文学
+series:
+- id: apa-convention
+  name: APA Convention
+  full_name_en: American Psychological Association Convention
+  full_name_zh: 美国心理学会年会
+  url: https://convention.apa.org/
+  organizer: American Psychological Association
+  tags:
+  - PSY
+  tier: 1
+  editions:
+  - year: 2026
+    start: '2026-08-06'
+    end: '2026-08-08'
+    city: Washington DC
+    country: US
+    lat: 38.8951
+    lon: -77.0364
+    format: in_person
+    url: https://www.apa.org/events/convention
+    source: https://convention.apa.org/attend/convention-policies
+    confidence: high
+  - year: 2027
+    start: '2027-08-12'
+    end: '2027-08-14'
+    city: San Francisco
+    country: US
+    lat: 37.7749
+    lon: -122.4194
+    format: in_person
+    url: https://convention.apa.org/
+    deadlines:
+    - type: abstract
+      date: '2027-01-13'
+      time: "17:00"
+      timezone: America/New_York
+      note: Proposal submission (all formats)
+    source: https://convention.apa.org/proposals
+    confidence: high
+  - year: 2028
+    start: '2028-08-03'
+    end: '2028-08-05'
+    city: Chicago
+    country: US
+    lat: 41.85
+    lon: -87.65
+    format: in_person
+    url: https://convention.apa.org/attend/future-conventions
+    source: https://convention.apa.org/attend/future-conventions
+    confidence: high
+- id: aps-convention
+  name: APS Annual Convention
+  full_name_en: Association for Psychological Science Annual Convention
+  full_name_zh: 美国心理科学协会年会
+  url: https://www.psychologicalscience.org/
+  organizer: Association for Psychological Science
+  tags:
+  - PSY
+  tier: 1
+  editions:
+  - year: 2026
+    start: '2026-05-28'
+    end: '2026-05-30'
+    city: Barcelona
+    country: ES
+    lat: 41.3888
+    lon: 2.159
+    format: in_person
+    url: https://www.psychologicalscience.org/conventions/2026-aps-annual-convention
+    source: https://www.psychologicalscience.org/conventions/2026-aps-annual-convention/venue-information
+    confidence: high
+  - year: 2027
+    start: '2027-05-27'
+    end: '2027-05-30'
+    city: Seattle
+    country: US
+    lat: 47.6062
+    lon: -122.3321
+    format: in_person
+    url: https://www.psychologicalscience.org/conventions/2027-aps-annual-convention
+    deadlines:
+    - type: abstract
+      date: '2026-12-03'
+      time: "17:00"
+      timezone: America/New_York
+      note: Submission deadline (extended)
+    source: https://www.psychologicalscience.org/conventions/2027-aps-annual-convention/call-for-submissions
+    checked: '2026-12-02'
+    confidence: high
+  - year: 2028
+    start: '2028-05-25'
+    end: '2028-05-28'
+    city: Washington DC
+    country: US
+    lat: 38.8951
+    lon: -77.0364
+    format: in_person
+    url: https://www.psychologicalscience.org/conventions/archive
+    source: https://www.psychologicalscience.org/conventions/2026-aps-annual-convention/aps-2026-faqs
+    confidence: high
+- id: icap
+  name: ICAP
+  full_name_en: International Congress of Applied Psychology
+  full_name_zh: 国际应用心理学大会
+  url: https://iaapsy.org/icap
+  organizer: International Association of Applied Psychology
+  tags:
+  - PSY
+  tier: 2
+  editions:
+  - year: 2026
+    start: '2026-07-21'
+    end: '2026-07-25'
+    city: Florence
+    country: IT
+    lat: 43.7792
+    lon: 11.2463
+    format: in_person
+    url: https://www.iaapsy.org/events/icap-2026
+    source: https://www.iaapsy.org/events/icap-2026
+    confidence: high
+  - year: 2030
+    start: '2030-07-08'
+    end: '2030-07-12'
+    city: Zurich
+    country: CH
+    lat: 47.3667
+    lon: 8.55
+    format: in_person
+    url: https://icap2030.org/
+    source: https://www.iaapsy.org/icap
+    confidence: high
+- id: asa
+  name: ASA Annual Meeting
+  full_name_en: American Sociological Association Annual Meeting
+  full_name_zh: 美国社会学会年会
+  url: https://www.asanet.org/annual-meeting/future-annual-meetings1/
+  organizer: American Sociological Association
+  tags:
+  - SOC
+  tier: 1
+  editions:
+  - year: 2026
+    start: '2026-08-07'
+    end: '2026-08-11'
+    city: New York
+    country: US
+    lat: 40.7143
+    lon: -74.006
+    format: in_person
+    url: https://www.asanet.org/annual-meeting/previous-annual-meetings-2/
+    source: https://www.asanet.org/annual-meeting/previous-annual-meetings-2/
+    confidence: high
+  - year: 2027
+    start: '2027-08-06'
+    end: '2027-08-10'
+    city: Chicago
+    country: US
+    lat: 41.85
+    lon: -87.65
+    format: in_person
+    url: https://www.asanet.org/annual-meeting/2027-annual-meeting-overview/
+    deadlines:
+    - type: abstract
+      date: '2027-02-25'
+      time: "23:59"
+      timezone: America/New_York
+      note: Full paper or extended abstract submission
+    source: https://www.asanet.org/annual-meeting/2027-annual-meeting-overview/
+    confidence: high
+  - year: 2028
+    start: '2028-08-11'
+    end: '2028-08-15'
+    city: Baltimore
+    country: US
+    lat: 39.2904
+    lon: -76.6122
+    format: in_person
+    url: https://www.asanet.org/annual-meeting/future-annual-meetings1/
+    source: https://www.asanet.org/annual-meeting/future-annual-meetings1/
+    confidence: high
+- id: isa-wcs
+  name: ISA World Congress of Sociology
+  full_name_en: World Congress of Sociology of the International Sociological Association
+  full_name_zh: 世界社会学大会
+  url: https://www.isa-sociology.org/
+  organizer: International Sociological Association
+  tags:
+  - SOC
+  tier: 1
+  editions:
+  - year: 2027
+    start: '2027-07-04'
+    end: '2027-07-10'
+    city: Gwangju
+    country: KR
+    lat: 35.1547
+    lon: 126.9156
+    format: in_person
+    url: https://www.isa-sociology.org/isa-events/xxi-world-congress-of-sociology
+    deadlines:
+    - type: abstract
+      date: '2026-10-14'
+      time: "23:59"
+      timezone: UTC
+      note: Abstract submission
+    source: https://www.isa-sociology.org/isa-events/xxi-world-congress-of-sociology/faq
+    confidence: high
+- id: apsa
+  name: APSA Annual Meeting
+  full_name_en: American Political Science Association Annual Meeting & Exhibition
+  full_name_zh: 美国政治学会年会
+  url: https://apsanet.org/events/annual-meeting-exhibition/
+  organizer: American Political Science Association
+  tags:
+  - POL
+  tier: 1
+  editions:
+  - year: 2026
+    start: '2026-09-03'
+    end: '2026-09-06'
+    city: Boston
+    country: US
+    venue: Hynes Convention Center
+    lat: 42.3584
+    lon: -71.0598
+    format: in_person
+    url: https://connect.apsanet.org/apsa2026/
+    source: https://connect.apsanet.org/apsa2026/
+    confidence: high
+  - year: 2027
+    start: '2027-09-02'
+    end: '2027-09-05'
+    city: Washington DC
+    country: US
+    lat: 38.8951
+    lon: -77.0364
+    format: in_person
+    url: https://connect.apsanet.org/apsa2027/
+    deadlines:
+    - type: abstract
+      date: '2027-01-13'
+      time: "23:59"
+      timezone: America/Los_Angeles
+      note: Proposal submission
+    source: https://connect.apsanet.org/apsa2027/
+    confidence: high
+  - year: 2028
+    start: '2028-09-14'
+    end: '2028-09-17'
+    city: Denver
+    country: US
+    lat: 39.7392
+    lon: -104.9847
+    format: in_person
+    url: https://apsanet.org/events/upcoming-apsa-conferences/
+    source: https://apsanet.org/events/upcoming-apsa-conferences/
+    confidence: high
+- id: isa-convention
+  name: ISA Annual Convention
+  full_name_en: International Studies Association Annual Convention
+  full_name_zh: 国际研究协会年会
+  url: https://www.isanet.org/Conferences/Upcoming
+  organizer: International Studies Association
+  tags:
+  - POL
+  tier: 2
+  editions:
+  - year: 2026
+    start: '2026-03-22'
+    end: '2026-03-25'
+    city: Columbus
+    country: US
+    lat: 39.9612
+    lon: -82.9988
+    format: in_person
+    url: https://www.isanet.org/Conferences/ISA2026
+    deadlines:
+    - type: abstract
+      date: '2025-06-01'
+      time: "23:59"
+      timezone: America/New_York
+      note: Proposal submission
+    source: https://www.isanet.org/Conferences/ISA2026
+    confidence: high
+  - year: 2027
+    start: '2027-03-21'
+    end: '2027-03-24'
+    city: Atlanta
+    country: US
+    lat: 33.749
+    lon: -84.388
+    format: in_person
+    url: https://www.isanet.org/Conferences/ISA2027
+    deadlines:
+    - type: abstract
+      date: '2026-06-01'
+      time: "23:59"
+      timezone: America/New_York
+      note: Proposal submission
+    source: https://www.isanet.org/News/ID/6696/ISA-2027-Convention--Preliminary-Program-Launched
+    confidence: high
+  - year: 2028
+    start: '2028-03-01'
+    end: '2028-03-04'
+    city: New Orleans
+    country: US
+    lat: 29.9547
+    lon: -90.0751
+    format: in_person
+    url: https://www.isanet.org/Conferences/Upcoming
+    source: https://www.isanet.org/Conferences/Upcoming
+    confidence: high
+- id: ipsa-wc
+  name: IPSA World Congress
+  full_name_en: IPSA World Congress of Political Science
+  full_name_zh: 世界政治学大会
+  url: https://www.ipsa.org/
+  organizer: International Political Science Association
+  tags:
+  - POL
+  tier: 1
+  editions:
+  - year: 2027
+    start: '2027-07-24'
+    end: '2027-07-28'
+    city: Rome
+    country: IT
+    venue: Luiss Guido Carli University
+    lat: 41.8919
+    lon: 12.5113
+    format: in_person
+    url: https://wc2027.ipsa.org/
+    deadlines:
+    - type: abstract
+      date: '2026-11-11'
+      time: "23:59"
+      timezone: America/Toronto
+      note: Paper and closed-panel proposals (extended)
+    source: https://www.ipsa.org/na/news/mark-your-calendar-ipsa2027-world-congress-24-28-july
+    confidence: high
+- id: ica
+  name: ICA Annual Conference
+  full_name_en: International Communication Association Annual Conference
+  full_name_zh: 国际传播学会年会
+  url: https://www.icahdq.org/general/custom.asp?page=annual-conference
+  organizer: International Communication Association
+  tags:
+  - COMM
+  tier: 1
+  editions:
+  - year: 2026
+    start: '2026-06-04'
+    end: '2026-06-08'
+    city: Cape Town
+    country: ZA
+    lat: -33.9258
+    lon: 18.4232
+    format: in_person
+    url: https://www.icahdq.org/mpage/ICA26
+    source: https://www.icahdq.org/mpage/ICA26
+    confidence: high
+  - year: 2027
+    start: '2027-06-03'
+    end: '2027-06-07'
+    city: Glasgow
+    country: GB
+    lat: 55.8651
+    lon: -4.2576
+    format: in_person
+    url: https://www.icahdq.org/mpage/ICA27-calls-for-papers
+    deadlines:
+    - type: paper
+      date: '2026-11-02'
+      time: "12:00"
+      timezone: America/New_York
+      note: Paper submission
+    source: https://cdn.ymaws.com/www.icahdq.org/resource/resmgr/conference/2027/ica27_cfp.pdf
+    confidence: high
+- id: aera
+  name: AERA Annual Meeting
+  full_name_en: American Educational Research Association Annual Meeting
+  full_name_zh: 美国教育研究协会年会
+  url: https://www.aera.net/Events-Meetings/Annual-Meeting
+  organizer: American Educational Research Association
+  tags:
+  - EDU
+  tier: 1
+  editions:
+  - year: 2026
+    start: '2026-04-08'
+    end: '2026-04-12'
+    city: Los Angeles
+    country: US
+    lat: 34.0522
+    lon: -118.2437
+    format: in_person
+    url: https://www.aera.net/Events-Meetings/Annual-Meeting/2026-Annual-Meeting
+    deadlines:
+    - type: abstract
+      date: '2025-08-01'
+      time: "23:59"
+      timezone: America/Los_Angeles
+      note: Paper and session submission (extended)
+    source: https://www.aera.net/Events-Meetings/Annual-Meeting/2026-Annual-Meeting
+    confidence: high
+  - year: 2027
+    start: '2027-04-14'
+    end: '2027-04-18'
+    city: Toronto
+    country: CA
+    lat: 43.7064
+    lon: -79.3986
+    format: in_person
+    url: https://www.aera.net/Events-Meetings/Annual-Meeting/2027-Annual-Meeting
+    deadlines:
+    - type: abstract
+      date: '2026-07-24'
+      time: "23:59"
+      timezone: America/Los_Angeles
+      note: Paper and session submission
+    source: https://www.aera.net/Events-Meetings/Annual-Meeting/2027-Annual-Meeting
+    confidence: high
+- id: lsa
+  name: LSA Annual Meeting
+  full_name_en: Linguistic Society of America Annual Meeting
+  full_name_zh: 美国语言学会年会
+  url: https://www.lsadc.org/lsa-annual-meeting
+  organizer: Linguistic Society of America
+  tags:
+  - LING
+  tier: 1
+  editions:
+  - year: 2026
+    start: '2026-01-08'
+    end: '2026-01-11'
+    city: New Orleans
+    country: US
+    lat: 29.9547
+    lon: -90.0751
+    format: in_person
+    url: https://www.lsadc.org/ev_calendar_day.asp?eventid=63&date=1%2F11%2F2026
+    source: https://www.lsadc.org/ev_calendar_day.asp?eventid=63&date=1%2F11%2F2026
+    confidence: high
+  - year: 2027
+    start: '2027-01-06'
+    end: '2027-01-09'
+    city: San Francisco
+    country: US
+    lat: 37.7749
+    lon: -122.4194
+    format: in_person
+    url: https://www.lsadc.org/lsa-annual-meeting
+    deadlines:
+    - type: abstract
+      date: '2026-07-09'
+      time: "23:59"
+      timezone: America/New_York
+      note: Papers, posters and Five-Minute Linguist abstracts
+    source: https://www.lsadc.org/abstracts
+    confidence: high
+  - year: 2028
+    start: '2028-01-05'
+    end: '2028-01-07'
+    city: Washington DC
+    country: US
+    lat: 38.8951
+    lon: -77.0364
+    format: in_person
+    url: https://www.lsadc.org/content.asp?contentid=335
+    source: https://www.lsadc.org/content.asp?contentid=335
+    confidence: high
+- id: mla
+  name: MLA Annual Convention
+  full_name_en: Modern Language Association Annual Convention
+  full_name_zh: 美国现代语言协会年会
+  url: https://www.mla.org/Events
+  organizer: Modern Language Association
+  tags:
+  - HUM
+  tier: 1
+  editions:
+  - year: 2027
+    start: '2027-01-07'
+    end: '2027-01-10'
+    city: Los Angeles
+    country: US
+    lat: 34.0522
+    lon: -118.2437
+    format: in_person
+    url: https://www.mla.org/Events/2027-MLA-Convention
+    source: https://www.mla.org/Events/2027-MLA-Convention
+    checked: '2026-12-02'
+    confidence: high
+  - year: 2028
+    start: '2028-01-06'
+    end: '2028-01-09'
+    city: Denver
+    country: US
+    lat: 39.7392
+    lon: -104.9847
+    format: in_person
+    url: https://www.mla.org/Events/Planning-a-Convention-Session/Future-Conventions
+    source: https://www.mla.org/Events/Planning-a-Convention-Session/Future-Conventions
+    confidence: high
+- id: aha
+  name: AHA Annual Meeting
+  full_name_en: American Historical Association Annual Meeting
+  full_name_zh: 美国历史学会年会
+  url: https://www.historians.org/events/annual-meeting/
+  organizer: American Historical Association
+  tags:
+  - HUM
+  tier: 1
+  editions:
+  - year: 2027
+    start: '2027-01-07'
+    end: '2027-01-10'
+    city: New Orleans
+    country: US
+    lat: 29.9547
+    lon: -90.0751
+    format: in_person
+    url: https://www.historians.org/event/2027-aha-annual-meeting/
+    source: https://www.historians.org/event/2027-aha-annual-meeting/
+    checked: '2026-12-02'
+    confidence: high
+  - year: 2028
+    start: '2028-01-06'
+    end: '2028-01-09'
+    city: Seattle
+    country: US
+    lat: 47.6062
+    lon: -122.3321
+    format: in_person
+    url: https://www.historians.org/events/annual-meeting/future-meetings/
+    source: https://www.historians.org/events/annual-meeting/future-meetings/
+    confidence: high

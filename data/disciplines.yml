@@ -1,0 +1,47 @@
+# Top-level tabs, in display order. A file in data/disciplines/ whose `parent`
+# is one of these slugs is shown as a sub-filter chip under that tab.
+# `color` is the marker ring / accent colour of the tab.
+tabs:
+  - slug: medicine
+    name_zh: 医学
+    name_en: Medicine
+    name_ja: 医学
+    color: "#4FF5FF"
+    # chip order under the Medicine tab (files that are present are shown)
+    children: [anesthesiology, critical-care, pain, medical-ai, general-medicine, medicine-cn, medicine-specialties]
+  - slug: cs
+    name_zh: 计算机
+    name_en: Computer Science
+    name_ja: 情報科学
+    color: "#A78BFA"
+    source: ccf-deadlines
+  - slug: life
+    name_zh: 生命科学
+    name_en: Life Sciences
+    name_ja: 生命科学
+    color: "#5BF5A0"
+  - slug: physics
+    name_zh: 物理与天文
+    name_en: Physics & Astronomy
+    name_ja: 物理・天文
+    color: "#FFB547"
+  - slug: math
+    name_zh: 数学
+    name_en: Mathematics
+    name_ja: 数学
+    color: "#FF7AD9"
+  - slug: earth
+    name_zh: 地球与环境
+    name_en: Earth & Environment
+    name_ja: 地球・環境
+    color: "#7CC8FF"
+  - slug: engineering
+    name_zh: 工程
+    name_en: Engineering
+    name_ja: 工学
+    color: "#FF8A5C"
+  - slug: social
+    name_zh: 社会科学
+    name_en: Social Sciences
+    name_ja: 社会科学
+    color: "#E8E36B"

@@ -1,0 +1,805 @@
+# Converted from xzx34/conference-map disciplines/life.yml (CC BY 4.0)
+# https://github.com/xzx34/conference-map — data © Conference Map contributors, CC BY 4.0
+# https://creativecommons.org/licenses/by/4.0/ . Changes: converted to the OiOi ConfMap schema
+# (data/SCHEMA.md); places split into venue/city/country; deadlines split into date/time/timezone.
+# Edit here from now on; re-running the importer needs --force.
+discipline:
+  slug: life
+  name_zh: 生命科学
+  name_en: Life Sciences
+  name_ja: 生命科学
+  tags:
+    NEURO:
+      zh: 神经科学
+      en: Neuroscience
+      ja: 神経科学
+    CELL:
+      zh: 细胞与分子生物学
+      en: Cell & Molecular Biology
+      ja: 細胞・分子生物学
+    GEN:
+      zh: 遗传与基因组
+      en: Genetics & Genomics
+      ja: 遺伝学・ゲノム
+    IMM:
+      zh: 免疫
+      en: Immunology
+      ja: 免疫学
+    MICRO:
+      zh: 微生物
+      en: Microbiology
+      ja: 微生物学
+    PLANT:
+      zh: 植物
+      en: Plant Biology
+      ja: 植物科学
+    EVO:
+      zh: 进化与生态
+      en: Evolution & Ecology
+      ja: 進化・生態
+    BIOPHYS:
+      zh: 生物物理
+      en: Biophysics
+      ja: 生物物理
+series:
+- id: sfn
+  name: SfN Annual Meeting
+  full_name_en: Society for Neuroscience Annual Meeting (Neuroscience 2026, Neuroscience 2027, ...)
+  full_name_zh: 美国神经科学学会年会
+  url: https://www.sfn.org/meetings
+  organizer: Society for Neuroscience
+  tags:
+  - NEURO
+  tier: 1
+  editions:
+  - year: 2026
+    start: '2026-11-14'
+    end: '2026-11-18'
+    city: Washington DC
+    country: US
+    lat: 38.8951
+    lon: -77.0364
+    format: in_person
+    url: https://www.sfn.org/meetings/neuroscience-2026
+    source: https://www.sfn.org/meetings/neuroscience-2026/housing-and-travel
+    confidence: high
+  - year: 2027
+    start: '2027-10-23'
+    end: '2027-10-27'
+    city: Chicago
+    country: US
+    venue: McCormick Place
+    lat: 41.85
+    lon: -87.65
+    format: in_person
+    url: https://www.sfn.org/meetings/neuroscience-2027
+    deadlines:
+    - type: abstract
+      date: '2027-05-25'
+      time: "17:00"
+      timezone: America/New_York
+      note: Abstract submission, 5 p.m. EDT (sfn.org/meetings/neuroscience-2027/general-information/dates-and-deadlines)
+    source: https://www.sfn.org/meetings/neuroscience-2027/housing-and-travel
+    confidence: high
+  - year: 2028
+    start: '2028-11-11'
+    end: '2028-11-15'
+    city: San Diego
+    country: US
+    lat: 32.7157
+    lon: -117.1647
+    format: in_person
+    url: https://www.sfn.org/meetings/past-and-future-sfn-meetings
+    source: https://www.sfn.org/meetings/past-and-future-sfn-meetings
+    confidence: high
+- id: fens-forum
+  name: FENS Forum
+  full_name_en: FENS Forum of Neuroscience (Federation of European Neuroscience Societies)
+  full_name_zh: 欧洲神经科学学会联合会论坛
+  url: https://www.fens.org/meetings/fens-forum
+  organizer: Federation of European Neuroscience Societies
+  tags:
+  - NEURO
+  tier: 2
+  editions:
+  - year: 2026
+    start: '2026-07-06'
+    end: '2026-07-10'
+    city: Barcelona
+    country: ES
+    venue: Fira Gran Via
+    lat: 41.3888
+    lon: 2.159
+    format: in_person
+    url: https://fensforum.org/
+    source: https://www.fens.org/meetings/fens-forum/upcoming-fens-forums
+    confidence: high
+  - year: 2028
+    start: '2028-07-01'
+    end: '2028-07-05'
+    city: London
+    country: GB
+    lat: 51.5085
+    lon: -0.1257
+    format: in_person
+    url: https://www.fens.org/news-activities/news/fens-forum-2028-see-you-in-london
+    source: https://www.fens.org/news-activities/news/fens-forum-2028-see-you-in-london
+    confidence: high
+- id: cellbio
+  name: ASCB|EMBO Cell Bio
+  full_name_en: Cell Bio, the joint annual meeting of the American Society for Cell Biology and EMBO
+  full_name_zh: 美国细胞生物学会年会
+  url: https://www.ascb.org/meetings-events/future-ascb-meetings/
+  organizer: American Society for Cell Biology; EMBO
+  tags:
+  - CELL
+  tier: 1
+  editions:
+  - year: 2026
+    start: '2026-12-12'
+    end: '2026-12-15'
+    city: San Diego
+    country: US
+    lat: 32.7157
+    lon: -117.1647
+    format: in_person
+    url: https://www.ascb.org/cellbio2026/
+    source: https://www.ascb.org/cellbio2026/
+    confidence: high
+  - year: 2027
+    start: '2027-12-11'
+    end: '2027-12-14'
+    city: Philadelphia
+    country: US
+    lat: 39.9524
+    lon: -75.1636
+    format: in_person
+    url: https://www.ascb.org/meetings-events/future-ascb-meetings/
+    source: https://www.ascb.org/meetings-events/future-ascb-meetings/
+    confidence: high
+  - year: 2028
+    start: '2028-12-09'
+    end: '2028-12-13'
+    city: Washington DC
+    country: US
+    lat: 38.8951
+    lon: -77.0364
+    format: in_person
+    url: https://www.ascb.org/meetings-events/future-ascb-meetings/
+    source: https://www.ascb.org/meetings-events/future-ascb-meetings/
+    confidence: high
+- id: asbmb
+  name: ASBMB Annual Meeting
+  full_name_en: American Society for Biochemistry and Molecular Biology Annual Meeting
+  full_name_zh: 美国生物化学与分子生物学学会年会
+  url: https://www.asbmb.org/annual-meeting
+  organizer: American Society for Biochemistry and Molecular Biology
+  tags:
+  - CELL
+  tier: 2
+  editions:
+  - year: 2026
+    start: '2026-03-07'
+    end: '2026-03-10'
+    city: National Harbor
+    country: US
+    lat: 38.7826
+    lon: -77.0151
+    format: in_person
+    url: https://www.asbmb.org/annual-meeting/2026
+    source: https://www.asbmb.org/annual-meeting/2026
+    confidence: high
+  - year: 2027
+    start: '2027-04-03'
+    end: '2027-04-06'
+    city: Boston
+    country: US
+    venue: John B. Hynes Veterans Memorial Convention Center
+    lat: 42.3584
+    lon: -71.0598
+    format: in_person
+    url: https://www.asbmb.org/annual-meeting
+    source: https://www.asbmb.org/annual-meeting/general-information/future-meetings
+    confidence: high
+- id: febs
+  name: FEBS Congress
+  full_name_en: Congress of the Federation of European Biochemical Societies
+  full_name_zh: 欧洲生物化学学会联合会大会
+  url: https://www.febs.org/events/congress/
+  organizer: Federation of European Biochemical Societies
+  tags:
+  - CELL
+  tier: 2
+  editions:
+  - year: 2026
+    start: '2026-07-04'
+    end: '2026-07-08'
+    city: Maastricht
+    country: NL
+    lat: 50.8483
+    lon: 5.6889
+    format: in_person
+    url: https://2026.febscongress.org/
+    source: https://www.febs.org/announcements/the-50th-febs-congress-celebrates-scientific-excellence-and-looks-ahead-to-the-next-50-years/
+    confidence: high
+  - year: 2027
+    start: '2027-07-03'
+    end: '2027-07-07'
+    city: Riga
+    country: LV
+    venue: Radisson Blu Latvija Conference & Spa Hotel
+    lat: 56.946
+    lon: 24.1059
+    format: in_person
+    url: https://febscongress.org/
+    deadlines:
+    - type: abstract
+      date: '2027-03-01'
+      time: "23:59"
+      timezone: CET
+      note: Abstract submission, 23:59 CET (febscongress.org/call-for-abstracts)
+    source: https://febscongress.org/
+    confidence: high
+  - year: 2028
+    start: '2028-07-01'
+    end: '2028-07-05'
+    city: Belfast
+    country: GB
+    lat: 54.5968
+    lon: -5.9254
+    format: in_person
+    url: https://www.febs.org/events/congress/
+    source: https://www.febs.org/events/congress/
+    confidence: high
+- id: iubmb
+  name: IUBMB Congress
+  full_name_en: Congress of the International Union of Biochemistry and Molecular Biology
+  full_name_zh: 国际生物化学与分子生物学大会
+  url: https://iubmb.org/
+  organizer: International Union of Biochemistry and Molecular Biology
+  tags:
+  - CELL
+  tier: 2
+  editions:
+  - year: 2027
+    start: '2027-09-19'
+    end: '2027-09-23'
+    city: Cape Town
+    country: ZA
+    lat: -33.9258
+    lon: 18.4232
+    format: in_person
+    url: https://www.iubmbcongress2027.co.za/
+    source: https://www.iubmbcongress2027.co.za/
+    confidence: high
+- id: ashg
+  name: ASHG Annual Meeting
+  full_name_en: American Society of Human Genetics Annual Meeting
+  full_name_zh: 美国人类遗传学会年会
+  url: https://www.ashg.org/meetings/future-past/
+  organizer: American Society of Human Genetics
+  tags:
+  - GEN
+  tier: 1
+  editions:
+  - year: 2026
+    start: '2026-10-20'
+    end: '2026-10-24'
+    city: Montreal
+    country: CA
+    venue: Palais des Congrès de Montréal
+    lat: 45.5088
+    lon: -73.5878
+    format: in_person
+    url: https://www.ashg.org/publications-news/press-releases/ashg-2026-press-registration-announcement/
+    source: https://www.ashg.org/publications-news/press-releases/ashg-2026-press-registration-announcement/
+    confidence: high
+  - year: 2027
+    start: '2027-10-26'
+    end: '2027-10-30'
+    city: Nashville
+    country: US
+    lat: 36.1659
+    lon: -86.7844
+    format: in_person
+    url: https://ashgmeeting.ashg.org/
+    source: https://www.ashg.org/meetings/future-past/
+    confidence: high
+  - year: 2028
+    start: '2028-10-25'
+    end: '2028-10-29'
+    city: San Diego
+    country: US
+    lat: 32.7157
+    lon: -117.1647
+    format: in_person
+    url: https://www.ashg.org/meetings/future-past/
+    source: https://www.ashg.org/meetings/future-past/
+    confidence: high
+- id: eshg
+  name: ESHG Conference
+  full_name_en: European Human Genetics Conference (European Society of Human Genetics)
+  full_name_zh: 欧洲人类遗传学会年会
+  url: https://www.eshg.org/conferences/future-eshg-meetings
+  organizer: European Society of Human Genetics
+  tags:
+  - GEN
+  tier: 2
+  editions:
+  - year: 2026
+    start: '2026-06-13'
+    end: '2026-06-16'
+    city: Gothenburg
+    country: SE
+    venue: Svenska Mässan
+    lat: 57.7072
+    lon: 11.9668
+    format: in_person
+    url: https://2026.eshg.org/
+    source: https://2026.eshg.org/
+    confidence: high
+  - year: 2027
+    start: '2027-06-12'
+    end: '2027-06-15'
+    city: Rotterdam
+    country: NL
+    lat: 51.9225
+    lon: 4.4792
+    format: in_person
+    url: https://2027.eshg.org/
+    deadlines:
+    - type: abstract
+      date: '2027-02-04'
+      time: "23:59"
+      timezone: CET
+      note: Abstract submission, 23:59 CET (2027.eshg.org/abstracts)
+    source: https://2027.eshg.org/
+    confidence: high
+  - year: 2028
+    start: '2028-06-17'
+    end: '2028-06-20'
+    city: Helsinki
+    country: FI
+    lat: 60.1695
+    lon: 24.9354
+    format: in_person
+    url: https://www.eshg.org/conferences/future-eshg-meetings
+    source: https://2027.eshg.org/myconference/e-literature-and-future-meetings/
+    confidence: high
+- id: aai
+  name: AAI Annual Meeting
+  full_name_en: The American Association of Immunologists Annual Meeting (IMMUNOLOGY2026, IMMUNOLOGY2027, ...)
+  full_name_zh: 美国免疫学家协会年会
+  url: https://www.aai.org/Meetings/Future-AAI-Annual-Meetings
+  organizer: The American Association of Immunologists
+  tags:
+  - IMM
+  tier: 1
+  editions:
+  - year: 2026
+    start: '2026-04-15'
+    end: '2026-04-19'
+    city: Boston
+    country: US
+    venue: Thomas M. Menino Convention & Exhibition Center
+    lat: 42.3584
+    lon: -71.0598
+    format: in_person
+    url: https://immunology2026.aai.org/
+    source: https://immunology2026.aai.org/faq/
+    confidence: high
+  - year: 2027
+    start: '2027-04-30'
+    end: '2027-05-04'
+    city: Los Angeles
+    country: US
+    lat: 34.0522
+    lon: -118.2437
+    format: in_person
+    url: https://immunology2027.aai.org/
+    deadlines:
+    - type: abstract
+      date: '2026-11-17'
+      time: "23:59"
+      timezone: America/New_York
+      note: Regular abstracts (immunology2027.aai.org/abstracts/abstract-submission-guidelines)
+    - type: abstract
+      date: '2027-01-27'
+      time: "23:59"
+      timezone: America/New_York
+      note: Late-breaking abstracts
+    source: https://www.aai.org/Meetings/Future-AAI-Annual-Meetings
+    confidence: high
+  - year: 2028
+    start: '2028-04-30'
+    end: '2028-05-04'
+    city: San Antonio
+    country: US
+    lat: 29.4241
+    lon: -98.4936
+    format: in_person
+    url: https://www.aai.org/Meetings/Future-AAI-Annual-Meetings
+    source: https://www.aai.org/Meetings/Future-AAI-Annual-Meetings
+    confidence: high
+- id: iuis
+  name: IUIS Congress
+  full_name_en: International Congress of Immunology (International Union of Immunological Societies)
+  full_name_zh: 国际免疫学大会
+  url: https://iuis.org/
+  organizer: International Union of Immunological Societies
+  tags:
+  - IMM
+  tier: 1
+  editions:
+  - year: 2028
+    start: TBD
+    end: TBD
+    city: Toronto
+    country: CA
+    lat: 43.7064
+    lon: -79.3986
+    format: in_person
+    url: https://iuis.org/
+    source: https://www.csi-sci.ca/_Library/_documents/Bulletin2024-FINAL.pdf
+    confidence: high
+- id: eci
+  name: ECI
+  full_name_en: European Congress of Immunology (European Federation of Immunological Societies)
+  full_name_zh: 欧洲免疫学大会
+  url: https://www.efis.org/events/eci
+  organizer: European Federation of Immunological Societies
+  tags:
+  - IMM
+  tier: 2
+  editions:
+  - year: 2027
+    start: '2027-09-05'
+    end: '2027-09-08'
+    city: Florence
+    country: IT
+    venue: Fortezza da Basso
+    lat: 43.7792
+    lon: 11.2463
+    format: in_person
+    url: https://eci2027.org/
+    source: https://www.efis.org/events/eci
+    confidence: high
+- id: asm-microbe
+  name: ASM Microbe
+  full_name_en: ASM Microbe, the annual meeting of the American Society for Microbiology
+  full_name_zh: 美国微生物学会年会
+  url: https://asm.org/events/asm-microbe/home
+  organizer: American Society for Microbiology
+  tags:
+  - MICRO
+  tier: 1
+  editions:
+  - year: 2026
+    start: '2026-06-04'
+    end: '2026-06-07'
+    city: Washington DC
+    country: US
+    lat: 38.8951
+    lon: -77.0364
+    format: in_person
+    url: https://asm.org/events/asm-microbe/home
+    source: https://asm.org/articles/2026/july/synthetic-biology-sheds-light-on-microbial-evoluti
+    confidence: high
+  - year: 2027
+    start: '2027-06-22'
+    end: '2027-06-25'
+    city: Chicago
+    country: US
+    venue: McCormick Place West
+    lat: 41.85
+    lon: -87.65
+    format: in_person
+    url: https://asm.org/events/asm-microbe/home
+    deadlines:
+    - type: abstract
+      date: '2027-01-20'
+      time: "14:00"
+      timezone: America/New_York
+      note: Regular abstracts, 2:00 p.m. ET
+    source: https://asm.org/events/asm-microbe/home
+    confidence: high
+- id: fems-micro
+  name: FEMS MICRO
+  full_name_en: FEMS MICRO Congress & Exhibition (Federation of European Microbiological Societies)
+  full_name_zh: 欧洲微生物学会联合会大会
+  url: https://fems-microbiology.org/about_fems/network-and-activities/congress/
+  organizer: Federation of European Microbiological Societies
+  tags:
+  - MICRO
+  tier: 2
+  editions:
+  - year: 2027
+    start: '2027-07-05'
+    end: '2027-07-08'
+    city: Ljubljana
+    country: SI
+    lat: 46.0511
+    lon: 14.5051
+    format: in_person
+    url: https://www.femsmicro.org/
+    deadlines:
+    - type: abstract
+      date: '2026-12-15'
+      time: "23:59"
+      timezone: CET
+      note: Abstract submission, 23:59 CET
+    source: https://fems-microbiology.org/opportunities/fems-micro-2027-congress-exhibition/
+    confidence: high
+- id: plant-biology
+  name: ASPB Plant Biology
+  full_name_en: Plant Biology, the annual meeting of the American Society of Plant Biologists
+  full_name_zh: 美国植物生物学家学会年会
+  url: https://plantbiology.aspb.org/
+  organizer: American Society of Plant Biologists
+  tags:
+  - PLANT
+  tier: 1
+  editions:
+  - year: 2026
+    start: '2026-07-18'
+    end: '2026-07-22'
+    city: Ottawa
+    country: CA
+    lat: 45.4112
+    lon: -75.6981
+    format: in_person
+    url: https://blog.aspb.org/aspb-presidents-update-plant-biology-2026-recap/
+    source: https://aspb.org/wp-content/uploads/2026/03/ASPB-26_ASPBNews-Q2_v3_Web.pdf
+    confidence: high
+  - year: 2027
+    start: '2027-07-31'
+    end: '2027-08-03'
+    city: Albuquerque
+    country: US
+    lat: 35.0845
+    lon: -106.6511
+    format: in_person
+    url: https://plantbiology.aspb.org/
+    source: https://plantbiology.aspb.org/hotel-and-travel/
+    confidence: high
+- id: ibc
+  name: IBC
+  full_name_en: International Botanical Congress
+  full_name_zh: 国际植物学大会
+  url: https://www.iaptglobal.org/iabms
+  organizer: International Association of Botanical and Mycological Societies
+  tags:
+  - PLANT
+  tier: 1
+  editions:
+  - year: 2029
+    start: '2029-07-21'
+    end: '2029-07-28'
+    city: Cape Town
+    country: ZA
+    lat: -33.9258
+    lon: 18.4232
+    format: in_person
+    url: https://ibccapetown2029.co.za/
+    source: https://ibccapetown2029.co.za/congress/
+    confidence: high
+- id: evolution
+  name: Evolution Meeting
+  full_name_en: Evolution, the joint annual meeting of the Society for the Study of Evolution, the American Society
+    of Naturalists and the Society of Systematic Biologists
+  full_name_zh: 进化生物学联合年会
+  url: https://www.evolutionmeetings.org/
+  organizer: Society for the Study of Evolution; American Society of Naturalists; Society of Systematic Biologists
+  tags:
+  - EVO
+  tier: 1
+  editions:
+  - year: 2026
+    start: '2026-06-20'
+    end: '2026-06-24'
+    city: Cleveland
+    country: US
+    lat: 41.4995
+    lon: -81.6954
+    format: in_person
+    url: https://www.systbio.org/evolution-2026.html
+    source: https://www.systbio.org/meetings.html
+    confidence: high
+  - year: 2027
+    start: '2027-06-25'
+    end: '2027-06-29'
+    city: San Juan
+    country: PR
+    venue: Puerto Rico Convention Center
+    lat: 18.4663
+    lon: -66.1057
+    format: in_person
+    url: https://www.evolutionmeetings.org/
+    source: https://www.evolutionmeetings.org/
+    confidence: high
+  - year: 2028
+    start: '2028-06-24'
+    end: '2028-06-28'
+    city: Tacoma
+    country: US
+    lat: 47.2529
+    lon: -122.4443
+    format: in_person
+    url: https://www.evolutionmeetings.org/past--future-meetings.html
+    source: https://www.evolutionmeetings.org/past--future-meetings.html
+    confidence: high
+- id: eseb
+  name: ESEB Congress
+  full_name_en: Congress of the European Society for Evolutionary Biology
+  full_name_zh: 欧洲进化生物学学会大会
+  url: https://eseb.org/congresses/
+  organizer: European Society for Evolutionary Biology
+  tags:
+  - EVO
+  tier: 2
+  editions:
+  - year: 2027
+    start: '2027-08-16'
+    end: '2027-08-20'
+    city: Munich
+    country: DE
+    lat: 48.1374
+    lon: 11.5755
+    notes: "Also held in: London, UK; Gothenburg, Sweden; Istanbul, Turkey"
+    format: in_person
+    url: https://eseb2027.org/
+    deadlines:
+    - type: abstract
+      date: '2027-01-15'
+      time: "16:59"
+      timezone: UTC
+      note: Abstract submission, "4:59 pm GMT" as written on eseb2027.org/abstracts
+    source: https://eseb2027.org/about-us/hub-information/
+    confidence: high
+- id: smbe
+  name: SMBE Annual Meeting
+  full_name_en: Annual Meeting of the Society for Molecular Biology and Evolution
+  full_name_zh: 分子生物学与进化学会年会
+  url: https://www.smbe.org/
+  organizer: Society for Molecular Biology and Evolution
+  tags:
+  - EVO
+  tier: 2
+  editions:
+  - year: 2026
+    start: '2026-06-28'
+    end: '2026-07-02'
+    city: Copenhagen
+    country: DK
+    venue: Tivoli Hotel & Congress Center
+    lat: 55.6759
+    lon: 12.5655
+    format: in_person
+    url: https://smbe2026.org/
+    source: https://smbe2026.org/
+    confidence: high
+  - year: 2027
+    start: '2027-06-20'
+    end: '2027-06-24'
+    city: Québec City
+    country: CA
+    lat: 46.8123
+    lon: -71.2145
+    format: in_person
+    url: https://smbe2027.org/
+    deadlines:
+    - type: abstract
+      date: '2027-02-01'
+      time: "23:59"
+      timezone: America/Toronto
+      note: Abstract submission, 23:59 Eastern Time (smbe2027.org/abstracts)
+    source: https://smbe2027.org/
+    confidence: high
+- id: esa
+  name: ESA Annual Meeting
+  full_name_en: Ecological Society of America Annual Meeting
+  full_name_zh: 美国生态学会年会
+  url: https://esa.org/events/meetings/future-esa-meetings/
+  organizer: Ecological Society of America
+  tags:
+  - EVO
+  tier: 1
+  editions:
+  - year: 2026
+    start: '2026-07-26'
+    end: '2026-07-31'
+    city: Salt Lake City
+    country: US
+    venue: Salt Palace Convention Center
+    lat: 40.7608
+    lon: -111.8911
+    format: in_person
+    url: https://esa.org/saltlake2026/
+    source: https://esa.org/events/meetings/past-annual-meetings/
+    confidence: high
+  - year: 2027
+    start: '2027-07-25'
+    end: '2027-07-30'
+    city: Toronto
+    country: CA
+    lat: 43.7064
+    lon: -79.3986
+    format: in_person
+    url: https://esa.org/toronto2027/
+    deadlines:
+    - type: abstract
+      date: '2027-02-18'
+      time: "17:00"
+      timezone: America/New_York
+      note: Contributed abstracts (esa.org/toronto2027/program/important-dates); ESA states that all its annual
+        meeting deadlines are 5:00 PM Eastern.
+    source: https://esa.org/toronto2027/
+    confidence: high
+  - year: 2028
+    start: '2028-08-06'
+    end: '2028-08-11'
+    city: Portland
+    country: US
+    venue: Oregon Convention Center
+    lat: 45.5234
+    lon: -122.6762
+    format: in_person
+    url: https://esa.org/events/meetings/future-esa-meetings/
+    source: https://esa.org/events/meetings/future-esa-meetings/
+    confidence: high
+- id: bps
+  name: BPS Annual Meeting
+  full_name_en: Biophysical Society Annual Meeting
+  full_name_zh: 美国生物物理学会年会
+  url: https://www.biophysics.org/upcoming-annual-meetings
+  organizer: Biophysical Society
+  tags:
+  - BIOPHYS
+  tier: 1
+  editions:
+  - year: 2026
+    start: '2026-02-21'
+    end: '2026-02-25'
+    city: San Francisco
+    country: US
+    venue: Moscone Center
+    lat: 37.7749
+    lon: -122.4194
+    format: in_person
+    url: https://www.biophysics.org/2026meeting
+    source: https://www.biophysics.org/2026meeting/general-info
+    confidence: high
+  - year: 2027
+    start: '2027-02-20'
+    end: '2027-02-24'
+    city: Philadelphia
+    country: US
+    venue: Pennsylvania Convention Center
+    lat: 39.9524
+    lon: -75.1636
+    format: in_person
+    url: https://www.biophysics.org/2027meeting
+    deadlines:
+    - type: abstract
+      date: '2026-10-01'
+      time: "23:59"
+      timezone: America/New_York
+      note: Abstracts (biophysics.org/faq-center/annual-meetings-faq)
+    - type: abstract
+      date: '2027-01-05'
+      time: "23:59"
+      timezone: America/New_York
+      note: Late abstracts, posters only
+    source: https://www.biophysics.org/upcoming-annual-meetings
+    confidence: high
+  - year: 2028
+    start: '2028-02-19'
+    end: '2028-02-23'
+    city: San Diego
+    country: US
+    lat: 32.7157
+    lon: -117.1647
+    format: in_person
+    url: https://www.biophysics.org/upcoming-annual-meetings
+    source: https://www.biophysics.org/upcoming-annual-meetings
+    confidence: high

@@ -1,0 +1,39 @@
+name: CI
+on:
+  pull_request:
+  push:
+    branches: [main]
+permissions:
+  contents: read
+jobs:
+  test-build:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with: { python-version: "3.12", cache: pip }
+      - run: pip install -r requirements.txt
+      - name: Unit tests (pytest)
+        run: python -m pytest -q
+      - name: Fetch ccf-deadlines (computer science)
+        run: git clone --depth 1 https://github.com/ccfddl/ccf-deadlines.git vendor/ccf-deadlines
+      - name: Build data API (schema-validated, strict)
+        run: python scripts/build_data.py --src vendor/ccf-deadlines --strict
+      - name: Stale-data report (informational)
+        run: python scripts/check_stale.py | head -60
+      - uses: actions/setup-node@v4
+        with: { node-version: 22, cache: npm }
+      - run: npm ci
+      - name: Build site
+        env:
+          BASE_URL: /
+          SITE_URL: https://conf.oioi-academy.com/
+        run: npm run build
+      - name: Build site (subpath variant must also build)
+        env:
+          BASE_URL: /conferences/
+          SITE_URL: https://oioi-academy.com/conferences/
+        run: npm run build && test -f dist/conferences/index.html
+      - uses: actions/upload-artifact@v4
+        if: github.event_name == 'pull_request'
+        with: { name: dist-subpath, path: dist, retention-days: 5 }

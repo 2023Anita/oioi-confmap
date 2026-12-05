@@ -1,0 +1,15 @@
+node_modules/
+dist/
+vendor/
+.venv/
+__pycache__/
+*.pyc
+.pytest_cache/
+public/flags/
+public/geo/countries-110m.geojson
+public/geo/countries-50m.topo.json
+public/licenses/
+verify-report.md
+stale.md
+*.zip
+.DS_Store

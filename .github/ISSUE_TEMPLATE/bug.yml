@@ -1,0 +1,15 @@
+name: "网站问题 / Website bug"
+description: 显示、交互或性能问题 · Display, interaction or performance problem
+title: "[bug] "
+labels: [bug]
+body:
+  - type: textarea
+    id: what
+    attributes: { label: 发生了什么 / What happened }
+    validations: { required: true }
+  - type: input
+    id: url
+    attributes: { label: 页面链接 / Page URL }
+  - type: input
+    id: device
+    attributes: { label: 设备与浏览器 / Device & browser, placeholder: "iPhone 15, Safari 18 / Windows, Chrome 131" }

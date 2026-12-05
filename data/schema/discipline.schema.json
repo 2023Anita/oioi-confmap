@@ -1,0 +1,348 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://conf.oioi-academy.com/schema/discipline.schema.json",
+  "title": "OiOi ConfMap discipline file",
+  "type": "object",
+  "required": [
+    "discipline",
+    "series"
+  ],
+  "properties": {
+    "discipline": {
+      "type": "object",
+      "required": [
+        "slug",
+        "name_en"
+      ],
+      "properties": {
+        "slug": {
+          "type": "string",
+          "pattern": "^[a-z0-9][a-z0-9-]*$"
+        },
+        "name_zh": {
+          "type": "string"
+        },
+        "name_en": {
+          "type": "string",
+          "minLength": 1
+        },
+        "name_ja": {
+          "type": "string"
+        },
+        "parent": {
+          "type": [
+            "string",
+            "null"
+          ],
+          "pattern": "^[a-z0-9][a-z0-9-]*$"
+        },
+        "tags": {
+          "type": "object",
+          "additionalProperties": {
+            "type": "object",
+            "properties": {
+              "zh": {
+                "type": "string"
+              },
+              "en": {
+                "type": "string"
+              },
+              "ja": {
+                "type": "string"
+              }
+            },
+            "required": [
+              "en"
+            ]
+          }
+        },
+        "subs": {
+          "type": "object",
+          "additionalProperties": {
+            "type": "object",
+            "properties": {
+              "zh": {
+                "type": "string"
+              },
+              "en": {
+                "type": "string"
+              },
+              "ja": {
+                "type": "string"
+              }
+            },
+            "required": [
+              "en"
+            ]
+          }
+        }
+      }
+    },
+    "series": {
+      "type": "array",
+      "items": {
+        "$ref": "#/$defs/series"
+      }
+    }
+  },
+  "$defs": {
+    "tbdOrDate": {
+      "anyOf": [
+        {
+          "type": "string",
+          "pattern": "^\\d{4}-\\d{2}-\\d{2}$"
+        },
+        {
+          "type": "string",
+          "pattern": "^(TBD|TBA|tbd|tba)$"
+        },
+        {
+          "type": "null"
+        }
+      ]
+    },
+    "deadline": {
+      "type": "object",
+      "required": [
+        "type",
+        "date"
+      ],
+      "properties": {
+        "type": {
+          "enum": [
+            "abstract",
+            "paper",
+            "late_breaking",
+            "early_bird_registration",
+            "registration"
+          ]
+        },
+        "date": {
+          "$ref": "#/$defs/tbdOrDate"
+        },
+        "time": {
+          "type": [
+            "string",
+            "null"
+          ],
+          "pattern": "^([01]?\\d|2[0-3]):[0-5]\\d(:[0-5]\\d)?$"
+        },
+        "timezone": {
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "note": {
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "label": {
+          "type": [
+            "string",
+            "null"
+          ]
+        }
+      }
+    },
+    "edition": {
+      "type": "object",
+      "required": [
+        "year",
+        "source"
+      ],
+      "properties": {
+        "year": {
+          "type": "integer",
+          "minimum": 2000,
+          "maximum": 2100
+        },
+        "start": {
+          "$ref": "#/$defs/tbdOrDate"
+        },
+        "end": {
+          "$ref": "#/$defs/tbdOrDate"
+        },
+        "city": {
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "country": {
+          "type": [
+            "string",
+            "null"
+          ],
+          "pattern": "^([A-Z]{2}|TBD)$"
+        },
+        "venue": {
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "lat": {
+          "type": "number",
+          "minimum": -90,
+          "maximum": 90
+        },
+        "lon": {
+          "type": "number",
+          "minimum": -180,
+          "maximum": 180
+        },
+        "format": {
+          "enum": [
+            "in_person",
+            "hybrid",
+            "virtual",
+            null
+          ]
+        },
+        "url": {
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "deadlines": {
+          "type": [
+            "array",
+            "null"
+          ],
+          "items": {
+            "$ref": "#/$defs/deadline"
+          }
+        },
+        "cme": {
+          "type": [
+            "string",
+            "null",
+            "boolean"
+          ]
+        },
+        "source": {
+          "type": "string",
+          "pattern": "^https?://"
+        },
+        "checked": {
+          "$ref": "#/$defs/tbdOrDate"
+        },
+        "confidence": {
+          "enum": [
+            "high",
+            "medium",
+            null
+          ]
+        },
+        "notes": {
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "id": {
+          "type": [
+            "string",
+            "null"
+          ]
+        }
+      }
+    },
+    "series": {
+      "type": "object",
+      "required": [
+        "id",
+        "name",
+        "editions"
+      ],
+      "properties": {
+        "id": {
+          "type": "string",
+          "pattern": "^[a-z0-9][a-z0-9._-]*$"
+        },
+        "name": {
+          "type": "string",
+          "minLength": 1
+        },
+        "full_name_en": {
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "full_name_zh": {
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "full_name_ja": {
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "url": {
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "organizer": {
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "tags": {
+          "type": [
+            "array",
+            "null"
+          ],
+          "items": {
+            "type": "string"
+          }
+        },
+        "tier": {
+          "enum": [
+            1,
+            2,
+            3,
+            null
+          ]
+        },
+        "rank": {
+          "type": [
+            "object",
+            "null"
+          ]
+        },
+        "checked": {
+          "$ref": "#/$defs/tbdOrDate"
+        },
+        "editions": {
+          "type": "array",
+          "items": {
+            "$ref": "#/$defs/edition"
+          }
+        },
+        "sub": {
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "notes": {
+          "type": [
+            "string",
+            "null"
+          ]
+        }
+      }
+    }
+  }
+}

@@ -1,0 +1,431 @@
+# Converted from xzx34/conference-map disciplines/math.yml (CC BY 4.0)
+# https://github.com/xzx34/conference-map — data © Conference Map contributors, CC BY 4.0
+# https://creativecommons.org/licenses/by/4.0/ . Changes: converted to the OiOi ConfMap schema
+# (data/SCHEMA.md); places split into venue/city/country; deadlines split into date/time/timezone.
+# Edit here from now on; re-running the importer needs --force.
+discipline:
+  slug: math
+  name_zh: 数学与统计
+  name_en: Mathematics & Statistics
+  name_ja: 数学・統計
+  tags:
+    PURE:
+      zh: 基础数学
+      en: Pure Mathematics
+      ja: 純粋数学
+    APPL:
+      zh: 应用与计算数学
+      en: Applied & Computational Mathematics
+      ja: 応用・計算数学
+    STAT:
+      zh: 统计与概率
+      en: Statistics & Probability
+      ja: 統計・確率
+    OPT:
+      zh: 运筹优化
+      en: Optimization & Operations Research
+      ja: 最適化・OR
+    GEN:
+      zh: 综合
+      en: General
+      ja: 総合
+series:
+- id: icm
+  name: ICM
+  full_name_en: International Congress of Mathematicians
+  full_name_zh: 国际数学家大会
+  url: https://www.mathunion.org/icm/past-icms
+  organizer: International Mathematical Union
+  tags:
+  - PURE
+  tier: 1
+  editions:
+  - year: 2026
+    start: '2026-07-23'
+    end: '2026-07-30'
+    city: Philadelphia
+    country: US
+    venue: Pennsylvania Convention Center
+    lat: 39.9524
+    lon: -75.1636
+    format: in_person
+    url: https://www.mathunion.org/icm/icm-2026
+    source: https://www.mathunion.org/icm/icm-2026
+    confidence: high
+  - year: 2030
+    start: TBD
+    end: TBD
+    city: Glasgow
+    country: GB
+    lat: 55.8651
+    lon: -4.2576
+    format: in_person
+    url: https://www.mathunion.org/icm/icm-2030
+    source: https://www.mathunion.org/icm/icm-2030
+    confidence: high
+- id: ecm
+  name: ECM
+  full_name_en: European Congress of Mathematics
+  full_name_zh: 欧洲数学大会
+  url: https://www.euromathsoc.org/ecm
+  organizer: European Mathematical Society
+  tags:
+  - PURE
+  tier: 2
+  editions:
+  - year: 2028
+    start: '2028-07-17'
+    end: '2028-07-21'
+    city: Bologna
+    country: IT
+    lat: 44.4938
+    lon: 11.3387
+    format: in_person
+    url: https://sites.google.com/view/bo-ecm2028/home
+    source: https://sites.google.com/view/bo-ecm2028/home
+    confidence: high
+- id: jmm
+  name: JMM
+  full_name_en: Joint Mathematics Meetings
+  full_name_zh: 美国数学联合会议
+  url: https://jointmathematicsmeetings.org/
+  organizer: American Mathematical Society
+  tags:
+  - GEN
+  tier: 1
+  editions:
+  - year: 2026
+    start: '2026-01-04'
+    end: '2026-01-07'
+    city: Washington DC
+    country: US
+    lat: 38.8951
+    lon: -77.0364
+    format: in_person
+    url: https://jointmathematicsmeetings.org/meetings/national/jmm2026/jmm2026-home
+    source: https://jointmathematicsmeetings.org/meetings/national/jmm2026/jmm2026-home
+    confidence: high
+  - year: 2027
+    start: '2027-01-12'
+    end: '2027-01-15'
+    city: Chicago
+    country: US
+    lat: 41.85
+    lon: -87.65
+    format: in_person
+    url: https://jointmathematicsmeetings.org/meetings/national/jmm2027/jmm2027-home
+    source: https://jointmathematicsmeetings.org/meetings/national/jmm2027/jmm2027-home
+    confidence: high
+  - year: 2028
+    start: '2028-01-05'
+    end: '2028-01-08'
+    city: Philadelphia
+    country: US
+    lat: 39.9524
+    lon: -75.1636
+    format: in_person
+    url: https://www.ams.org/meetings/national/nationalcalendar/jmm-upcoming
+    source: https://www.ams.org/meetings/national/nationalcalendar/jmm-upcoming
+    confidence: high
+- id: icbs
+  name: ICBS
+  full_name_en: International Congress of Basic Science
+  full_name_zh: 国际基础科学大会
+  url: https://www.icbs.cn/
+  organizer: Beijing Institute of Mathematical Sciences and Applications (BIMSA)
+  tags:
+  - GEN
+  tier: 2
+  editions:
+  - year: 2026
+    start: '2026-08-09'
+    end: '2026-08-21'
+    city: Beijing
+    country: CN
+    lat: 39.9075
+    lon: 116.3972
+    format: in_person
+    url: https://www.bimsa.cn/research_detail/ICBS2026.html
+    source: https://www.bimsa.cn/news/info/ICBS2026.html
+    confidence: high
+  - year: 2027
+    start: TBD
+    end: TBD
+    city: TBD
+    country: TBD
+    format: in_person
+    url: https://www.icbs.cn/
+    source: https://www.icbs.cn/
+    checked: '2026-12-02'
+    confidence: high
+- id: iciam
+  name: ICIAM
+  full_name_en: International Congress on Industrial and Applied Mathematics
+  full_name_zh: 国际工业与应用数学大会
+  url: https://iciam.org/iciam-congresses
+  organizer: International Council for Industrial and Applied Mathematics
+  tags:
+  - APPL
+  tier: 1
+  editions:
+  - year: 2027
+    start: '2027-07-12'
+    end: '2027-07-16'
+    city: The Hague
+    country: NL
+    venue: World Forum
+    lat: 52.0767
+    lon: 4.2986
+    format: in_person
+    url: https://iciam2027.org/
+    deadlines:
+    - type: abstract
+      date: '2026-12-07'
+      time: "23:59"
+      timezone: Europe/Amsterdam
+      note: Minisymposium proposals and poster abstracts
+    source: https://iciam2027.org/
+    checked: '2026-12-02'
+    confidence: high
+- id: siam-an
+  name: SIAM AN
+  full_name_en: SIAM Annual Meeting
+  full_name_zh: 美国工业与应用数学学会年会
+  url: https://www.siam.org/conferences-events/
+  organizer: Society for Industrial and Applied Mathematics
+  tags:
+  - APPL
+  tier: 2
+  editions:
+  - year: 2026
+    start: '2026-07-06'
+    end: '2026-07-10'
+    city: Cleveland
+    country: US
+    lat: 41.4995
+    lon: -81.6954
+    format: in_person
+    url: https://www.siam.org/conferences-events/siam-conferences/an26/
+    source: https://www.siam.org/conferences-events/siam-conferences/an26/
+    confidence: high
+  - year: 2028
+    start: '2028-08-07'
+    end: '2028-08-11'
+    city: Minneapolis
+    country: US
+    lat: 44.98
+    lon: -93.2638
+    format: in_person
+    url: https://www.siam.org/conferences-events/siam-conferences/an28/
+    source: https://www.siam.org/conferences-events/siam-conferences/an28/
+    confidence: high
+- id: focm
+  name: FoCM
+  full_name_en: Foundations of Computational Mathematics Conference
+  full_name_zh: 计算数学基础大会
+  url: https://focm-society.org/
+  organizer: Society for the Foundations of Computational Mathematics
+  tags:
+  - APPL
+  tier: 2
+  checked: '2026-12-02'
+  editions:
+  - year: 2026
+    start: '2026-07-08'
+    end: '2026-07-18'
+    city: Vienna
+    country: AT
+    lat: 48.2085
+    lon: 16.3721
+    format: in_person
+    url: https://focm2026.univie.ac.at/
+    source: https://focm2026.univie.ac.at/
+    confidence: high
+- id: ismp
+  name: ISMP
+  full_name_en: International Symposium on Mathematical Programming
+  full_name_zh: 国际数学规划大会
+  url: https://www.mathopt.org/
+  organizer: Mathematical Optimization Society
+  tags:
+  - OPT
+  tier: 1
+  editions:
+  - year: 2027
+    start: '2027-07-25'
+    end: '2027-07-30'
+    city: Amsterdam
+    country: NL
+    lat: 52.374
+    lon: 4.8897
+    format: in_person
+    url: https://ismp2027.mathopt.nl/
+    source: https://ismp2027.mathopt.nl/
+    confidence: high
+- id: siam-op
+  name: SIAM OP
+  full_name_en: SIAM Conference on Optimization
+  full_name_zh: 美国工业与应用数学学会优化会议
+  url: https://www.siam.org/get-involved/connect-with-a-community/activity-groups/optimization/
+  organizer: Society for Industrial and Applied Mathematics
+  tags:
+  - OPT
+  tier: 2
+  checked: '2026-12-02'
+  editions:
+  - year: 2026
+    start: '2026-06-02'
+    end: '2026-06-05'
+    city: Edinburgh
+    country: GB
+    lat: 55.9521
+    lon: -3.1965
+    format: in_person
+    url: https://www.siam.org/conferences-events/siam-conferences/op26/
+    source: https://www.siam.org/conferences-events/siam-conferences/op26/
+    confidence: high
+- id: jsm
+  name: JSM
+  full_name_en: Joint Statistical Meetings
+  full_name_zh: 联合统计会议
+  url: https://www.amstat.org/meetings/joint-statistical-meetings
+  organizer: American Statistical Association
+  tags:
+  - STAT
+  tier: 1
+  editions:
+  - year: 2026
+    start: '2026-08-01'
+    end: '2026-08-06'
+    city: Boston
+    country: US
+    lat: 42.3584
+    lon: -71.0598
+    format: in_person
+    url: https://ww2.amstat.org/meetings/jsm/2026/conferenceinfo.cfm
+    source: https://ww2.amstat.org/meetings/jsm/2026/onlineprogram/index.cfm
+    confidence: high
+  - year: 2027
+    start: '2027-08-08'
+    end: '2027-08-12'
+    city: Chicago
+    country: US
+    venue: McCormick Place
+    lat: 41.85
+    lon: -87.65
+    format: in_person
+    url: https://ww2.amstat.org/meetings/jsm/2027/
+    deadlines:
+    - type: abstract
+      date: '2027-02-01'
+      time: "23:59"
+      timezone: America/New_York
+      note: Abstracts for all session types
+    source: https://ww2.amstat.org/meetings/jsm/2027/submissions.cfm
+    confidence: high
+- id: ims
+  name: IMS Annual Meeting
+  full_name_en: Institute of Mathematical Statistics Annual Meeting
+  full_name_zh: 国际数理统计学会年会
+  url: https://imstat.org/meetings-calendar/
+  organizer: Institute of Mathematical Statistics
+  tags:
+  - STAT
+  tier: 2
+  editions:
+  - year: 2026
+    start: '2026-07-06'
+    end: '2026-07-09'
+    city: Salzburg
+    country: AT
+    lat: 47.7994
+    lon: 13.044
+    format: in_person
+    url: https://imstat.org/2025/12/14/see-you-in-salzburg/
+    source: https://imstat.org/2025/12/14/see-you-in-salzburg/
+    confidence: high
+  - year: 2027
+    start: '2027-08-08'
+    end: '2027-08-12'
+    city: Chicago
+    country: US
+    venue: McCormick Place
+    lat: 41.85
+    lon: -87.65
+    format: in_person
+    url: https://imstat.org/meetings-calendar/2027-joint-statistical-meetings-ims-annual-meeting/
+    deadlines:
+    - type: abstract
+      date: '2027-02-01'
+      time: "23:59"
+      timezone: America/New_York
+      note: Contributed abstracts (held with JSM 2027)
+    source: https://imstat.org/meetings-calendar/2027-joint-statistical-meetings-ims-annual-meeting/
+    confidence: high
+  - year: 2028
+    start: '2028-07-24'
+    end: '2028-07-28'
+    city: Singapore
+    country: SG
+    lat: 1.2897
+    lon: 103.8501
+    format: in_person
+    url: https://wc2028.com/
+    source: https://imstat.org/meetings-calendar/bernoulli-ims-12th-world-congress-in-probability-and-statistics/
+    confidence: high
+- id: isi-wsc
+  name: ISI WSC
+  full_name_en: ISI World Statistics Congress
+  full_name_zh: 国际统计学会世界统计大会
+  url: https://isi-web.org/congresses
+  organizer: International Statistical Institute
+  tags:
+  - STAT
+  tier: 2
+  editions:
+  - year: 2027
+    start: '2027-07-11'
+    end: '2027-07-15'
+    city: Lusaka
+    country: ZM
+    venue: Mulungushi International Conference Centre
+    lat: -15.4067
+    lon: 28.2871
+    format: in_person
+    url: https://www.isi-next.org/conferences/isi-wsc2027/
+    source: https://www.isi-next.org/conferences/isi-wsc2027/
+    confidence: high
+- id: isba
+  name: ISBA World Meeting
+  full_name_en: World Meeting of the International Society for Bayesian Analysis
+  full_name_zh: 国际贝叶斯分析学会世界大会
+  url: https://bayesian.org/
+  organizer: International Society for Bayesian Analysis
+  tags:
+  - STAT
+  tier: 2
+  editions:
+  - year: 2026
+    start: '2026-06-28'
+    end: '2026-07-03'
+    city: Nagoya
+    country: JP
+    venue: WINC AICHI
+    lat: 35.1815
+    lon: 136.9064
+    format: in_person
+    url: https://isba2026.github.io/
+    source: https://isba2026.github.io/
+    confidence: high
+  - year: 2028
+    start: '2028-06-18'
+    end: '2028-06-23'
+    city: Milwaukee
+    country: US
+    venue: Baird Center
+    lat: 43.0389
+    lon: -87.9065
+    format: in_person
+    url: https://bayesian.org/
+    source: https://bayesian.org/wp-content/uploads/2025/07/IB-2506.pdf
+    confidence: high

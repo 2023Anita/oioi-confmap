@@ -1,0 +1,46 @@
+name: Daily data sync
+# 02:23 UTC = 10:23 Beijing time. Pulls ccf-deadlines, rebuilds public/api/v1, commits when
+# something changed (the commit triggers the Cloudflare Pages deploy), and keeps one open
+# "data-update" issue listing curated items that are due for a check.
+on:
+  schedule:
+    - cron: "23 2 * * *"
+  workflow_dispatch:
+permissions:
+  contents: write
+  issues: write
+concurrency: { group: sync, cancel-in-progress: false }
+jobs:
+  sync:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with: { python-version: "3.12", cache: pip }
+      - run: pip install -r requirements.txt
+      - run: git clone --depth 1 https://github.com/ccfddl/ccf-deadlines.git vendor/ccf-deadlines
+      - name: Rebuild API
+        run: python scripts/build_data.py --src vendor/ccf-deadlines
+      - name: Tests still pass
+        run: python -m pytest -q
+      - name: Commit if changed
+        run: |
+          git config user.name "oioi-confmap-bot"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add public/api
+          if git diff --cached --quiet; then echo "no data change"; else
+            git commit -m "data: daily sync from ccf-deadlines"
+            git push
+          fi
+      - name: Update data-update issue
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          python scripts/check_stale.py --out stale.md
+          gh label create data-update --color FBCA04 --description "Curated data due for a check" 2>/dev/null || true
+          num=$(gh issue list --label data-update --state open --json number --jq '.[0].number')
+          if [ -z "$num" ]; then
+            gh issue create --title "Data check: items due for verification" --label data-update --body-file stale.md
+          else
+            gh issue edit "$num" --body-file stale.md
+          fi

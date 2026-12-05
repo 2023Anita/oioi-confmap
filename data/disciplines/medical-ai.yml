@@ -1,0 +1,527 @@
+# OiOi ConfMap — curated discipline file. Schema: see data/SOURCES-medical.md (extends
+# xzx34/conference-map disciplines/SCHEMA.md). Every edition was checked against the page in `source`
+# on `checked`; confidence: medium = only a secondary source or an official page with missing details.
+# Unknown values are "TBD" — never guessed. Deadline timezone "TBD" = organiser did not state one.
+# Note: upstream SCHEMA skips CS venues already in ccf-deadlines; MICCAI/ISBI kept here at user request.
+discipline:
+  slug: medical-ai
+  name_zh: 医学人工智能与信息学
+  name_en: Medical AI & Informatics
+  name_ja: 医療AI・医療情報学
+  parent: medicine
+  tags:
+    IMG:
+      zh: 医学影像计算
+      en: Medical Imaging & Computing
+    INF:
+      zh: 医学信息学
+      en: Biomedical Informatics
+    ML:
+      zh: 健康机器学习
+      en: Machine Learning for Health
+series:
+- id: miccai
+  name: MICCAI
+  full_name_en: International Conference on Medical Image Computing and Computer Assisted Intervention
+  full_name_zh: 医学图像计算与计算机辅助介入国际会议
+  url: https://miccai.org/upcoming-conferences
+  organizer: MICCAI Society
+  tags:
+  - IMG
+  sub: IMG
+  keywords:
+  - medical-imaging
+  - computer-vision
+  - CAI
+  tier: 1
+  checked: '2026-12-03'
+  editions:
+  - year: 2026
+    id: miccai-2026
+    start: '2026-09-27'
+    end: '2026-10-01'
+    city: Strasbourg
+    country: FR
+    venue: Strasbourg Convention Center
+    format: in_person
+    deadlines:
+    - type: abstract
+      date: '2026-02-12'
+      time: '23:59'
+      timezone: America/Los_Angeles
+      label: Paper abstract registration
+      note: Paper abstract registration
+    - type: paper
+      date: '2026-02-26'
+      time: '23:59'
+      timezone: America/Los_Angeles
+      label: Full paper incl. supplementary
+      note: Full paper incl. supplementary
+    source: https://conferences.miccai.org/2026/en/IMPORTANT-DATES.html
+    checked: '2026-12-03'
+    confidence: high
+    notes: Relocated from Abu Dhabi; 29th
+  - year: 2027
+    id: miccai-2027
+    start: '2027-09-27'
+    end: '2027-10-01'
+    city: Auckland
+    country: NZ
+    venue: New Zealand International Convention Centre
+    format: in_person
+    deadlines:
+    - type: abstract
+      date: '2027-02-11'
+      time: '23:59'
+      timezone: America/Los_Angeles
+      label: Abstract registration / intention to submit (23:59 PST)
+      note: Abstract registration / intention to submit (23:59 PST)
+    - type: paper
+      date: '2027-02-25'
+      time: '23:59'
+      timezone: America/Los_Angeles
+      label: Main paper incl. supplementary (23:59 PST)
+      note: Main paper incl. supplementary (23:59 PST)
+    source: https://conferences.miccai.org/2027/en/IMPORTANT-DATES.html
+    checked: '2026-12-03'
+    confidence: high
+    notes: 30th
+  - year: 2028
+    id: miccai-2028
+    start: '2028-10-16'
+    end: '2028-10-20'
+    city: São Paulo
+    country: BR
+    format: in_person
+    deadlines: []
+    source: https://miccai.org/upcoming-conferences
+    checked: '2026-12-03'
+    confidence: high
+- id: isbi
+  name: IEEE ISBI
+  full_name_en: IEEE International Symposium on Biomedical Imaging
+  full_name_zh: IEEE国际生物医学成像研讨会
+  url: https://biomedicalimaging.org/2027
+  organizer: IEEE Signal Processing Society & IEEE EMBS
+  tags:
+  - IMG
+  sub: IMG
+  keywords:
+  - medical-imaging
+  - signal-processing
+  tier: 1
+  checked: '2026-12-03'
+  editions:
+  - year: 2026
+    id: isbi-2026
+    start: '2026-04-08'
+    end: '2026-04-11'
+    city: London
+    country: GB
+    format: in_person
+    deadlines: []
+    source: https://biomedicalimaging.org/2026
+    checked: '2026-12-03'
+    confidence: high
+  - year: 2027
+    id: isbi-2027
+    start: '2027-05-25'
+    end: '2027-05-28'
+    city: Lausanne
+    country: CH
+    venue: SwissTech Convention Center, EPFL
+    format: in_person
+    deadlines:
+    - type: paper
+      date: '2026-11-02'
+      time: '23:59'
+      timezone: America/New_York
+      label: 4-page papers (11:59pm US Eastern; moved from Oct 26; closed)
+      note: 4-page papers (11:59pm US Eastern; moved from Oct 26; closed)
+    source: https://biomedicalimaging.org/2027/papers
+    checked: '2026-12-03'
+    confidence: high
+    notes: 'Announced deadline(s), time zone not stated by organiser (needs check): abstract 2027-02-01 23:59 (1-page
+      abstracts (not published)).'
+  - year: 2028
+    id: isbi-2028
+    start: '2028-04-05'
+    end: '2028-04-08'
+    city: Rome
+    country: IT
+    format: in_person
+    deadlines: []
+    source: https://signalprocessingsociety.org/event-names/isbi
+    checked: '2026-12-03'
+    confidence: high
+- id: midl
+  name: MIDL
+  full_name_en: Medical Imaging with Deep Learning
+  full_name_zh: 医学影像深度学习会议
+  url: https://2027.midl.io/
+  organizer: MIDL Foundation
+  tags:
+  - IMG
+  sub: IMG
+  keywords:
+  - medical-imaging
+  - deep-learning
+  tier: 2
+  checked: '2026-12-03'
+  editions:
+  - year: 2027
+    id: midl-2027
+    start: '2027-07-14'
+    end: '2027-07-16'
+    city: Porto
+    country: PT
+    venue: Faculdade de Engenharia da Universidade do Porto (FEUP)
+    format: hybrid
+    deadlines:
+    - type: abstract
+      date: '2026-11-30'
+      time: '23:59'
+      timezone: AoE
+      label: Abstract registration (mandatory)
+      note: Abstract registration (mandatory)
+    - type: paper
+      date: '2026-12-11'
+      time: '23:59'
+      timezone: AoE
+      label: Full papers (extended from Dec 4)
+      note: Full papers (extended from Dec 4)
+    source: https://2027.midl.io/important-dates
+    checked: '2026-12-03'
+    confidence: high
+    notes: In person with free online streaming; short-paper deadline TBD
+- id: spie-mi
+  name: SPIE Medical Imaging
+  full_name_en: SPIE Medical Imaging
+  full_name_zh: SPIE医学成像会议
+  url: https://spie.org/conferences-and-exhibitions/medical-imaging
+  organizer: SPIE
+  tags:
+  - IMG
+  sub: IMG
+  keywords:
+  - medical-imaging
+  - CAD
+  - digital-pathology
+  tier: 2
+  checked: '2026-12-03'
+  editions:
+  - year: 2027
+    id: spie-mi-2027
+    start: '2027-02-14'
+    end: '2027-02-18'
+    city: Vancouver
+    country: CA
+    venue: Vancouver Convention Centre (East)
+    format: in_person
+    deadlines: []
+    source: https://spie.org/conferences-and-exhibitions/medical-imaging/presenters/abstract-submission-guidelines
+    checked: '2026-12-03'
+    confidence: high
+    notes: 'Announced deadline(s), time zone not stated by organiser (needs check): abstract 2026-08-05 23:59 (Abstracts
+      (closed)); paper 2027-01-27 23:59 (Manuscripts due).'
+- id: rsna
+  name: RSNA Annual Meeting
+  full_name_en: Scientific Assembly and Annual Meeting of the Radiological Society of North America
+  full_name_zh: 北美放射学会年会
+  url: https://www.rsna.org/annual-meeting
+  organizer: Radiological Society of North America (RSNA)
+  tags:
+  - IMG
+  sub: IMG
+  keywords:
+  - radiology
+  - imaging-AI
+  tier: 1
+  checked: '2026-12-03'
+  editions:
+  - year: 2026
+    id: rsna-2026
+    start: '2026-11-29'
+    end: '2026-12-03'
+    city: Chicago
+    country: US
+    venue: McCormick Place
+    format: in_person
+    deadlines:
+    - type: abstract
+      date: '2026-05-06'
+      time: '12:00'
+      timezone: America/Chicago
+    cme: true
+    source: https://www.rsna.org/annual-meeting/future-and-past-meetings
+    checked: '2026-12-03'
+    confidence: high
+  - year: 2027
+    id: rsna-2027
+    start: '2027-11-14'
+    end: '2027-11-18'
+    city: Chicago
+    country: US
+    venue: McCormick Place
+    format: in_person
+    deadlines:
+    - type: abstract
+      date: '2027-05-05'
+      time: '12:00'
+      timezone: America/Chicago
+      label: Abstracts (open Feb 17 – May 5, 2027, 12 p.m. CT)
+      note: Abstracts (open Feb 17 – May 5, 2027, 12 p.m. CT)
+    cme: true
+    source: https://www.rsna.org/annual-meeting/abstract-submission
+    checked: '2026-12-03'
+    confidence: high
+    notes: Two weeks earlier than usual
+  - year: 2028
+    id: rsna-2028
+    start: '2028-11-26'
+    end: '2028-11-30'
+    city: Chicago
+    country: US
+    venue: McCormick Place
+    format: in_person
+    deadlines: []
+    source: https://www.rsna.org/annual-meeting/future-and-past-meetings
+    checked: '2026-12-03'
+    confidence: high
+- id: amia-annual
+  name: AMIA Annual Symposium
+  full_name_en: AMIA Annual Symposium
+  full_name_zh: 美国医学信息学会年会
+  url: https://amia.org/education-events/annual-symposium
+  organizer: American Medical Informatics Association (AMIA)
+  tags:
+  - INF
+  sub: INF
+  keywords:
+  - biomedical-informatics
+  - clinical-AI
+  tier: 1
+  checked: '2026-12-03'
+  editions:
+  - year: 2026
+    id: amia-annual-2026
+    start: '2026-11-07'
+    end: '2026-11-11'
+    city: Dallas
+    country: US
+    venue: Hilton Anatole
+    format: in_person
+    deadlines: []
+    cme: true
+    source: https://amia.org/about-amia/leadership-and-governance/bylaws-and-policies/amia-conference-oversight
+    checked: '2026-12-03'
+    confidence: high
+  - year: 2027
+    id: amia-annual-2027
+    start: '2027-11-06'
+    end: '2027-11-10'
+    city: San Diego
+    country: US
+    venue: Hilton San Diego Bayfront
+    format: in_person
+    deadlines: []
+    cme: true
+    source: https://amia.org/education-events/upcoming-events
+    checked: '2026-12-03'
+    confidence: high
+    notes: Submission deadline not yet announced (typically March)
+- id: amia-amplify
+  name: AMIA Amplify Informatics Conference (incl. Informatics Summit)
+  full_name_en: AMIA Amplify Informatics Conference (co-locating the Informatics Summit and Clinical Informatics
+    Conference)
+  full_name_zh: AMIA信息学峰会
+  url: https://amia.org/education-events/2027-amplify-informatics-conference
+  organizer: American Medical Informatics Association (AMIA)
+  tags:
+  - INF
+  sub: INF
+  keywords:
+  - translational-bioinformatics
+  - clinical-research-informatics
+  - data-science
+  tier: 2
+  checked: '2026-12-03'
+  editions:
+  - year: 2026
+    id: amia-amplify-2026
+    start: '2026-05-18'
+    end: '2026-05-21'
+    city: Denver
+    country: US
+    venue: Grand Hyatt Denver
+    format: in_person
+    deadlines: []
+    source: https://amia.org/education-events/informatics-summit
+    checked: '2026-12-03'
+    confidence: high
+  - year: 2027
+    id: amia-amplify-2027
+    start: '2027-04-12'
+    end: '2027-04-15'
+    city: Atlanta
+    country: US
+    venue: Hyatt Regency Atlanta
+    format: in_person
+    deadlines:
+    - type: paper
+      date: '2026-09-03'
+      time: '23:59'
+      timezone: America/New_York
+      label: All submissions (11:59 p.m. EDT; closed)
+      note: All submissions (11:59 p.m. EDT; closed)
+    source: https://amia.secure-platform.com/amplify
+    checked: '2026-12-03'
+    confidence: high
+- id: medinfo
+  name: MEDINFO
+  full_name_en: World Congress on Medical and Health Informatics (IMIA)
+  full_name_zh: 世界医学与健康信息学大会
+  url: https://www.medinfo-2027.org/
+  organizer: International Medical Informatics Association (IMIA)
+  tags:
+  - INF
+  sub: INF
+  keywords:
+  - health-informatics
+  - digital-health
+  tier: 1
+  checked: '2026-12-03'
+  notes: Biennial
+  editions:
+  - year: 2027
+    id: medinfo-2027
+    start: '2027-08-29'
+    end: '2027-09-02'
+    city: Dubai
+    country: AE
+    format: hybrid
+    deadlines:
+    - type: paper
+      date: '2027-01-31'
+      time: '14:59'
+      timezone: Etc/GMT+5
+      label: Full papers, posters, workshops, panels (14:59 GMT-5)
+      note: Full papers, posters, workshops, panels (14:59 GMT-5)
+    source: https://submissions.medinfo-2027.org/
+    checked: '2026-12-03'
+    confidence: high
+    notes: '21st; IMIA page states Aug 30 – Sep 4 — congress site dates used Announced deadline(s), time zone not
+      stated by organiser (needs check): paper 2027-02-02 23:59 (Emerging Technologies & Agentic AI track (secondary:
+      healthaicentral)).'
+- id: chil
+  name: CHIL
+  full_name_en: AHLI Conference on Health, Inference, and Learning
+  full_name_zh: 健康推断与学习会议
+  url: https://chil.ahli.cc/
+  organizer: Association for Health Learning and Inference (AHLI)
+  tags:
+  - ML
+  sub: ML
+  keywords:
+  - ML-for-health
+  tier: 2
+  checked: '2026-12-03'
+  editions:
+  - year: 2027
+    id: chil-2027
+    start: '2027-06-28'
+    end: '2027-06-30'
+    city: Chicago
+    country: US
+    format: in_person
+    deadlines: []
+    source: https://chil.ahli.cc/submit/call-for-papers
+    checked: '2026-12-03'
+    confidence: high
+    notes: '8th; venue TBA Announced deadline(s), time zone not stated by organiser (needs check): paper 2027-02-03
+      23:59 (Papers via OpenReview (time zone not stated)).'
+- id: ml4h
+  name: ML4H Symposium
+  full_name_en: Machine Learning for Health Symposium
+  full_name_zh: 健康机器学习研讨会
+  url: https://ml4h.ahli.cc/
+  organizer: Association for Health Learning and Inference (AHLI)
+  tags:
+  - ML
+  sub: ML
+  keywords:
+  - ML-for-health
+  tier: 2
+  checked: '2026-12-03'
+  notes: Standalone symposium held just before NeurIPS
+  editions:
+  - year: 2026
+    id: ml4h-2026
+    start: '2026-12-06'
+    end: '2026-12-07'
+    city: Sydney
+    country: AU
+    venue: SMC Conference & Function Centre
+    format: in_person
+    deadlines:
+    - type: paper
+      date: '2026-09-10'
+      time: '23:59'
+      timezone: AoE
+    source: https://ml4h.ahli.cc/
+    checked: '2026-12-03'
+    confidence: high
+    notes: 6th
+  - year: 2027
+    id: ml4h-2027
+    start: TBD
+    end: TBD
+    city: TBD
+    country: TBD
+    format: in_person
+    deadlines: []
+    source: https://ml4h.ahli.cc/
+    checked: '2026-12-03'
+    confidence: medium
+    notes: Expected before NeurIPS 2027; not announced
+- id: himss
+  name: HIMSS Global Health Conference
+  full_name_en: HIMSS Global Health Conference & Exhibition
+  full_name_zh: 美国医疗信息与管理系统学会年会
+  url: https://www.himssconference.com/
+  organizer: Healthcare Information and Management Systems Society (HIMSS)
+  tags:
+  - INF
+  sub: INF
+  keywords:
+  - health-IT
+  - digital-health
+  tier: 2
+  checked: '2026-12-03'
+  editions:
+  - year: 2026
+    id: himss-2026
+    start: '2026-03-09'
+    end: '2026-03-12'
+    city: Las Vegas
+    country: US
+    venue: Venetian Convention & Expo Center
+    format: in_person
+    deadlines: []
+    source: https://www.himssconference.com/himss26-highlights/
+    checked: '2026-12-03'
+    confidence: high
+  - year: 2027
+    id: himss-2027
+    start: '2027-04-05'
+    end: '2027-04-08'
+    city: Chicago
+    country: US
+    venue: McCormick Place
+    format: in_person
+    deadlines: []
+    source: https://www.himssconference.com/FAQs
+    checked: '2026-12-03'
+    confidence: high
+    notes: 'Announced deadline(s), time zone not stated by organiser (needs check): registration 2026-12-20 23:59
+      (Lowest pricing ends (advance pricing from Dec 21, 2026)).'

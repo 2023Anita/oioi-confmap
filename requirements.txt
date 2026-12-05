@@ -1,0 +1,5 @@
+PyYAML>=6.0
+geonamescache==3.0.2
+jsonschema>=4.20
+pytest>=8
+ruamel.yaml>=0.18

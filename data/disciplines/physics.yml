@@ -1,0 +1,392 @@
+# Converted from xzx34/conference-map disciplines/physics.yml (CC BY 4.0)
+# https://github.com/xzx34/conference-map — data © Conference Map contributors, CC BY 4.0
+# https://creativecommons.org/licenses/by/4.0/ . Changes: converted to the OiOi ConfMap schema
+# (data/SCHEMA.md); places split into venue/city/country; deadlines split into date/time/timezone.
+# Edit here from now on; re-running the importer needs --force.
+discipline:
+  slug: physics
+  name_zh: 物理与天文
+  name_en: Physics & Astronomy
+  name_ja: 物理・天文
+  tags:
+    GEN:
+      zh: 综合
+      en: General
+      ja: 総合
+    HEP:
+      zh: 粒子与核物理
+      en: Particle & Nuclear Physics
+      ja: 素粒子・原子核
+    ASTRO:
+      zh: 天文与天体物理
+      en: Astronomy & Astrophysics
+      ja: 天文・天体物理
+    AMO:
+      zh: 原子分子与光学
+      en: Atomic, Molecular & Optical Physics
+      ja: 原子・分子・光物理
+    PLASMA:
+      zh: 等离子体
+      en: Plasma Physics
+      ja: プラズマ物理
+series:
+- id: aps-summit
+  name: APS Global Physics Summit
+  full_name_en: American Physical Society Global Physics Summit (joint March Meeting and April Meeting)
+  full_name_zh: 美国物理学会全球物理峰会（三月会议与四月会议合办）
+  url: https://summit.aps.org/
+  organizer: American Physical Society
+  tags:
+  - GEN
+  tier: 1
+  editions:
+  - year: 2026
+    start: '2026-03-15'
+    end: '2026-03-20'
+    city: Denver
+    country: US
+    venue: Colorado Convention Center
+    lat: 39.7392
+    lon: -104.9847
+    format: in_person
+    url: https://schedule.aps.org/smt/2026/
+    source: https://www.aps.org/about/news/2026/01/largest-conference-denver-online-march
+    confidence: high
+  - year: 2027
+    start: '2027-04-11'
+    end: '2027-04-16'
+    city: Atlanta
+    country: US
+    venue: Georgia World Congress Center
+    lat: 33.749
+    lon: -84.388
+    format: in_person
+    url: https://www.aps.org/events/2027/summit
+    source: https://www.aps.org/events/2027/summit
+    confidence: high
+- id: aas-winter
+  name: AAS Winter Meeting
+  full_name_en: Winter Meeting of the American Astronomical Society
+  full_name_zh: 美国天文学会冬季会议
+  url: https://aas.org/meetings
+  organizer: American Astronomical Society
+  tags:
+  - ASTRO
+  tier: 1
+  editions:
+  - year: 2026
+    start: '2026-01-04'
+    end: '2026-01-08'
+    city: Phoenix
+    country: US
+    lat: 33.4484
+    lon: -112.074
+    format: in_person
+    url: https://aas.org/meetings/aas247
+    source: https://aas.org/meetings/aas247
+    confidence: high
+  - year: 2027
+    start: '2027-01-10'
+    end: '2027-01-14'
+    city: Salt Lake City
+    country: US
+    venue: Salt Palace Convention Center
+    lat: 40.7608
+    lon: -111.8911
+    format: in_person
+    url: https://aas.org/meetings/aas249
+    source: https://aas.org/meetings/aas249
+    confidence: high
+  - year: 2028
+    start: '2028-01-09'
+    end: '2028-01-13'
+    city: St. Louis
+    country: US
+    venue: America's Center
+    lat: 38.6273
+    lon: -90.1979
+    format: in_person
+    url: https://aas.org/meetings/future-aas-meetings
+    source: https://aas.org/meetings/future-aas-meetings
+    confidence: high
+- id: aas-summer
+  name: AAS Summer Meeting
+  full_name_en: Summer Meeting of the American Astronomical Society
+  full_name_zh: 美国天文学会夏季会议
+  url: https://aas.org/meetings
+  organizer: American Astronomical Society
+  tags:
+  - ASTRO
+  tier: 2
+  editions:
+  - year: 2026
+    start: '2026-06-14'
+    end: '2026-06-18'
+    city: Pasadena
+    country: US
+    lat: 34.1478
+    lon: -118.1445
+    format: in_person
+    url: https://aas.org/meetings/aas248
+    source: https://aas.org/meetings/aas248
+    confidence: high
+  - year: 2027
+    start: '2027-06-21'
+    end: '2027-06-25'
+    city: Online
+    country: TBD
+    format: virtual
+    url: https://aas.org/meetings/future-aas-meetings
+    source: https://aas.org/meetings/future-aas-meetings
+    confidence: high
+  - year: 2028
+    start: '2028-06-11'
+    end: '2028-06-15'
+    city: Madison
+    country: US
+    venue: Monona Terrace
+    lat: 43.0731
+    lon: -89.4012
+    format: in_person
+    url: https://aas.org/meetings/future-aas-meetings
+    source: https://aas.org/meetings/future-aas-meetings
+    confidence: high
+- id: damop
+  name: DAMOP
+  full_name_en: Annual Meeting of the APS Division of Atomic, Molecular and Optical Physics
+  full_name_zh: 美国物理学会原子分子与光物理分会年会
+  url: https://engage.aps.org/damop/annual
+  organizer: American Physical Society
+  tags:
+  - AMO
+  tier: 2
+  editions:
+  - year: 2026
+    start: '2026-06-01'
+    end: '2026-06-05'
+    city: Providence
+    country: US
+    venue: Rhode Island Convention Center
+    lat: 41.824
+    lon: -71.4128
+    format: in_person
+    url: https://meetings-archive.aps.org/damop/2026/
+    source: https://meetings-archive.aps.org/damop/2026/
+    confidence: high
+  - year: 2027
+    start: '2027-05-31'
+    end: '2027-06-04'
+    city: Chicago
+    country: US
+    lat: 41.85
+    lon: -87.65
+    format: in_person
+    url: https://www.aps.org/events/2027/damop-2027
+    source: https://www.aps.org/about/partner/division-molecular-optical-2027
+    confidence: high
+  - year: 2028
+    start: '2028-06-05'
+    end: '2028-06-09'
+    city: Denver
+    country: US
+    lat: 39.7392
+    lon: -104.9847
+    format: in_person
+    url: https://www.aps.org/about/partner/division-molecular-optical-2028
+    source: https://www.aps.org/about/partner/division-molecular-optical-2028
+    confidence: high
+- id: dpp
+  name: APS DPP
+  full_name_en: Annual Meeting of the APS Division of Plasma Physics
+  full_name_zh: 美国物理学会等离子体物理分会年会
+  url: https://engage.aps.org/dpp/meetings/annual-meeting
+  organizer: American Physical Society
+  tags:
+  - PLASMA
+  tier: 1
+  editions:
+  - year: 2026
+    start: '2026-11-02'
+    end: '2026-11-06'
+    city: Chicago
+    country: US
+    lat: 41.85
+    lon: -87.65
+    format: in_person
+    url: https://www.aps.org/events/2026/68th-annual-meeting-dpp-gec
+    source: https://engage.aps.org/dpp/meetings/annual-meeting
+    confidence: high
+  - year: 2027
+    start: '2027-11-15'
+    end: '2027-11-19'
+    city: Louisville
+    country: US
+    lat: 38.2542
+    lon: -85.7594
+    format: in_person
+    url: https://www.aps.org/events/2027/division-plasma-physics-meeting-2027
+    source: https://www.aps.org/events/2027/division-plasma-physics-meeting-2027
+    confidence: high
+- id: ichep
+  name: ICHEP
+  full_name_en: International Conference on High Energy Physics
+  full_name_zh: 国际高能物理大会
+  url: https://ictp-saifr.org/ichep2026/ichep.html
+  organizer: International Union of Pure and Applied Physics (IUPAP)
+  tags:
+  - HEP
+  tier: 1
+  editions:
+  - year: 2026
+    start: '2026-07-30'
+    end: '2026-08-05'
+    city: Natal
+    country: BR
+    lat: -5.795
+    lon: -35.2094
+    format: in_person
+    url: https://indico.cern.ch/event/1522800/
+    source: https://indico.cern.ch/event/1522800/overview
+    confidence: high
+  - year: 2028
+    start: '2028-07-20'
+    end: '2028-07-26'
+    city: Bangkok
+    country: TH
+    venue: Chulalongkorn University
+    lat: 13.754
+    lon: 100.5014
+    format: in_person
+    url: https://indico.cern.ch/event/1751285/
+    source: https://indico.cern.ch/event/1751285/
+    confidence: high
+- id: eps-hep
+  name: EPS-HEP
+  full_name_en: European Physical Society Conference on High Energy Physics
+  full_name_zh: 欧洲物理学会高能物理大会
+  url: https://eps-hepp.web.cern.ch/
+  organizer: European Physical Society, High Energy and Particle Physics Division
+  tags:
+  - HEP
+  tier: 2
+  editions:
+  - year: 2027
+    start: '2027-07-26'
+    end: '2027-07-30'
+    city: Bucharest
+    country: RO
+    lat: 44.4323
+    lon: 26.1063
+    format: in_person
+    url: https://indico.cern.ch/event/1748914/
+    source: https://eps-hepp.web.cern.ch/
+    confidence: high
+- id: lattice
+  name: Lattice
+  full_name_en: International Symposium on Lattice Field Theory
+  full_name_zh: 国际格点场论研讨会
+  url: https://indico.global/event/16853/
+  organizer: null
+  tags:
+  - HEP
+  tier: 2
+  editions:
+  - year: 2026
+    start: '2026-07-26'
+    end: '2026-08-01'
+    city: College Park
+    country: US
+    venue: University of Maryland
+    lat: 38.9807
+    lon: -76.9369
+    format: in_person
+    url: https://indico.global/event/16565/
+    source: https://indico.global/event/16565/
+    confidence: high
+  - year: 2027
+    start: '2027-06-20'
+    end: '2027-06-26'
+    city: Nicosia
+    country: CY
+    venue: European University Cyprus
+    lat: 35.1728
+    lon: 33.354
+    format: in_person
+    url: https://indico.global/event/16853/
+    source: https://indico.global/event/16853/
+    confidence: high
+- id: qm
+  name: Quark Matter
+  full_name_en: International Conference on Ultra-relativistic Nucleus-Nucleus Collisions (Quark Matter)
+  full_name_zh: 夸克物质国际会议
+  url: https://indico.cern.ch/event/1622375/
+  organizer: null
+  tags:
+  - HEP
+  tier: 2
+  editions:
+  - year: 2027
+    start: '2027-03-21'
+    end: '2027-03-27'
+    city: Jeju
+    country: KR
+    lat: 33.5097
+    lon: 126.5219
+    format: in_person
+    url: https://indico.cern.ch/event/1622375/
+    source: https://indico.cern.ch/event/1622375/
+    confidence: high
+- id: icrc
+  name: ICRC
+  full_name_en: International Cosmic Ray Conference
+  full_name_zh: 国际宇宙线大会
+  url: https://www.icrc2027.ar/
+  organizer: IUPAP Commission C4 (Astroparticle Physics)
+  tags:
+  - ASTRO
+  tier: 2
+  editions:
+  - year: 2027
+    start: '2027-07-20'
+    end: '2027-07-29'
+    city: Buenos Aires
+    country: AR
+    venue: Universidad Católica Argentina
+    lat: -34.6131
+    lon: -58.3772
+    format: in_person
+    url: https://www.icrc2027.ar/
+    source: https://www.icrc2027.ar/
+    confidence: high
+- id: cleo
+  name: CLEO
+  full_name_en: Conference on Lasers and Electro-Optics
+  full_name_zh: 激光与电光学会议
+  url: https://www.cleoconference.org/
+  organizer: Optica, IEEE Photonics Society and American Physical Society
+  tags:
+  - AMO
+  tier: 1
+  editions:
+  - year: 2026
+    start: '2026-05-17'
+    end: '2026-05-21'
+    city: Charlotte
+    country: US
+    lat: 35.2271
+    lon: -80.8431
+    format: in_person
+    url: https://www.optica.org/events/global_calendar/events/2026/charlotte_convention_center/
+    source: https://www.optica.org/events/global_calendar/events/2026/charlotte_convention_center/
+    confidence: high
+  - year: 2027
+    start: '2027-05-02'
+    end: '2027-05-07'
+    city: Long Beach
+    country: US
+    lat: 33.767
+    lon: -118.1892
+    format: in_person
+    url: https://www.cleoconference.org/
+    source: https://www.optica.org/events/global_calendar/events/2027/conference_on_lasers_and_electro-optics_(1)
+    confidence: high

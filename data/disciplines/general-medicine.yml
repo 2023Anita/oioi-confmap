@@ -1,0 +1,567 @@
+# OiOi ConfMap — curated discipline file. Schema: see data/SOURCES-medical.md (extends
+# xzx34/conference-map disciplines/SCHEMA.md). Every edition was checked against the page in `source`
+# on `checked`; confidence: medium = only a secondary source or an official page with missing details.
+# Unknown values are "TBD" — never guessed. Deadline timezone "TBD" = organiser did not state one.
+# ASCO/ESMO/AACR/ASH/AHA/ESC/ADA/EASD/ERS/ATS/DDW/UEG: see medicine-specialties.yml (not duplicated here).
+discipline:
+  slug: general-medicine
+  name_zh: 临床医学综合（大型国际专科年会）
+  name_en: General & Clinical Medicine
+  name_ja: 臨床医学（主要国際学会）
+  parent: medicine
+  tags:
+    ONC:
+      zh: 肿瘤
+      en: Oncology
+    HEM:
+      zh: 血液
+      en: Hematology
+    CARD:
+      zh: 心血管
+      en: Cardiology
+    ENDO:
+      zh: 内分泌与代谢
+      en: Endocrinology & Metabolism
+    RESP:
+      zh: 呼吸
+      en: Respiratory Medicine
+    GI:
+      zh: 消化
+      en: Gastroenterology
+    NEURO:
+      zh: 神经
+      en: Neurology
+    ID:
+      zh: 感染
+      en: Infectious Diseases
+    SURG:
+      zh: 外科
+      en: Surgery
+    PSY:
+      zh: 精神
+      en: Psychiatry
+    IM:
+      zh: 内科
+      en: Internal Medicine
+    NEPH:
+      zh: 肾脏
+      en: Nephrology
+    RHEUM:
+      zh: 风湿
+      en: Rheumatology
+    ORTHO:
+      zh: 骨科
+      en: Orthopaedics
+series:
+- id: acc-ss
+  name: ACC Scientific Session (ACC.27-WCC)
+  full_name_en: American College of Cardiology Annual Scientific Session & Expo (together with World Congress of
+    Cardiology 2027)
+  full_name_zh: 美国心脏病学会年会
+  url: https://accscientificsession.acc.org/
+  organizer: American College of Cardiology & World Heart Federation
+  tags:
+  - CARD
+  sub: CARD
+  keywords:
+  - cardiology
+  tier: 1
+  checked: '2026-12-03'
+  editions:
+  - year: 2027
+    id: acc-ss-2027
+    start: '2027-04-10'
+    end: '2027-04-12'
+    city: Houston
+    country: US
+    venue: George R. Brown Convention Center
+    format: in_person
+    deadlines:
+    - type: abstract
+      date: '2026-10-08'
+      time: '13:00'
+      timezone: America/New_York
+      label: Abstracts & cases (extended from Oct 6; closed)
+      note: Abstracts & cases (extended from Oct 6; closed)
+    - type: late_breaking
+      date: '2026-12-01'
+      time: '13:00'
+      timezone: America/New_York
+      label: Late-breaking clinical trials (homepage calendar shows Dec 3; earlier listed)
+      note: Late-breaking clinical trials (homepage calendar shows Dec 3; earlier listed)
+    cme: true
+    source: https://accscientificsession.acc.org/Submit-Your-Science
+    checked: '2026-12-03'
+    confidence: high
+    notes: 'Announced deadline(s), time zone not stated by organiser (needs check): early_bird_registration 2026-12-02
+      23:59.'
+- id: aan-annual
+  name: AAN Annual Meeting
+  full_name_en: Annual Meeting of the American Academy of Neurology
+  full_name_zh: 美国神经病学学会年会
+  url: https://www.aan.com/events/annual-meeting
+  organizer: American Academy of Neurology
+  tags:
+  - NEURO
+  sub: NEURO
+  keywords:
+  - neurology
+  tier: 1
+  checked: '2026-12-03'
+  editions:
+  - year: 2027
+    id: aan-annual-2027
+    start: '2027-05-01'
+    end: '2027-05-05'
+    city: Washington, D.C.
+    country: US
+    venue: Walter E. Washington Convention Center
+    format: hybrid
+    deadlines:
+    - type: abstract
+      date: '2026-10-13'
+      time: '23:59'
+      timezone: America/Chicago
+      label: Abstracts (11:59 p.m. CT; closed)
+      note: Abstracts (11:59 p.m. CT; closed)
+    - type: late_breaking
+      date: '2027-02-10'
+      time: '23:59'
+      timezone: America/Chicago
+      label: Late-breaking science (opens Dec 1; 11:59 p.m. CT per secondary)
+      note: Late-breaking science (opens Dec 1; 11:59 p.m. CT per secondary)
+    cme: true
+    source: https://www.aan.com/events/annual-meeting/abstracts
+    checked: '2026-12-03'
+    confidence: high
+  - year: 2028
+    id: aan-annual-2028
+    start: '2028-04-22'
+    end: '2028-04-26'
+    city: Los Angeles
+    country: US
+    format: hybrid
+    deadlines: []
+    source: https://www.aan.com/events/upcoming-events
+    checked: '2026-12-03'
+    confidence: high
+- id: idweek
+  name: IDWeek
+  full_name_en: IDWeek (IDSA, SHEA, HIVMA, PIDS, SIDP joint meeting)
+  full_name_zh: 美国感染病周
+  url: https://www.idweek.org/
+  organizer: Infectious Diseases Society of America et al.
+  tags:
+  - ID
+  sub: ID
+  keywords:
+  - infectious-diseases
+  tier: 1
+  checked: '2026-12-03'
+  editions:
+  - year: 2026
+    id: idweek-2026
+    start: '2026-10-21'
+    end: '2026-10-24'
+    city: Washington, D.C.
+    country: US
+    venue: Walter E. Washington Convention Center
+    format: hybrid
+    deadlines:
+    - type: abstract
+      date: '2026-04-30'
+      time: '23:59'
+      timezone: America/New_York
+    - type: late_breaking
+      date: '2026-08-04'
+      time: '23:59'
+      timezone: America/New_York
+    source: https://www.idweek.org/faqs
+    checked: '2026-12-03'
+    confidence: high
+  - year: 2027
+    id: idweek-2027
+    start: '2027-10-06'
+    end: '2027-10-09'
+    city: Boston
+    country: US
+    venue: Thomas M. Menino Convention & Exhibition Center
+    format: in_person
+    deadlines: []
+    source: https://www.abstractscorecard.com/cfp/submit/login.asp?EventKey=LRYXMDGG
+    checked: '2026-12-03'
+    confidence: high
+    notes: Abstract dates TBD
+- id: escmid-global
+  name: ESCMID Global
+  full_name_en: ESCMID Global Congress (formerly ECCMID)
+  full_name_zh: 欧洲临床微生物与感染病大会
+  url: https://www.escmid.org/congress-events/escmid-global
+  organizer: European Society of Clinical Microbiology and Infectious Diseases
+  tags:
+  - ID
+  sub: ID
+  keywords:
+  - infectious-diseases
+  - microbiology
+  tier: 1
+  checked: '2026-12-03'
+  editions:
+  - year: 2027
+    id: escmid-global-2027
+    start: '2027-04-09'
+    end: '2027-04-13'
+    city: Stockholm
+    country: SE
+    venue: Stockholmsmässan (Älvsjö)
+    format: in_person
+    deadlines:
+    - type: abstract
+      date: '2026-11-18'
+      time: '17:00'
+      timezone: Europe/Stockholm
+      label: Regular abstracts (17:00 CET; closed)
+      note: Regular abstracts (17:00 CET; closed)
+    source: https://www.escmid.org/congress-events/escmid-global/about/yearly-plan
+    checked: '2026-12-03'
+    confidence: high
+    notes: 'Announced deadline(s), time zone not stated by organiser (needs check): late_breaking 2027-02-12 23:59
+      (Late-breaking abstracts (window 1–12 Feb 2027)); early_bird_registration 2027-02-10 23:59.'
+- id: acs-cc
+  name: ACS Clinical Congress
+  full_name_en: Clinical Congress of the American College of Surgeons
+  full_name_zh: 美国外科医师学会临床大会
+  url: https://www.facs.org/for-medical-professionals/conferences-and-meetings/clinical-congress-2027/
+  organizer: American College of Surgeons
+  tags:
+  - SURG
+  sub: SURG
+  keywords:
+  - surgery
+  tier: 1
+  checked: '2026-12-03'
+  editions:
+  - year: 2026
+    id: acs-cc-2026
+    start: '2026-09-26'
+    end: '2026-09-29'
+    city: Washington, D.C.
+    country: US
+    format: hybrid
+    deadlines: []
+    cme: true
+    source: https://www.facs.org/for-medical-professionals/news-publications/news-and-articles/bulletin/2026/october-november-2026-volume-111-issue-9/clinical-congress-2026-highlights/
+    checked: '2026-12-03'
+    confidence: high
+  - year: 2027
+    id: acs-cc-2027
+    start: '2027-10-16'
+    end: '2027-10-19'
+    city: San Diego
+    country: US
+    format: in_person
+    deadlines: []
+    source: https://www.facs.org/for-medical-professionals/conferences-and-meetings/clinical-congress-2026/cc2026-news/mark-your-calendar-with-clinical-congress-2027-dates
+    checked: '2026-12-03'
+    confidence: high
+    notes: 'Announced deadline(s), time zone not stated by organiser (needs check): abstract 2027-03-01 23:59 (Scientific
+      Forum abstracts/videos/posters (call mid-Dec 2026 – Mar 1, 2027)).'
+  - year: 2028
+    id: acs-cc-2028
+    start: '2028-10-21'
+    end: '2028-10-24'
+    city: Boston
+    country: US
+    format: in_person
+    deadlines: []
+    source: https://www.facs.org/for-medical-professionals/conferences-and-meetings/future-clinical-congress/
+    checked: '2026-12-03'
+    confidence: high
+- id: apa-annual
+  name: APA Annual Meeting
+  full_name_en: American Psychiatric Association Annual Meeting
+  full_name_zh: 美国精神医学学会年会
+  url: https://www.psychiatry.org/psychiatrists/meetings/annual-meeting
+  organizer: American Psychiatric Association
+  tags:
+  - PSY
+  sub: PSY
+  keywords:
+  - psychiatry
+  tier: 1
+  checked: '2026-12-03'
+  editions:
+  - year: 2027
+    id: apa-annual-2027
+    start: '2027-05-01'
+    end: '2027-05-05'
+    city: New York
+    country: US
+    venue: Javits Center
+    format: in_person
+    deadlines:
+    - type: abstract
+      date: '2026-09-10'
+      time: '17:00'
+      timezone: America/New_York
+      label: General submissions (closed)
+      note: General submissions (closed)
+    - type: late_breaking
+      date: '2027-01-08'
+      time: '17:00'
+      timezone: America/New_York
+      label: New Research posters
+      note: New Research posters
+    - type: late_breaking
+      date: '2027-01-08'
+      time: '14:00'
+      timezone: America/New_York
+      label: Clinical Trials plenary
+      note: Clinical Trials plenary
+    cme: true
+    source: https://www.psychiatry.org/psychiatrists/education/meeting-submission-and-guidelines/annual-meeting-submission-guidelines
+    checked: '2026-12-03'
+    confidence: high
+- id: acp-imm
+  name: ACP Internal Medicine Meeting
+  full_name_en: American College of Physicians Internal Medicine Meeting
+  full_name_zh: 美国医师协会内科年会
+  url: https://annualmeeting.acponline.org/
+  organizer: American College of Physicians (ACP)
+  tags:
+  - IM
+  sub: IM
+  keywords:
+  - internal-medicine
+  tier: 1
+  checked: '2026-12-03'
+  editions:
+  - year: 2027
+    id: acp-imm-2027
+    start: '2027-04-15'
+    end: '2027-04-17'
+    city: Los Angeles
+    country: US
+    venue: Los Angeles Convention Center
+    format: in_person
+    deadlines:
+    - type: abstract
+      date: '2026-11-19'
+      time: '15:00'
+      timezone: America/New_York
+      label: National Abstract Competitions (extended from Nov 12; closed)
+      note: National Abstract Competitions (extended from Nov 12; closed)
+    - type: early_bird_registration
+      date: '2027-01-31'
+      time: '23:59'
+      timezone: America/New_York
+      label: Early Bird for ACP members
+      note: Early Bird for ACP members
+    cme: true
+    source: https://annualmeeting.acponline.org/about/internal-medicine-meeting-2027-frequently-asked-questions
+    checked: '2026-12-03'
+    confidence: high
+  - year: 2028
+    id: acp-imm-2028
+    start: '2028-04-06'
+    end: '2028-04-08'
+    city: Washington
+    country: US
+    venue: Walter E. Washington Convention Center
+    format: in_person
+    deadlines: []
+    source: https://annualmeeting.acponline.org/about/future-meetings
+    checked: '2026-12-03'
+    confidence: high
+- id: asn-kidney-week
+  name: ASN Kidney Week
+  full_name_en: American Society of Nephrology Kidney Week (Annual Meeting)
+  full_name_zh: 美国肾脏病学会肾脏周年会
+  url: https://www.asn-online.org/education/kidneyweek/
+  organizer: American Society of Nephrology (ASN)
+  tags:
+  - NEPH
+  sub: NEPH
+  keywords:
+  - nephrology
+  tier: 1
+  checked: '2026-12-03'
+  editions:
+  - year: 2026
+    id: asn-kidney-week-2026
+    start: '2026-10-21'
+    end: '2026-10-25'
+    city: Denver
+    country: US
+    venue: Colorado Convention Center
+    format: in_person
+    deadlines:
+    - type: abstract
+      date: '2026-05-13'
+      time: '14:00'
+      timezone: America/New_York
+      label: Research abstracts & case reports
+      note: Research abstracts & case reports
+    - type: late_breaking
+      date: '2026-09-02'
+      time: '14:00'
+      timezone: America/New_York
+      label: Late-breaking clinical trials
+      note: Late-breaking clinical trials
+    source: https://www.asn-online.org/education/kidneyweek/2026/important-dates.aspx
+    checked: '2026-12-03'
+    confidence: high
+    notes: Early Programs Oct 21, Annual Meeting Oct 22-25.
+  - year: 2027
+    id: asn-kidney-week-2027
+    start: '2027-10-27'
+    end: '2027-10-31'
+    city: San Diego
+    country: US
+    venue: San Diego Convention Center
+    format: in_person
+    deadlines: []
+    source: https://www.asn-online.org/education/kidneyweek/
+    checked: '2026-12-03'
+    confidence: high
+    notes: Abstract deadline not yet announced (TBD).
+- id: easl-congress
+  name: EASL Congress
+  full_name_en: EASL Congress (European Association for the Study of the Liver)
+  full_name_zh: 欧洲肝病学会年会
+  url: https://www.easlcongress.eu/
+  organizer: European Association for the Study of the Liver (EASL)
+  tags:
+  - GI
+  sub: GI
+  keywords:
+  - hepatology
+  tier: 1
+  checked: '2026-12-03'
+  editions:
+  - year: 2027
+    id: easl-congress-2027
+    start: '2027-06-16'
+    end: '2027-06-19'
+    city: London
+    country: GB
+    venue: ExCeL London
+    format: hybrid
+    deadlines: []
+    source: https://www.easlcongress.eu/abstracts/
+    checked: '2026-12-03'
+    confidence: medium
+    notes: 'Deadline times not stated on the official pages. Announced deadline(s), time zone not stated by organiser
+      (needs check): abstract 2027-01-19; early_bird_registration 2027-01-13 (Early fee; one official page says
+      13 Jan, another 25 Jan 2027 — earlier listed); late_breaking 2027-04-20.'
+- id: eular
+  name: EULAR Congress
+  full_name_en: EULAR European Congress of Rheumatology
+  full_name_zh: 欧洲抗风湿病联盟年会
+  url: https://congress.eular.org/
+  organizer: European Alliance of Associations for Rheumatology (EULAR)
+  tags:
+  - RHEUM
+  sub: RHEUM
+  keywords:
+  - rheumatology
+  tier: 1
+  checked: '2026-12-03'
+  editions:
+  - year: 2027
+    id: eular-2027
+    start: '2027-06-09'
+    end: '2027-06-12'
+    city: Berlin
+    country: DE
+    venue: Messe Berlin
+    format: in_person
+    deadlines:
+    - type: abstract
+      date: '2027-01-15'
+      time: '23:59'
+      timezone: Europe/Berlin
+      label: Regular abstracts (23:59 CET)
+      note: Regular abstracts (23:59 CET)
+    - type: early_bird_registration
+      date: '2027-03-31'
+      time: '23:59'
+      timezone: Europe/Berlin
+    source: https://congress.eular.org/abstractgeneralinfo
+    checked: '2026-12-03'
+    confidence: high
+    notes: Fully onsite; EULAR 80th anniversary.
+- id: aaos-annual
+  name: AAOS Annual Meeting
+  full_name_en: Annual Meeting of the American Academy of Orthopaedic Surgeons
+  full_name_zh: 美国骨科医师学会年会
+  url: https://www.aaos.org/annual
+  organizer: American Academy of Orthopaedic Surgeons (AAOS)
+  tags:
+  - ORTHO
+  sub: ORTHO
+  keywords:
+  - orthopaedics
+  tier: 1
+  checked: '2026-12-03'
+  editions:
+  - year: 2027
+    id: aaos-annual-2027
+    start: '2027-03-03'
+    end: '2027-03-06'
+    city: Las Vegas
+    country: US
+    venue: Venetian Convention & Expo Center
+    format: in_person
+    deadlines: []
+    source: https://www.aaos.org/annual/attend/future-meetings
+    checked: '2026-12-03'
+    confidence: high
+  - year: 2028
+    id: aaos-annual-2028
+    start: '2028-03-15'
+    end: '2028-03-18'
+    city: San Diego
+    country: US
+    venue: San Diego Convention Center
+    format: in_person
+    deadlines: []
+    source: https://www.aaos.org/annual/attend/future-meetings
+    checked: '2026-12-03'
+    confidence: high
+- id: esoc
+  name: ESOC
+  full_name_en: European Stroke Organisation Conference
+  full_name_zh: 欧洲卒中组织大会
+  url: https://eso-stroke.org/esoc2027
+  organizer: European Stroke Organisation (ESO)
+  tags:
+  - NEURO
+  sub: NEURO
+  keywords:
+  - stroke
+  - neurology
+  tier: 2
+  checked: '2026-12-03'
+  editions:
+  - year: 2027
+    id: esoc-2027
+    start: '2027-05-19'
+    end: '2027-05-21'
+    city: Vienna
+    country: AT
+    venue: Austria Center Vienna
+    format: in_person
+    deadlines:
+    - type: abstract
+      date: '2027-01-19'
+      time: '17:00'
+      timezone: Europe/Vienna
+      label: Regular abstracts (17:00 CET)
+      note: Regular abstracts (17:00 CET)
+    source: https://eso-stroke.org/esoc2027/abstracts/
+    checked: '2026-12-03'
+    confidence: medium
+    notes: '13th ESOC; onsite only, no online CME. Late-breaking date from the A-Z page. Announced deadline(s),
+      time zone not stated by organiser (needs check): late_breaking 2027-02-25 (Late-breaking / ongoing trials
+      (time not stated)).'
